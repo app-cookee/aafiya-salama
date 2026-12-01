@@ -4,8 +4,7 @@ This architecture separates **Brand Flavor** (white-label identity, theme, copy,
 
 - **Flavor:** `--flavor <brand> -t lib/main_<brand>.dart`
 - **Environment:** `--dart-define=ENV=staging|production|qa` (defaults to **`staging`** so local developer runs never hit production accidentally).
-
-> **[OPEN DECISION — pending manager confirmation]:** Whether each flavor uses a single fixed theme (`light` or `dark`) OR supports both light and dark modes per flavor is pending confirmation. Keep `BrandColors` structured cleanly via `ThemeExtension` so switching to dual light/dark palettes (`BrandColors.light` + `BrandColors.dark`) later requires changes only inside `BrandConfig` and `AppThemes`.
+- **Theme Mode:** **Light theme only** (`Brightness.light`) across all white-label flavors—do not add dark-mode palettes or theme switchers.
 
 ---
 
@@ -123,7 +122,7 @@ class LocalizedText {
 @immutable
 class BrandStrings {
   const BrandStrings({
-    this.appName = const LocalizedText(en: 'Aafiya Salama', ar: 'عافية سلامة'),
+    this.appName = const LocalizedText(en: 'Salama', ar: 'سلامة'),
     this.welcomeTitle = const LocalizedText(en: 'Welcome', ar: 'مرحباً'),
     this.supportEmail = 'support@example.com',
   });
@@ -153,8 +152,8 @@ import 'package:flutter/foundation.dart';
 @immutable
 class BrandAssets {
   const BrandAssets({
-    this.logo = 'assets/flavors/aafiya/logo.png',
-    this.splashBg = 'assets/flavors/aafiya/splash_bg.png',
+    this.logo = 'assets/flavors/salama/logo.png',
+    this.splashBg = 'assets/flavors/salama/splash_bg.png',
   });
 
   final String logo;
@@ -179,7 +178,6 @@ class BrandConfig {
     this.colors = BrandColors.base,
     this.strings = const BrandStrings(),
     this.assets = const BrandAssets(),
-    this.brightness = Brightness.light,
     this.envOverrides,
     this.firebaseOptions,
   });
@@ -188,7 +186,6 @@ class BrandConfig {
   final BrandColors colors;
   final BrandStrings strings;
   final BrandAssets assets;
-  final Brightness brightness;
   final Map<Env, EnvConfig>? envOverrides;
   final FirebaseOptions? firebaseOptions;
 }
@@ -234,12 +231,13 @@ Use Flutter's per-asset `flavors:` key so client A's assets are **never** bundle
 flutter:
   generate: true
   uses-material-design: true
+  default-flavor: salama
   assets:
     - assets/images/          # Brand-invariant assets shipped in all flavors
     - assets/fonts/
-    - path: assets/flavors/aafiya/
+    - path: assets/flavors/salama/
       flavors:
-        - aafiya
+        - salama
     - path: assets/flavors/partner/
       flavors:
         - partner
@@ -262,7 +260,7 @@ flutter:
 
 ### Run & Build Commands
 ```bash
-flutter run --flavor aafiya -t lib/main_aafiya.dart
+flutter run --flavor salama -t lib/main_salama.dart
 flutter run --flavor partner -t lib/main_partner.dart --dart-define=ENV=production
 flutter build apk --flavor partner -t lib/main_partner.dart --dart-define=ENV=production
 ```

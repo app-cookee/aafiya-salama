@@ -36,6 +36,15 @@ android {
             signingConfig = signingConfigs.getByName("debug")
         }
     }
+
+    flavorDimensions += "brand"
+    productFlavors {
+        create("salama") {
+            dimension = "brand"
+            applicationId = "com.cookee.salama"
+            resValue("string", "app_name", "Salama")
+        }
+    }
 }
 
 kotlin {

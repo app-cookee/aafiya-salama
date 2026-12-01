@@ -124,3 +124,15 @@ Container(
 - Use `context.l10n` (`AppLocalizations.of(context)!`) for all generic copy, and `brandStrings.<field>.resolve(context)` for brand-variable copy.
 - Configure locale-aware font family selection in `AppTypography` / `AppThemes` (switching cleanly between the English and Arabic font families based on `locale.languageCode`).
 - Keep `Text` inside `Row`s wrapped in `Expanded` or `Flexible` to survive longer Arabic/English translations on `320px` screens.
+
+---
+
+## 7. Reusable Widgets (`lib/src/presentation/core/widgets/`)
+
+1. **Reuse before creating:** Always inspect `lib/src/presentation/core/widgets/` before building common UI pieces (`primary_button_widget.dart`, `custom_text_field.dart`, `custom_app_bar.dart`, `custom_dropdown.dart`, `custom_bottomsheet_widget.dart`, `custom_toast.dart`, `no_data_widget.dart`, `no_network_widget.dart`, `server_error_widget.dart`, `app_network_image.dart`, `tap_scale.dart`).
+2. **Placement split:**
+   - Used (or intended) across **2+ features/screens** -> `lib/src/presentation/core/widgets/`
+   - Specific to **one screen/feature** -> `lib/src/presentation/views/<feature>/widgets/`
+3. **White-label & theme safe:** Read default colors, borders, and typography from `context.brandColors` and `AppTypography`—never hardcode brand colors, logos, or brand names inside a reusable widget. Expose optional override parameters (`backgroundColor`, `textColor`, `padding`, `borderRadius`, `width`, `minHeight`) for controlled one-off variants.
+4. **Padding-first & RTL safe:** Size buttons, chips, and cards using `padding` + `EdgeInsetsDirectional` (only constraining `minHeight` / `width` when Figma defines preferred space), and accept localized `String` labels from callers (or read `context.l10n` for generic fallback text like retry).
+5. **Zero `setState`:** Keep reusable widgets `StatelessWidget` whenever possible; use `ValueNotifier` / `AnimationController` + `AnimatedBuilder` only when the widget owns local animation or UI state (e.g., press-scale feedback or password visibility toggle).

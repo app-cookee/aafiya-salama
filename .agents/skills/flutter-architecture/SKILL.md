@@ -20,7 +20,7 @@ Read the matching reference file **before** writing code in that area:
 | Task | Reference File |
 | :--- | :--- |
 | Setting up or changing white-label flavors, colors, logos, or brand copy | [white-label-flavors.md](./references/white-label-flavors.md) |
-| Translating Figma designs/CSS, spacing, typography, or RTL Arabic/English layouts | [figma-css-responsive.md](./references/figma-css-responsive.md) |
+| Translating Figma designs/CSS, building reusable widgets, spacing, or RTL layouts | [figma-css-responsive.md](./references/figma-css-responsive.md) |
 | Scaffolding blocs, repositories, `Status`, `ValueNotifier` screens, `bootstrap`, or error handling | [layer-templates.md](./references/layer-templates.md) |
 
 ---
@@ -95,6 +95,10 @@ lib/
    *Why:* Intrinsic content + `.dp` padding prevents overflow across narrow (`320px`) and tall phones while preserving Figma fidelity.
 6. **ALWAYS support English (LTR) + Arabic (RTL) without layout breaks.**
    *Why:* Asymmetric `EdgeInsets` / `Alignment` breaks when flipped to Arabic; use `*Directional` variants and keep all text localizable.
+7. **ALWAYS reuse or extract shared widgets into `lib/src/presentation/core/widgets/`.**
+   *Why:* Prevents duplicated UI markup and keeps Figma tokens consistent across screens and white-label flavors. Check `core/widgets/` before building any button, field, app bar, dialog, sheet, toast, or state view; keep feature-only pieces in `views/<feature>/widgets/`. Every reusable widget must read defaults from `context.brandColors`, stay padding-first and RTL-safe, accept optional overrides (`padding`, `backgroundColor`, `textColor`, etc.), and never call `setState()`.
+8. **ALWAYS target Light Theme only (`Brightness.light`).**
+   *Why:* Confirmed product constraint—do not add dark-mode palettes or theme-switching boilerplate.
 
 ---
 
