@@ -15,5 +15,11 @@ class AppRouter extends RootStackRouter {
   @override
   List<AutoRoute> get routes => [
     AutoRoute(page: SplashRoute.page, path: '/', initial: true),
+    AutoRoute(page: SignInRoute.page, path: '/sign-in'),
+    AutoRoute(page: CreateAccountRoute.page, path: '/create-account'),
+    AutoRoute(page: OtpVerificationRoute.page, path: '/otp-verification'),
+    AutoRoute(page: CreateNewPasswordRoute.page, path: '/create-new-password'),
+    AutoRoute(page: GetHelpRoute.page, path: '/get-help'),
+    AutoRoute(page: HomeRoute.page, path: '/home'),
   ];
 }

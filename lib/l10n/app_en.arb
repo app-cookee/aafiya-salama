@@ -3,5 +3,108 @@
   "appTitle": "Salama",
   "retry": "Retry",
   "noInternet": "No internet connection.",
-  "somethingWentWrong": "Something went wrong. Please try again."
+  "somethingWentWrong": "Something went wrong. Please try again.",
+  "languageEn": "EN",
+  "languageAr": "عَرَبِيّ",
+  "helloPrefix": "Hello, ",
+  "welcomeEmphasis": "welcome",
+  "memberId": "Member ID",
+  "emiratesId": "Emirates ID",
+  "emailAddress": "Email Address",
+  "enterMemberIdPrompt": "Enter your Member ID to continue. We will send a code to your email",
+  "enterEmiratesIdPrompt": "Enter your Emirates ID to continue. We will send a code to your email",
+  "enterEmailPrompt": "Enter your Email Address to continue. We will send a code to your email",
+  "memberIdHint": "SC 0000 0000 00",
+  "emiratesIdHint": "784-XXXX-XXXXXX-X",
+  "emailHint": "name@example.com",
+  "enterPasswordHint": "Enter password",
+  "forgetPassword": "Forget Password?",
+  "continueAction": "Continue",
+  "newMemberQuestion": "New Member?  ",
+  "registerNow": "Register Now",
+  "getHelpWithoutSigningIn": "Get help without signing in",
+  "createAccountTitlePrefix": "Create your",
+  "createAccountTitleEmphasis": " account",
+  "countryLabel": "Country",
+  "countryUae": "United Arab Emirates",
+  "countrySaudiArabia": "Saudi Arabia",
+  "countryKuwait": "Kuwait",
+  "countryBahrain": "Bahrain",
+  "countryOman": "Oman",
+  "countryQatar": "Qatar",
+  "selectDocumentTypeLabel": "Select your document type",
+  "enterYourMemberIdHint": "Enter your member ID",
+  "emailAddressFieldLabel": "Email address",
+  "enterYourEmailHint": "Enter your email address",
+  "mobileNumberLabel": "Mobile number",
+  "mobileNumberHint": "88 645 6333",
+  "dateOfBirthLabel": "Date of birth",
+  "dateOfBirthHint": "30-12-2002",
+  "passwordLabel": "Password",
+  "confirmPasswordLabel": "Confirm password",
+  "iAmNotARobot": "I'm not a robot",
+  "iAgreeToThe": "I agree to the ",
+  "termsAndConditions": "Terms & Conditions",
+  "registerAction": "Register",
+  "alreadyHaveAccount": "Already have an account?  ",
+  "signInAction": "Sign in",
+  "enterYourCodePrefix": "Enter your",
+  "enterYourCodeEmphasis": " code",
+  "forgotPasswordPrefix": "Forgot",
+  "forgotPasswordEmphasis": " password",
+  "otpSentEmailPrefix": "We have sent a 6 digit code to your registered email address you used during registration ",
+  "otpSentPhonePrefix": "We have sent a 6 digit code to your registered phone number you used during registration ",
+  "verifyAction": "Verify",
+  "resendCodeIn": "Resend Code in {time}",
+  "@resendCodeIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "resendCodeNow": "Resend Code",
+  "getOtpViaPhone": "Get OTP via Phone {phone}",
+  "@getOtpViaPhone": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "createNewPasswordTitle": "Create New Password",
+  "createNewPasswordSubtitle": "Set a new password for your account.",
+  "newPasswordLabel": "New password",
+  "resetPasswordAction": "Reset password",
+  "resetPasswordSuccessPrefix": "Reset Password ",
+  "resetPasswordSuccessEmphasis": "Successful",
+  "resetPasswordSuccessMessage": "Your password has been reset. You can now log in with your new password.",
+  "backToLogin": "Back to login",
+  "getHelpTitlePrefix": "Get",
+  "getHelpTitleEmphasis": " help",
+  "callUsInsideUae": "Call Us - Inside UAE",
+  "callUsOutsideUae": "Call Us - Outside UAE",
+  "emailLabel": "Email",
+  "copiedToClipboard": "Copied {value} to clipboard",
+  "@copiedToClipboard": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "navHome": "Home",
+  "navPolicies": "Policies",
+  "navClaims": "Claims",
+  "navProfile": "Profile",
+  "homeWelcomeTitle": "Welcome back",
+  "homeDashboardSubtitle": "Your healthcare & insurance hub is ready.",
+  "homePlaceholderCardTitle": "Active Coverage Overview",
+  "homePlaceholderCardBody": "Dummy home screen with bottom navigation. Policy and claim modules will appear here.",
+  "signOutAction": "Sign Out",
+  "validationRequiredField": "Please fill in this required field.",
+  "validationPasswordsDoNotMatch": "Passwords do not match.",
+  "validationAcceptTerms": "Please accept the Terms & Conditions to continue.",
+  "validationCompleteOtp": "Please enter the 6-digit verification code.",
+  "otpResentMessage": "A new verification code has been sent."
 }

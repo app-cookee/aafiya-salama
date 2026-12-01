@@ -6,6 +6,7 @@ import 'package:aafiya_salama/app/services/locale_service.dart';
 import 'package:aafiya_salama/app/theme/app_themes.dart';
 import 'package:aafiya_salama/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
@@ -51,6 +52,18 @@ class MyApp extends StatelessWidget {
                   ],
                   supportedLocales: const [Locale('en'), Locale('ar')],
                   debugShowCheckedModeBanner: false,
+                  builder: (context, child) {
+                    return AnnotatedRegion<SystemUiOverlayStyle>(
+                      value: const SystemUiOverlayStyle(
+                        statusBarColor: Colors.transparent,
+                        statusBarIconBrightness: Brightness.dark,
+                        statusBarBrightness: Brightness.light,
+                        systemNavigationBarColor: Colors.transparent,
+                        systemNavigationBarIconBrightness: Brightness.dark,
+                      ),
+                      child: child ?? const SizedBox.shrink(),
+                    );
+                  },
                 ),
               );
             },

@@ -244,58 +244,65 @@ class _ExampleScreenState extends State<ExampleScreen> {
 
     return Scaffold(
       backgroundColor: colors.scaffoldBg,
-      body: SafeArea(
-        child: Padding(
-          padding: EdgeInsetsDirectional.symmetric(horizontal: 16.dp, vertical: 12.dp),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              ValueListenableBuilder<int>(
-                valueListenable: _selectedTab,
-                builder: (context, tabIndex, _) {
-                  return Row(
-                    children: [
-                      _TabChip(
-                        label: l10n.tabAll,
-                        isSelected: tabIndex == 0,
-                        onTap: () => _selectedTab.value = 0,
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Gap(6.h),
+          Padding(
+            padding: EdgeInsetsDirectional.symmetric(horizontal: 16.dp),
+            child: ValueListenableBuilder<int>(
+              valueListenable: _selectedTab,
+              builder: (context, tabIndex, _) {
+                return Row(
+                  children: [
+                    _TabChip(
+                      label: l10n.tabAll,
+                      isSelected: tabIndex == 0,
+                      onTap: () => _selectedTab.value = 0,
+                    ),
+                    Gap(8.dp),
+                    _TabChip(
+                      label: l10n.tabSaved,
+                      isSelected: tabIndex == 1,
+                      onTap: () => _selectedTab.value = 1,
+                    ),
+                  ],
+                );
+              },
+            ),
+          ),
+          Gap(16.dp),
+          Expanded(
+            child: Padding(
+              padding: EdgeInsetsDirectional.fromSTEB(
+                16.dp,
+                0,
+                16.dp,
+                16.dp + context.bottomSafeArea,
+              ),
+              child: BlocBuilder<ExampleBloc, ExampleState>(
+                builder: (context, state) {
+                  return switch (state.fetchStatus) {
+                    StatusLoading() => const Center(child: CircularProgressIndicator()),
+                    StatusFailure(:final errorMessage) => _RetryView(
+                        message: errorMessage,
+                        onRetry: () => context
+                            .read<ExampleBloc>()
+                            .add(const ExampleEvent.fetchItems()),
                       ),
-                      Gap(8.dp),
-                      _TabChip(
-                        label: l10n.tabSaved,
-                        isSelected: tabIndex == 1,
-                        onTap: () => _selectedTab.value = 1,
+                    _ when state.items.isEmpty => _EmptyView(label: l10n.emptyState),
+                    _ => ListView.separated(
+                        itemCount: state.items.length,
+                        separatorBuilder: (_, _) => Gap(12.dp),
+                        itemBuilder: (context, index) =>
+                            ExampleCard(item: state.items[index]),
                       ),
-                    ],
-                  );
+                  };
                 },
               ),
-              Gap(16.dp),
-              Expanded(
-                child: BlocBuilder<ExampleBloc, ExampleState>(
-                  builder: (context, state) {
-                    return switch (state.fetchStatus) {
-                      StatusLoading() => const Center(child: CircularProgressIndicator()),
-                      StatusFailure(:final errorMessage) => _RetryView(
-                          message: errorMessage,
-                          onRetry: () => context
-                              .read<ExampleBloc>()
-                              .add(const ExampleEvent.fetchItems()),
-                        ),
-                      _ when state.items.isEmpty => _EmptyView(label: l10n.emptyState),
-                      _ => ListView.separated(
-                          itemCount: state.items.length,
-                          separatorBuilder: (_, _) => Gap(12.dp),
-                          itemBuilder: (context, index) =>
-                              ExampleCard(item: state.items[index]),
-                        ),
-                    };
-                  },
-                ),
-              ),
-            ],
+            ),
           ),
-        ),
+        ],
       ),
     );
   }

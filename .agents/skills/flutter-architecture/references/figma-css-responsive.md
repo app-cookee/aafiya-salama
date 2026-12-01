@@ -29,7 +29,16 @@ TheResponsiveBuilder(
 
 ---
 
-## 2. Unit & Spacing Rules
+## 2. Edge-to-Edge & Safe Area Spacing (`Gap(6.h)` & `context.bottomSafeArea`)
+
+- `bootstrap.dart` enables `SystemUiMode.edgeToEdge` and `MyApp` wraps `MaterialApp.router` in `AnnotatedRegion<SystemUiOverlayStyle>` with transparent status and navigation bars (screens with dark top hero imagery may override with light status bar icons).
+- **Top clearance:** Keep `SafeArea(top: false)` (or omit `SafeArea` at the top) and start screen content with `Gap(6.h)` so headers/top bars sit cleanly below the transparent status bar across devices.
+- **Bottom clearance:** Use `context.bottomSafeArea` (`MediaQuery.viewPaddingOf(context).bottom` from `lib/app/constants/app_sizes.dart`) on bottom padding of scroll views (`24.dp + context.bottomSafeArea`), sheets, or `SafeArea(top: false)`.
+- **Bottom Navigation Bar (`Scaffold(extendBody: true)`):** Size custom bottom nav bars to `76.dp + context.bottomSafeArea` with `padding: EdgeInsets.only(bottom: context.bottomSafeArea)`, rounded top corners (`16.dp`), upward soft shadow, and `Gap(96.dp + context.bottomSafeArea)` (or `120.dp + context.bottomSafeArea` when a FAB is present) at the bottom of scrollable tab bodies.
+
+---
+
+## 3. Unit & Spacing Rules
 
 | CSS / UI Element | Flutter Unit / Widget | Example |
 | :--- | :--- | :--- |
@@ -45,7 +54,7 @@ TheResponsiveBuilder(
 
 ---
 
-## 3. Figma Auto-Layout & Padding-First Sizing
+## 4. Figma Auto-Layout & Padding-First Sizing
 
 Map Figma Auto-Layout modes directly instead of inventing fixed boxes:
 
@@ -85,7 +94,7 @@ Container(
 
 ---
 
-## 4. Scroll Layout Rule
+## 5. Scroll Layout Rule
 
 - **Whole screen scrolls with a single column:** `SingleChildScrollView` + `Column` (never put `Expanded` or `Spacer` inside `SingleChildScrollView`, or Flutter throws an unbounded-height layout error).
 - **Scrollable header + long/lazy list:** Use `CustomScrollView` with `SliverToBoxAdapter` and `SliverList.separated`.
@@ -93,7 +102,7 @@ Container(
 
 ---
 
-## 5. Exact Figma CSS Mapping
+## 6. Exact Figma CSS Mapping
 
 1. **Padding:**
    - `padding: 12px 16px;` -> `EdgeInsetsDirectional.symmetric(vertical: 12.dp, horizontal: 16.dp)`
@@ -111,14 +120,17 @@ Container(
    - `linear-gradient(180deg, ...)` -> `LinearGradient` (`Alignment.topCenter` -> `Alignment.bottomCenter`; `90deg` -> `AlignmentDirectional.centerStart` -> `AlignmentDirectional.centerEnd` if directional).
    - `rgba(0, 0, 0, 0.08)` -> `const Color(0xFF000000).withValues(alpha: 0.08)` (requires Flutter >= 3.27).
    - `box-shadow: 0px 4px 12px 0px ...;` -> `BoxShadow(color: ..., offset: Offset(0, 4.dp), blurRadius: 12.dp, spreadRadius: 0)`.
-5. **Unmapped Hex Colors from Figma:**
+5. **Unmapped Hex Colors from Figma & Standard Red:**
    - **Never** leave `Color(0xFF...)` inside `lib/src/presentation/`.
+   - **Always** use `#8E2432` (`AppColors.red` / `context.brandColors.error`) wherever red is needed (errors, required `*`, destructive actions, error toasts)—never use `Colors.red` or other red hex values.
    - First check if an existing semantic token in `BrandColors` (or invariant `AppColors`) matches.
    - If truly new: add a semantic field to `BrandColors` + `BrandColors.base` (if brand-customizable) or `AppColors` (if status/brand-invariant), and note the new token in your summary.
+6. **Top Overlay Toast (`CustomToast`):**
+   - `CustomToast.show` must always render via `OverlayEntry` sliding down from the top (`Gap(6.h)` top margin) with `context.brandColors.error` (`#8E2432`) for error toasts.
 
 ---
 
-## 6. English (LTR) + Arabic (RTL) Rules
+## 7. English (LTR) + Arabic (RTL) Rules
 
 - Use `EdgeInsetsDirectional`, `AlignmentDirectional`, `BorderRadiusDirectional`, and `TextAlign.start` instead of `left`/`right` equivalents so Arabic mirrors automatically.
 - Use `context.l10n` (`AppLocalizations.of(context)!`) for all generic copy, and `brandStrings.<field>.resolve(context)` for brand-variable copy.
@@ -127,7 +139,7 @@ Container(
 
 ---
 
-## 7. Reusable Widgets (`lib/src/presentation/core/widgets/`)
+## 8. Reusable Widgets (`lib/src/presentation/core/widgets/`)
 
 1. **Reuse before creating:** Always inspect `lib/src/presentation/core/widgets/` before building common UI pieces (`primary_button_widget.dart`, `custom_text_field.dart`, `custom_app_bar.dart`, `custom_dropdown.dart`, `custom_bottomsheet_widget.dart`, `custom_toast.dart`, `no_data_widget.dart`, `no_network_widget.dart`, `server_error_widget.dart`, `app_network_image.dart`, `tap_scale.dart`).
 2. **Placement split:**

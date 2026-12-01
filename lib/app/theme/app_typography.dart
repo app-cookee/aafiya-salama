@@ -6,6 +6,12 @@ class AppTypography {
   static String fontFamilyForLocale(Locale locale) =>
       locale.languageCode == 'ar' ? 'Cairo' : 'Poppins';
 
+  static TextStyle light(BuildContext context) => TextStyle(
+    fontFamily: fontFamilyForLocale(Localizations.localeOf(context)),
+    fontWeight: FontWeight.w300,
+    leadingDistribution: TextLeadingDistribution.even,
+  );
+
   static TextStyle regular(BuildContext context) => TextStyle(
     fontFamily: fontFamilyForLocale(Localizations.localeOf(context)),
     fontWeight: FontWeight.w400,

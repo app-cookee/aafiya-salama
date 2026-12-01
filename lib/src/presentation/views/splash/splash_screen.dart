@@ -1,6 +1,9 @@
+import 'dart:async';
+
 import 'package:aafiya_salama/app/flavors/brand_config.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/locator/locator.dart';
+import 'package:aafiya_salama/app/router/app_router.gr.dart';
 import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/application/network_bloc/network_bloc.dart';
 import 'package:aafiya_salama/src/presentation/views/splash/widgets/medical_pulse_line.dart';
@@ -21,12 +24,14 @@ class SplashScreen extends StatefulWidget {
 class _SplashScreenState extends State<SplashScreen>
     with SingleTickerProviderStateMixin {
   static const Duration _entranceDuration = Duration(milliseconds: 1400);
+  static const Duration _autoNavigateDelay = Duration(seconds: 5);
 
   late final AnimationController _entranceController;
   late final Animation<double> _logoOpacity;
   late final Animation<double> _logoScale;
   late final Animation<double> _taglineOpacity;
   late final Animation<Offset> _taglineSlide;
+  Timer? _navigationTimer;
 
   @override
   void initState() {
@@ -63,7 +68,13 @@ class _SplashScreenState extends State<SplashScreen>
           ),
         );
 
+    _navigationTimer = Timer(_autoNavigateDelay, _navigateToSignIn);
     WidgetsBinding.instance.addPostFrameCallback((_) => _startEntrance());
+  }
+
+  void _navigateToSignIn() {
+    if (!mounted) return;
+    context.router.replace(const SignInRoute());
   }
 
   Future<void> _startEntrance() async {
@@ -85,6 +96,7 @@ class _SplashScreenState extends State<SplashScreen>
 
   @override
   void dispose() {
+    _navigationTimer?.cancel();
     _entranceController.dispose();
     super.dispose();
   }

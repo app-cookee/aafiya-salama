@@ -121,6 +121,498 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Something went wrong. Please try again.'**
   String get somethingWentWrong;
+
+  /// No description provided for @languageEn.
+  ///
+  /// In en, this message translates to:
+  /// **'EN'**
+  String get languageEn;
+
+  /// No description provided for @languageAr.
+  ///
+  /// In en, this message translates to:
+  /// **'عَرَبِيّ'**
+  String get languageAr;
+
+  /// No description provided for @helloPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Hello, '**
+  String get helloPrefix;
+
+  /// No description provided for @welcomeEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'welcome'**
+  String get welcomeEmphasis;
+
+  /// No description provided for @memberId.
+  ///
+  /// In en, this message translates to:
+  /// **'Member ID'**
+  String get memberId;
+
+  /// No description provided for @emiratesId.
+  ///
+  /// In en, this message translates to:
+  /// **'Emirates ID'**
+  String get emiratesId;
+
+  /// No description provided for @emailAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'Email Address'**
+  String get emailAddress;
+
+  /// No description provided for @enterMemberIdPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your Member ID to continue. We will send a code to your email'**
+  String get enterMemberIdPrompt;
+
+  /// No description provided for @enterEmiratesIdPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your Emirates ID to continue. We will send a code to your email'**
+  String get enterEmiratesIdPrompt;
+
+  /// No description provided for @enterEmailPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your Email Address to continue. We will send a code to your email'**
+  String get enterEmailPrompt;
+
+  /// No description provided for @memberIdHint.
+  ///
+  /// In en, this message translates to:
+  /// **'SC 0000 0000 00'**
+  String get memberIdHint;
+
+  /// No description provided for @emiratesIdHint.
+  ///
+  /// In en, this message translates to:
+  /// **'784-XXXX-XXXXXX-X'**
+  String get emiratesIdHint;
+
+  /// No description provided for @emailHint.
+  ///
+  /// In en, this message translates to:
+  /// **'name@example.com'**
+  String get emailHint;
+
+  /// No description provided for @enterPasswordHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter password'**
+  String get enterPasswordHint;
+
+  /// No description provided for @forgetPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Forget Password?'**
+  String get forgetPassword;
+
+  /// No description provided for @continueAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get continueAction;
+
+  /// No description provided for @newMemberQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'New Member?  '**
+  String get newMemberQuestion;
+
+  /// No description provided for @registerNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Register Now'**
+  String get registerNow;
+
+  /// No description provided for @getHelpWithoutSigningIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Get help without signing in'**
+  String get getHelpWithoutSigningIn;
+
+  /// No description provided for @createAccountTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Create your'**
+  String get createAccountTitlePrefix;
+
+  /// No description provided for @createAccountTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **' account'**
+  String get createAccountTitleEmphasis;
+
+  /// No description provided for @countryLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Country'**
+  String get countryLabel;
+
+  /// No description provided for @countryUae.
+  ///
+  /// In en, this message translates to:
+  /// **'United Arab Emirates'**
+  String get countryUae;
+
+  /// No description provided for @countrySaudiArabia.
+  ///
+  /// In en, this message translates to:
+  /// **'Saudi Arabia'**
+  String get countrySaudiArabia;
+
+  /// No description provided for @countryKuwait.
+  ///
+  /// In en, this message translates to:
+  /// **'Kuwait'**
+  String get countryKuwait;
+
+  /// No description provided for @countryBahrain.
+  ///
+  /// In en, this message translates to:
+  /// **'Bahrain'**
+  String get countryBahrain;
+
+  /// No description provided for @countryOman.
+  ///
+  /// In en, this message translates to:
+  /// **'Oman'**
+  String get countryOman;
+
+  /// No description provided for @countryQatar.
+  ///
+  /// In en, this message translates to:
+  /// **'Qatar'**
+  String get countryQatar;
+
+  /// No description provided for @selectDocumentTypeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Select your document type'**
+  String get selectDocumentTypeLabel;
+
+  /// No description provided for @enterYourMemberIdHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your member ID'**
+  String get enterYourMemberIdHint;
+
+  /// No description provided for @emailAddressFieldLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email address'**
+  String get emailAddressFieldLabel;
+
+  /// No description provided for @enterYourEmailHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your email address'**
+  String get enterYourEmailHint;
+
+  /// No description provided for @mobileNumberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile number'**
+  String get mobileNumberLabel;
+
+  /// No description provided for @mobileNumberHint.
+  ///
+  /// In en, this message translates to:
+  /// **'88 645 6333'**
+  String get mobileNumberHint;
+
+  /// No description provided for @dateOfBirthLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Date of birth'**
+  String get dateOfBirthLabel;
+
+  /// No description provided for @dateOfBirthHint.
+  ///
+  /// In en, this message translates to:
+  /// **'30-12-2002'**
+  String get dateOfBirthHint;
+
+  /// No description provided for @passwordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get passwordLabel;
+
+  /// No description provided for @confirmPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm password'**
+  String get confirmPasswordLabel;
+
+  /// No description provided for @iAmNotARobot.
+  ///
+  /// In en, this message translates to:
+  /// **'I\'m not a robot'**
+  String get iAmNotARobot;
+
+  /// No description provided for @iAgreeToThe.
+  ///
+  /// In en, this message translates to:
+  /// **'I agree to the '**
+  String get iAgreeToThe;
+
+  /// No description provided for @termsAndConditions.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms & Conditions'**
+  String get termsAndConditions;
+
+  /// No description provided for @registerAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Register'**
+  String get registerAction;
+
+  /// No description provided for @alreadyHaveAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Already have an account?  '**
+  String get alreadyHaveAccount;
+
+  /// No description provided for @signInAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in'**
+  String get signInAction;
+
+  /// No description provided for @enterYourCodePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your'**
+  String get enterYourCodePrefix;
+
+  /// No description provided for @enterYourCodeEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **' code'**
+  String get enterYourCodeEmphasis;
+
+  /// No description provided for @forgotPasswordPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot'**
+  String get forgotPasswordPrefix;
+
+  /// No description provided for @forgotPasswordEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **' password'**
+  String get forgotPasswordEmphasis;
+
+  /// No description provided for @otpSentEmailPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'We have sent a 6 digit code to your registered email address you used during registration '**
+  String get otpSentEmailPrefix;
+
+  /// No description provided for @otpSentPhonePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'We have sent a 6 digit code to your registered phone number you used during registration '**
+  String get otpSentPhonePrefix;
+
+  /// No description provided for @verifyAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify'**
+  String get verifyAction;
+
+  /// No description provided for @resendCodeIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Resend Code in {time}'**
+  String resendCodeIn(String time);
+
+  /// No description provided for @resendCodeNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Resend Code'**
+  String get resendCodeNow;
+
+  /// No description provided for @getOtpViaPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Get OTP via Phone {phone}'**
+  String getOtpViaPhone(String phone);
+
+  /// No description provided for @createNewPasswordTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Create New Password'**
+  String get createNewPasswordTitle;
+
+  /// No description provided for @createNewPasswordSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Set a new password for your account.'**
+  String get createNewPasswordSubtitle;
+
+  /// No description provided for @newPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'New password'**
+  String get newPasswordLabel;
+
+  /// No description provided for @resetPasswordAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset password'**
+  String get resetPasswordAction;
+
+  /// No description provided for @resetPasswordSuccessPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset Password '**
+  String get resetPasswordSuccessPrefix;
+
+  /// No description provided for @resetPasswordSuccessEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successful'**
+  String get resetPasswordSuccessEmphasis;
+
+  /// No description provided for @resetPasswordSuccessMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Your password has been reset. You can now log in with your new password.'**
+  String get resetPasswordSuccessMessage;
+
+  /// No description provided for @backToLogin.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to login'**
+  String get backToLogin;
+
+  /// No description provided for @getHelpTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Get'**
+  String get getHelpTitlePrefix;
+
+  /// No description provided for @getHelpTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **' help'**
+  String get getHelpTitleEmphasis;
+
+  /// No description provided for @callUsInsideUae.
+  ///
+  /// In en, this message translates to:
+  /// **'Call Us - Inside UAE'**
+  String get callUsInsideUae;
+
+  /// No description provided for @callUsOutsideUae.
+  ///
+  /// In en, this message translates to:
+  /// **'Call Us - Outside UAE'**
+  String get callUsOutsideUae;
+
+  /// No description provided for @emailLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get emailLabel;
+
+  /// No description provided for @copiedToClipboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Copied {value} to clipboard'**
+  String copiedToClipboard(String value);
+
+  /// No description provided for @navHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get navHome;
+
+  /// No description provided for @navPolicies.
+  ///
+  /// In en, this message translates to:
+  /// **'Policies'**
+  String get navPolicies;
+
+  /// No description provided for @navClaims.
+  ///
+  /// In en, this message translates to:
+  /// **'Claims'**
+  String get navClaims;
+
+  /// No description provided for @navProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get navProfile;
+
+  /// No description provided for @homeWelcomeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome back'**
+  String get homeWelcomeTitle;
+
+  /// No description provided for @homeDashboardSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your healthcare & insurance hub is ready.'**
+  String get homeDashboardSubtitle;
+
+  /// No description provided for @homePlaceholderCardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Active Coverage Overview'**
+  String get homePlaceholderCardTitle;
+
+  /// No description provided for @homePlaceholderCardBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Dummy home screen with bottom navigation. Policy and claim modules will appear here.'**
+  String get homePlaceholderCardBody;
+
+  /// No description provided for @signOutAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign Out'**
+  String get signOutAction;
+
+  /// No description provided for @validationRequiredField.
+  ///
+  /// In en, this message translates to:
+  /// **'Please fill in this required field.'**
+  String get validationRequiredField;
+
+  /// No description provided for @validationPasswordsDoNotMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Passwords do not match.'**
+  String get validationPasswordsDoNotMatch;
+
+  /// No description provided for @validationAcceptTerms.
+  ///
+  /// In en, this message translates to:
+  /// **'Please accept the Terms & Conditions to continue.'**
+  String get validationAcceptTerms;
+
+  /// No description provided for @validationCompleteOtp.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter the 6-digit verification code.'**
+  String get validationCompleteOtp;
+
+  /// No description provided for @otpResentMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'A new verification code has been sent.'**
+  String get otpResentMessage;
 }
 
 class _AppLocalizationsDelegate

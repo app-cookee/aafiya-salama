@@ -22,7 +22,7 @@ class AppThemes {
         onPrimary: colors.onPrimary,
         secondary: colors.primary,
         onSecondary: colors.onPrimary,
-        error: const Color(0xFFEF4444),
+        error: colors.error,
         onError: colors.onPrimary,
         surface: colors.scaffoldBg,
         onSurface: colors.textPrimary,

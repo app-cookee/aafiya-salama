@@ -37,6 +37,7 @@ lib/
 │   ├── bootstrap.dart               # Portrait lock, error hooks, BlocObserver, Env, DI, LocalStorage
 │   ├── constants/
 │   │   ├── api_endpoints.dart
+│   │   ├── app_sizes.dart           # context.bottomSafeArea (MediaQuery.viewPaddingOf(context).bottom)
 │   │   ├── storage_constants.dart
 │   │   └── status/status.dart       # Freezed sealed Status union
 │   ├── flavors/
@@ -95,10 +96,14 @@ lib/
    *Why:* Intrinsic content + `.dp` padding prevents overflow across narrow (`320px`) and tall phones while preserving Figma fidelity.
 6. **ALWAYS support English (LTR) + Arabic (RTL) without layout breaks.**
    *Why:* Asymmetric `EdgeInsets` / `Alignment` breaks when flipped to Arabic; use `*Directional` variants and keep all text localizable.
-7. **ALWAYS reuse or extract shared widgets into `lib/src/presentation/core/widgets/`.**
-   *Why:* Prevents duplicated UI markup and keeps Figma tokens consistent across screens and white-label flavors. Check `core/widgets/` before building any button, field, app bar, dialog, sheet, toast, or state view; keep feature-only pieces in `views/<feature>/widgets/`. Every reusable widget must read defaults from `context.brandColors`, stay padding-first and RTL-safe, accept optional overrides (`padding`, `backgroundColor`, `textColor`, etc.), and never call `setState()`.
+7. **ALWAYS reuse or extract shared widgets into `lib/src/presentation/core/widgets/` and split screen sections into `views/<feature>/widgets/`.**
+   *Why:* Prevents duplicated UI markup and keeps screens readable and maintainable without oversplitting. Check `core/widgets/` before building any button, field, app bar, dropdown, sheet, toast, or state view. Keep each screen file focused on state wiring, lifecycle, and composition, and extract cohesive UI sections (header, form body, footer, sheet, card) into that screen's own `widgets/` folder (`views/<screen>/widgets/`)—never oversplit into trivial one-line wrappers. Every reusable widget must read defaults from `context.brandColors`, stay padding-first and RTL-safe, accept optional overrides (`padding`, `backgroundColor`, `textColor`, etc.), and never call `setState()`.
 8. **ALWAYS target Light Theme only (`Brightness.light`).**
    *Why:* Confirmed product constraint—do not add dark-mode palettes or theme-switching boilerplate.
+9. **ALWAYS use edge-to-edge layout (`Gap(6.h)` top spacing, `SafeArea(top: false)`, and `context.bottomSafeArea` bottom inset).**
+   *Why:* `bootstrap.dart` enables `SystemUiMode.edgeToEdge` with transparent status & navigation bars (`AnnotatedRegion<SystemUiOverlayStyle>` in `MyApp`). Do **not** wrap standard screen tops with `SafeArea(top: true)`; start screen content with `Gap(6.h)` for consistent status bar clearance, and pad bottom scroll views / sheets / custom bottom nav bars using `context.bottomSafeArea` (`MediaQuery.viewPaddingOf(context).bottom`) or `SafeArea(top: false)` so content clears the device navigation bar.
+10. **ALWAYS use `#8E2432` (`AppColors.red` / `context.brandColors.error`) for any red, and display `CustomToast` from the top.**
+   *Why:* Keeps error, required-field, and destructive accents consistent across the app (`#8E2432` only—never `Colors.red` or other red hexes) and ensures validation/feedback toasts drop down cleanly from the top overlay (`Gap(6.h)` below the top edge) using `#8E2432` for errors.
 
 ---
 
