@@ -82,6 +82,7 @@ class _TopToastBannerState extends State<_TopToastBanner>
   late final AnimationController _controller;
   late final Animation<Offset> _slideAnimation;
   late final Animation<double> _fadeAnimation;
+  late final Animation<double> _scaleAnimation;
   Timer? _dismissTimer;
   bool _isDismissing = false;
 
@@ -90,15 +91,28 @@ class _TopToastBannerState extends State<_TopToastBanner>
     super.initState();
     _controller = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 240),
+      duration: const Duration(milliseconds: 360),
+      reverseDuration: const Duration(milliseconds: 260),
     );
-    _slideAnimation = Tween<Offset>(
-      begin: const Offset(0, -0.4),
-      end: Offset.zero,
-    ).animate(CurvedAnimation(parent: _controller, curve: Curves.easeOutCubic));
+    _slideAnimation =
+        Tween<Offset>(begin: const Offset(0, -1.5), end: Offset.zero).animate(
+          CurvedAnimation(
+            parent: _controller,
+            curve: Curves.easeOutCubic,
+            reverseCurve: Curves.easeInCubic,
+          ),
+        );
     _fadeAnimation = CurvedAnimation(
       parent: _controller,
-      curve: Curves.easeOut,
+      curve: const Interval(0.0, 0.7, curve: Curves.easeOut),
+      reverseCurve: Curves.easeIn,
+    );
+    _scaleAnimation = Tween<double>(begin: 0.96, end: 1.0).animate(
+      CurvedAnimation(
+        parent: _controller,
+        curve: Curves.easeOutCubic,
+        reverseCurve: Curves.easeInCubic,
+      ),
     );
 
     _controller.forward();
@@ -137,51 +151,59 @@ class _TopToastBannerState extends State<_TopToastBanner>
           position: _slideAnimation,
           child: FadeTransition(
             opacity: _fadeAnimation,
-            child: Material(
-              color: Colors.transparent,
-              child: GestureDetector(
-                behavior: HitTestBehavior.opaque,
-                onTap: _dismissWithAnimation,
-                child: Container(
-                  width: double.infinity,
-                  padding: EdgeInsetsDirectional.symmetric(
-                    horizontal: 16.dp,
-                    vertical: 14.dp,
-                  ),
-                  decoration: BoxDecoration(
-                    color: bgColor,
-                    borderRadius: BorderRadius.circular(14.dp),
-                    boxShadow: [
-                      BoxShadow(
-                        color: colors.shadowColor.withValues(alpha: 0.22),
-                        offset: Offset(0, 6.dp),
-                        blurRadius: 16.dp,
-                      ),
-                    ],
-                  ),
-                  child: Row(
-                    children: [
-                      Icon(
-                        widget.isError
-                            ? Icons.error_outline_rounded
-                            : Icons.check_circle_outline_rounded,
-                        size: 20.dp,
-                        color: colors.onPrimary,
-                      ),
-                      Gap(10.dp),
-                      Expanded(
-                        child: Text(
-                          widget.message,
-                          maxLines: 3,
-                          overflow: TextOverflow.ellipsis,
-                          style: AppTypography.medium(context).copyWith(
-                            fontSize: 13.sp,
-                            height: 18 / 13,
-                            color: colors.onPrimary,
+            child: ScaleTransition(
+              scale: _scaleAnimation,
+              child: Material(
+                color: Colors.transparent,
+                child: GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  onTap: _dismissWithAnimation,
+                  onVerticalDragEnd: (details) {
+                    if ((details.primaryVelocity ?? 0) < -100) {
+                      _dismissWithAnimation();
+                    }
+                  },
+                  child: Container(
+                    width: double.infinity,
+                    padding: EdgeInsetsDirectional.symmetric(
+                      horizontal: 16.dp,
+                      vertical: 14.dp,
+                    ),
+                    decoration: BoxDecoration(
+                      color: bgColor,
+                      borderRadius: BorderRadius.circular(14.dp),
+                      boxShadow: [
+                        BoxShadow(
+                          color: colors.shadowColor.withValues(alpha: 0.22),
+                          offset: Offset(0, 6.dp),
+                          blurRadius: 16.dp,
+                        ),
+                      ],
+                    ),
+                    child: Row(
+                      children: [
+                        Icon(
+                          widget.isError
+                              ? Icons.error_outline_rounded
+                              : Icons.check_circle_outline_rounded,
+                          size: 20.dp,
+                          color: colors.onPrimary,
+                        ),
+                        Gap(10.dp),
+                        Expanded(
+                          child: Text(
+                            widget.message,
+                            maxLines: 3,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTypography.medium(context).copyWith(
+                              fontSize: 13.sp,
+                              height: 18 / 13,
+                              color: colors.onPrimary,
+                            ),
                           ),
                         ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
                 ),
               ),

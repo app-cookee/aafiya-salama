@@ -180,7 +180,7 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
             child: SingleChildScrollView(
               padding: EdgeInsetsDirectional.fromSTEB(
                 24.dp,
-                16.dp,
+                30.dp,
                 24.dp,
                 24.dp + context.bottomSafeArea,
               ),

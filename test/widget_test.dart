@@ -160,6 +160,12 @@ void main() {
       await tester.enterText(fields.at(5), 'Pass123!');
       await tester.enterText(fields.at(6), 'Pass123!');
 
+      final captchaFinder = find.text("I'm not a robot");
+      await tester.ensureVisible(captchaFinder);
+      await tester.tap(captchaFinder);
+      await tester.pump(const Duration(milliseconds: 450));
+      await tester.pumpAndSettle();
+
       await tester.ensureVisible(find.text('Register'));
       await tester.tap(find.text('Register'));
       await tester.pumpAndSettle();

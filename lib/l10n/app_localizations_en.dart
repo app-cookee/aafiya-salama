@@ -142,6 +142,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get iAmNotARobot => 'I\'m not a robot';
 
   @override
+  String get captchaBadgeTitle => 'reCAPTCHA';
+
+  @override
+  String get captchaPrivacyTerms => 'Privacy · Terms';
+
+  @override
+  String get validationCompleteCaptcha =>
+      'Please verify that you are not a robot.';
+
+  @override
   String get iAgreeToThe => 'I agree to the ';
 
   @override

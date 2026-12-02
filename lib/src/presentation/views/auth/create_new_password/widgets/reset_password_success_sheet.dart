@@ -25,11 +25,11 @@ Future<void> showResetPasswordSuccessBottomSheet(BuildContext context) {
     child: Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Gap(32.dp),
+        Gap(63.dp),
         SvgPicture.asset(
           AppImages.icSuccessCircle,
-          width: 91.dp,
-          height: 91.dp,
+          width: 85.dp,
+          height: 85.dp,
           colorFilter: ColorFilter.mode(colors.primary, BlendMode.srcIn),
         ),
         Gap(16.dp),

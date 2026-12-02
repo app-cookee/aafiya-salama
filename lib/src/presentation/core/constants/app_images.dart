@@ -18,5 +18,4 @@ class AppImages {
   static const String icLogin = 'assets/images/ic_login.svg';
   static const String icSuccessCircle = 'assets/images/ic_success_circle.svg';
   static const String flagUae = 'assets/images/flag_uae.png';
-  static const String recaptchaBadge = 'assets/images/recaptcha_badge.png';
 }

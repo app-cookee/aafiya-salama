@@ -356,6 +356,24 @@ abstract class AppLocalizations {
   /// **'I\'m not a robot'**
   String get iAmNotARobot;
 
+  /// No description provided for @captchaBadgeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'reCAPTCHA'**
+  String get captchaBadgeTitle;
+
+  /// No description provided for @captchaPrivacyTerms.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy · Terms'**
+  String get captchaPrivacyTerms;
+
+  /// No description provided for @validationCompleteCaptcha.
+  ///
+  /// In en, this message translates to:
+  /// **'Please verify that you are not a robot.'**
+  String get validationCompleteCaptcha;
+
   /// No description provided for @iAgreeToThe.
   ///
   /// In en, this message translates to:

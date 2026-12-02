@@ -69,7 +69,7 @@ class _CreateNewPasswordScreenState extends State<CreateNewPasswordScreen> {
       backgroundColor: colors.canvasBg,
       body: Column(
         children: [
-          Gap(6.65.h),
+          Gap(6.h),
           CustomPageHeader(
             titlePrefix: l10n.forgotPasswordPrefix,
             titleEmphasis: l10n.forgotPasswordEmphasis,
@@ -78,7 +78,7 @@ class _CreateNewPasswordScreenState extends State<CreateNewPasswordScreen> {
             child: SingleChildScrollView(
               padding: EdgeInsetsDirectional.fromSTEB(
                 24.dp,
-                16.dp,
+                30.dp,
                 24.dp,
                 24.dp + context.bottomSafeArea,
               ),

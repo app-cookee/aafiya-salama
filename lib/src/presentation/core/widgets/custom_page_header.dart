@@ -32,7 +32,7 @@ class CustomPageHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     final colors = context.brandColors;
     final effectivePadding =
-        padding ?? EdgeInsetsDirectional.fromSTEB(24.dp, 8.dp, 24.dp, 8.dp);
+        padding ?? EdgeInsetsDirectional.fromSTEB(24.dp, 0.dp, 24.dp, 4.dp);
 
     return Padding(
       padding: effectivePadding,
@@ -42,38 +42,33 @@ class CustomPageHeader extends StatelessWidget {
             TapScale(
               onTap: onBack ?? () => context.router.maybePop(),
               child: Container(
-                width: 44.dp,
-                height: 44.dp,
+                width: 32.dp,
+                height: 32.dp,
                 alignment: Alignment.center,
-                child: Container(
-                  width: 32.dp,
-                  height: 32.dp,
-                  alignment: Alignment.center,
-                  decoration: BoxDecoration(
-                    color: colors.onPrimary,
-                    shape: BoxShape.circle,
-                    boxShadow: [
-                      BoxShadow(
-                        color: colors.shadowColor.withValues(alpha: 0.12),
-                        offset: Offset(0, 8.dp),
-                        blurRadius: 12.dp,
-                      ),
-                    ],
-                  ),
-                  child: SvgPicture.asset(
-                    AppImages.icChevronLeft,
-                    width: 24.dp,
-                    height: 24.dp,
-                    matchTextDirection: true,
-                    colorFilter: ColorFilter.mode(
-                      colors.primary,
-                      BlendMode.srcIn,
+                decoration: BoxDecoration(
+                  color: colors.onPrimary,
+                  shape: BoxShape.circle,
+                  boxShadow: [
+                    BoxShadow(
+                      color: colors.shadowColor.withValues(alpha: 0.12),
+                      offset: Offset(0, 8.dp),
+                      blurRadius: 12.dp,
                     ),
+                  ],
+                ),
+                child: SvgPicture.asset(
+                  AppImages.icChevronLeft,
+                  width: 24.dp,
+                  height: 24.dp,
+                  matchTextDirection: true,
+                  colorFilter: ColorFilter.mode(
+                    colors.primary,
+                    BlendMode.srcIn,
                   ),
                 ),
               ),
             ),
-            Gap(6.dp),
+            Gap(12.dp),
           ],
           Expanded(
             child: Text.rich(

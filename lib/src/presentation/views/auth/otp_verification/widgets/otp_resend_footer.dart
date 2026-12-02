@@ -78,12 +78,12 @@ class OtpResendFooter extends StatelessWidget {
           },
         ),
         if (showPhoneOtpFallback) ...[
-          Gap(18.dp),
+          Gap(16.dp),
           Center(
             child: TapScale(
               onTap: onSwitchToPhoneOtp,
               child: Padding(
-                padding: EdgeInsets.symmetric(vertical: 4.dp, horizontal: 8.dp),
+                padding: EdgeInsets.symmetric(vertical: 0.dp, horizontal: 8.dp),
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [

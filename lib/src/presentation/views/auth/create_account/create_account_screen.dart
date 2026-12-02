@@ -114,6 +114,15 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
       return;
     }
 
+    if (!_captchaChecked.value) {
+      CustomToast.show(
+        context,
+        message: l10n.validationCompleteCaptcha,
+        isError: true,
+      );
+      return;
+    }
+
     if (!_acceptedTerms.value) {
       CustomToast.show(
         context,
@@ -150,8 +159,8 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
           Expanded(
             child: SingleChildScrollView(
               padding: EdgeInsetsDirectional.fromSTEB(
-                24.dp,
-                8.dp,
+                20.dp,
+                30.dp,
                 24.dp,
                 24.dp + context.bottomSafeArea,
               ),
@@ -166,7 +175,7 @@ class _CreateAccountScreenState extends State<CreateAccountScreen> {
                       color: colors.textSecondary,
                     ),
                   ),
-                  Gap(18.dp),
+                  Gap(12.dp),
                   CreateAccountForm(
                     selectedCountry: _selectedCountry,
                     selectedDocType: _selectedDocType,

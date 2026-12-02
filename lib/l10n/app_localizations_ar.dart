@@ -142,6 +142,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get iAmNotARobot => 'أنا لست برنامج روبوت';
 
   @override
+  String get captchaBadgeTitle => 'reCAPTCHA';
+
+  @override
+  String get captchaPrivacyTerms => 'الخصوصية · الشروط';
+
+  @override
+  String get validationCompleteCaptcha =>
+      'يرجى التأكد من أنك لست برنامج روبوت.';
+
+  @override
   String get iAgreeToThe => 'أوافق على ';
 
   @override
