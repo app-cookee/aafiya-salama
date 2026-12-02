@@ -128,7 +128,60 @@ lib/
 
 ---
 
-## 4. Verification Checklist (Run Before Finishing)
+## 4. UI Design System & Reusable Widgets (Current Standard)
+
+Follow these exact tokens and components established in the current UI design:
+
+### Color & Surface Tokens (`BrandColors` via `context.brandColors`)
+| Token | Base Hex | Usage |
+| :--- | :--- | :--- |
+| `primary` | `#033F40` | Primary CTAs, active nav circle, active language pill, icon tint |
+| `primaryAccent` | `#05696B` | Secondary brand accents & highlights |
+| `accent` | `#F7C513` | Promotional badges, secondary yellow CTAs (e.g. Call Now) |
+| `tealAccent` | `#5FBEBB` | Subtle teal accents & decorative indicators |
+| `onPrimary` | `#FFFFFF` | Text/icons on `primary` surfaces |
+| `scaffoldBg` | `#FFFFFF` | Auth/form screen backgrounds & modal bottom sheets |
+| `canvasBg` | `#F7F7F7` | Card-based & tab screen backgrounds (`Home`, `Claims`, `Providers`, `Profile`, `GetHelp`) |
+| `cardBg` | `#FFFFFF` | Card surfaces (`AppCardContainer`, floating bottom nav bar) |
+| `subtleSurface` | `#F3F8F7` | Soft tinted containers, quick-action tiles, subtle badges |
+| `disabledSurface` | `#E8EDEE` | Disabled input/button backgrounds |
+| `textPrimary` | `#033F40` | Headings, primary body text, titles |
+| `textSecondary` | `#466463` | Subtitles, descriptions, inactive nav labels |
+| `textMuted` | `#6A8583` | Captions, metadata, hints |
+| `border` | `#BFD8D5` | Input borders, section top dividers (`1.dp`) |
+| `cardBorder` | `#E9E9E9` | Subtle card outlines |
+| `paleTeal` | `#BFD8D5` | Segmented tab tracks, avatar circles, sheet drag handles |
+| `error` | `#8E2432` | `AppColors.red` — errors, required `*`, destructive actions, error toasts |
+| `shadowColor` | `#002629` | Elevation shadows (`alpha: 0.08` low, `alpha: 0.12` medium) |
+
+### Spacing, Radii & Elevation Standards
+- **Horizontal screen margin:** `24.dp` (`EdgeInsetsDirectional.symmetric(horizontal: 24.dp)`).
+- **Top clearance:** `Gap(6.h)` (edge-to-edge; never `SafeArea(top: true)` on standard screens).
+- **Bottom clearance:** `24.dp + context.bottomSafeArea` on standard scroll views; `110.dp + context.bottomSafeArea` on tab screens inside `BottomNavigationScreen` (to clear the floating pill `CustomBottomNavBar`).
+- **Radii:** `999.dp` / `99.dp` for pill buttons, segmented tabs & floating nav bar; `36.dp` for modal bottom sheets; `24.dp` default for `AppCardContainer` (`20.dp` for compact cards); `8.dp` for checkboxes.
+- **Shadows:** Always use `AppCardContainer(elevation: CardElevation.low | medium | none)` or `colors.shadowColor` (`low`: `alpha 0.08`, `offset(0, 2.dp)`, `blurRadius 8.dp`; `medium`: `alpha 0.12`, `offset(0, 8.dp)`, `blurRadius 24.dp`).
+- **Typography:** Use `AppTypography.{light,regular,medium,semiBold,bold}(context)` (`Poppins` EN / `Cairo` AR, `TextLeadingDistribution.even`) with `.sp` font sizes and raw `lineHeight / fontSize` ratios.
+
+### Reusable Core Widgets (`lib/src/presentation/core/widgets/`)
+Always reuse these before creating new widgets:
+| Widget | Purpose & Key Defaults |
+| :--- | :--- |
+| `AppCardContainer` | Standard surface card (`cardBg`, `24.dp` radius, `CardElevation.low`/`medium`/`none`, optional `TapScale` via `onTap`) |
+| `PrimaryButtonWidget` | Pill CTA (`999.dp` radius, `44.dp` minHeight, `primary` bg, loading spinner, optional leading/trailing SVG or widget) |
+| `CustomTextField` | Rounded/pill input with `ValueNotifier` focus/password toggle, required `*`, `errorText`, shadow support |
+| `CustomDropdownField<T>` | Selector styled like `CustomTextField` that opens a `showCustomBottomSheet` option list |
+| `CustomPageHeader` | Circular `32.dp` elevated back button (RTL-mirrored chevron) + two-tone `Light` + `SemiBold` `18.sp` title |
+| `CustomSegmentedTabs<T>` | `paleTeal` pill track with sliding `onPrimary` active pill (`AnimatedPositionedDirectional`) |
+| `CustomBottomSheetWidget` | `36.dp` top radius, `paleTeal` drag handle (`45.dp x 5.dp`), `SafeArea(top: false)`; use `showCustomBottomSheet()` for blurred `primary` (`alpha: 0.65`) backdrop |
+| `CustomCheckboxTile` | `24.dp` rounded box (`8.dp` radius) + localized label or custom `labelWidget` |
+| `CustomToast` | Top-overlay toast (`CustomToast.show`) sliding from top (`Gap(6.h)`), `error` (`#8E2432`) or `primary` |
+| `LanguageSwitchPill` | EN / عَرَبِيّ pill toggle (`112.dp x 40.dp` min) |
+| `OtpCodeInput` | PIN/OTP verification input boxes |
+| `TapScale` | Press-down scale feedback (`0.97` default) using `AnimationController` with zero `setState` |
+
+---
+
+## 5. Verification Checklist (Run Before Finishing)
 
 1. Run codegen if annotations/ARB files changed:
    `dart run build_runner build --delete-conflicting-outputs`

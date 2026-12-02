@@ -34,7 +34,7 @@ TheResponsiveBuilder(
 - `bootstrap.dart` enables `SystemUiMode.edgeToEdge` and `MyApp` wraps `MaterialApp.router` in `AnnotatedRegion<SystemUiOverlayStyle>` with transparent status and navigation bars (screens with dark top hero imagery may override with light status bar icons).
 - **Top clearance:** Keep `SafeArea(top: false)` (or omit `SafeArea` at the top) and start screen content with `Gap(6.h)` so headers/top bars sit cleanly below the transparent status bar across devices.
 - **Bottom clearance:** Use `context.bottomSafeArea` (`MediaQuery.viewPaddingOf(context).bottom` from `lib/app/constants/app_sizes.dart`) on bottom padding of scroll views (`24.dp + context.bottomSafeArea`), sheets, or `SafeArea(top: false)`.
-- **Bottom Navigation Bar (`Scaffold(extendBody: true)`):** Size custom bottom nav bars to `76.dp + context.bottomSafeArea` with `padding: EdgeInsets.only(bottom: context.bottomSafeArea)`, rounded top corners (`16.dp`), upward soft shadow, and `Gap(96.dp + context.bottomSafeArea)` (or `120.dp + context.bottomSafeArea` when a FAB is present) at the bottom of scrollable tab bodies.
+- **Floating Pill Bottom Navigation Bar (`CustomBottomNavBar`):** Wrapped in `EdgeInsetsDirectional.fromSTEB(12.dp, 0, 12.dp, bottomMargin)` (where `bottomMargin = context.bottomSafeArea > 0 ? context.bottomSafeArea : 16.dp`), `cardBg` pill (`BorderRadius.circular(99.dp)`), `shadowColor` medium shadow (`alpha: 0.12`, `offset: Offset(0, 8.dp)`, `blurRadius: 24.dp`), `40.dp` circular `primary` active indicator, and `Gap(110.dp + context.bottomSafeArea)` at the bottom of scrollable tab bodies.
 
 ---
 
@@ -142,7 +142,7 @@ Container(
 
 ## 8. Reusable Widgets (`lib/src/presentation/core/widgets/`)
 
-1. **Reuse before creating:** Always inspect `lib/src/presentation/core/widgets/` before building common UI pieces (`primary_button_widget.dart`, `custom_text_field.dart`, `custom_app_bar.dart`, `custom_dropdown.dart`, `custom_bottomsheet_widget.dart`, `custom_toast.dart`, `no_data_widget.dart`, `no_network_widget.dart`, `server_error_widget.dart`, `app_network_image.dart`, `tap_scale.dart`).
+1. **Reuse before creating:** Always inspect `lib/src/presentation/core/widgets/` before building common UI pieces (`app_card_container.dart`, `primary_button_widget.dart`, `custom_text_field.dart`, `custom_dropdown_field.dart`, `custom_page_header.dart`, `custom_segmented_tabs.dart`, `custom_bottomsheet_widget.dart`, `custom_checkbox_tile.dart`, `custom_toast.dart`, `language_switch_pill.dart`, `otp_code_input.dart`, `tap_scale.dart`).
 2. **Placement split:**
    - Used (or intended) across **2+ features/screens** -> `lib/src/presentation/core/widgets/`
    - Specific to **one screen/feature** -> `lib/src/presentation/views/<feature>/widgets/`

@@ -23,72 +23,73 @@ This architecture separates **Brand Flavor** (white-label identity, theme, copy,
 
 ### `brand_theme.dart` (Semantic Color Tokens)
 ```dart
+import 'package:aafiya_salama/app/theme/app_colors.dart';
 import 'package:flutter/material.dart';
 
 @immutable
 class BrandColors extends ThemeExtension<BrandColors> {
   const BrandColors({
     required this.primary,
+    required this.primaryAccent,
+    required this.accent,
+    required this.tealAccent,
     required this.onPrimary,
     required this.scaffoldBg,
+    required this.canvasBg,
     required this.cardBg,
+    required this.subtleSurface,
+    required this.disabledSurface,
     required this.textPrimary,
     required this.textSecondary,
+    required this.textMuted,
     required this.border,
+    required this.cardBorder,
+    required this.paleTeal,
+    required this.error,
+    required this.shadowColor,
   });
 
   final Color primary;
+  final Color primaryAccent;
+  final Color accent;
+  final Color tealAccent;
   final Color onPrimary;
   final Color scaffoldBg;
+  final Color canvasBg;
   final Color cardBg;
+  final Color subtleSurface;
+  final Color disabledSurface;
   final Color textPrimary;
   final Color textSecondary;
+  final Color textMuted;
   final Color border;
+  final Color cardBorder;
+  final Color paleTeal;
+  final Color error;
+  final Color shadowColor;
 
   static const BrandColors base = BrandColors(
-    primary: Color(0xFF005354),
+    primary: Color(0xFF033F40),
+    primaryAccent: Color(0xFF05696B),
+    accent: Color(0xFFF7C513),
+    tealAccent: Color(0xFF5FBEBB),
     onPrimary: Color(0xFFFFFFFF),
     scaffoldBg: Color(0xFFFFFFFF),
-    cardBg: Color(0xFFF8FAFC),
-    textPrimary: Color(0xFF0F172A),
-    textSecondary: Color(0xFF64748B),
-    border: Color(0xFFE2E8F0),
+    canvasBg: Color(0xFFF7F7F7),
+    cardBg: Color(0xFFFFFFFF),
+    subtleSurface: Color(0xFFF3F8F7),
+    disabledSurface: Color(0xFFE8EDEE),
+    textPrimary: Color(0xFF033F40),
+    textSecondary: Color(0xFF466463),
+    textMuted: Color(0xFF6A8583),
+    border: Color(0xFFBFD8D5),
+    cardBorder: Color(0xFFE9E9E9),
+    paleTeal: Color(0xFFBFD8D5),
+    error: AppColors.red,
+    shadowColor: Color(0xFF002629),
   );
 
-  @override
-  BrandColors copyWith({
-    Color? primary,
-    Color? onPrimary,
-    Color? scaffoldBg,
-    Color? cardBg,
-    Color? textPrimary,
-    Color? textSecondary,
-    Color? border,
-  }) {
-    return BrandColors(
-      primary: primary ?? this.primary,
-      onPrimary: onPrimary ?? this.onPrimary,
-      scaffoldBg: scaffoldBg ?? this.scaffoldBg,
-      cardBg: cardBg ?? this.cardBg,
-      textPrimary: textPrimary ?? this.textPrimary,
-      textSecondary: textSecondary ?? this.textSecondary,
-      border: border ?? this.border,
-    );
-  }
-
-  @override
-  BrandColors lerp(covariant ThemeExtension<BrandColors>? other, double t) {
-    if (other is! BrandColors) return this;
-    return BrandColors(
-      primary: Color.lerp(primary, other.primary, t)!,
-      onPrimary: Color.lerp(onPrimary, other.onPrimary, t)!,
-      scaffoldBg: Color.lerp(scaffoldBg, other.scaffoldBg, t)!,
-      cardBg: Color.lerp(cardBg, other.cardBg, t)!,
-      textPrimary: Color.lerp(textPrimary, other.textPrimary, t)!,
-      textSecondary: Color.lerp(textSecondary, other.textSecondary, t)!,
-      border: Color.lerp(border, other.border, t)!,
-    );
-  }
+  // Implement copyWith(...) and lerp(...) for all 18 fields.
 }
 
 extension BrandColorsContext on BuildContext {
