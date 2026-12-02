@@ -95,7 +95,7 @@ lib/
 5. **ALWAYS follow padding-first sizing & exact `the_responsive_builder` units (see [figma-css-responsive.md](./references/figma-css-responsive.md)).**
    *Why:* Intrinsic content + `.dp` padding prevents overflow across narrow (`320px`) and tall phones while preserving Figma fidelity.
 6. **ALWAYS support English (LTR) + Arabic (RTL) without layout breaks.**
-   *Why:* Asymmetric `EdgeInsets` / `Alignment` breaks when flipped to Arabic; use `*Directional` variants and keep all text localizable.
+   *Why:* Asymmetric `EdgeInsets` / `Alignment` breaks when flipped to Arabic; use `*Directional` variants, set `matchTextDirection: true` on directional `SvgPicture.asset` / `Image.asset` widgets (never wrap them in `Transform.flip` + `Directionality.of(context)`), and keep all text localizable.
 7. **ALWAYS reuse or extract shared widgets into `lib/src/presentation/core/widgets/` and split screen sections into `views/<feature>/widgets/`.**
    *Why:* Prevents duplicated UI markup and keeps screens readable and maintainable without oversplitting. Check `core/widgets/` before building any button, field, app bar, dropdown, sheet, toast, or state view. Keep each screen file focused on state wiring, lifecycle, and composition, and extract cohesive UI sections (header, form body, footer, sheet, card) into that screen's own `widgets/` folder (`views/<screen>/widgets/`)—never oversplit into trivial one-line wrappers. Every reusable widget must read defaults from `context.brandColors`, stay padding-first and RTL-safe, accept optional overrides (`padding`, `backgroundColor`, `textColor`, etc.), and never call `setState()`.
 8. **ALWAYS target Light Theme only (`Brightness.light`).**

@@ -11,24 +11,80 @@
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 
 import 'package:aafiya_salama/src/presentation/views/auth/create_account/create_account_screen.dart'
-    as _i1;
-import 'package:aafiya_salama/src/presentation/views/auth/create_new_password/create_new_password_screen.dart'
     as _i2;
-import 'package:aafiya_salama/src/presentation/views/auth/get_help/get_help_screen.dart'
+import 'package:aafiya_salama/src/presentation/views/auth/create_new_password/create_new_password_screen.dart'
     as _i3;
+import 'package:aafiya_salama/src/presentation/views/auth/get_help/get_help_screen.dart'
+    as _i4;
 import 'package:aafiya_salama/src/presentation/views/auth/otp_verification/otp_verification_screen.dart'
     as _i5;
 import 'package:aafiya_salama/src/presentation/views/auth/sign_in/sign_in_screen.dart'
     as _i6;
-import 'package:aafiya_salama/src/presentation/views/home/home_screen.dart'
-    as _i4;
+import 'package:aafiya_salama/src/presentation/views/navigation/bottom_navigation_screen.dart'
+    as _i1;
 import 'package:aafiya_salama/src/presentation/views/splash/splash_screen.dart'
     as _i7;
 import 'package:auto_route/auto_route.dart' as _i8;
 import 'package:flutter/material.dart' as _i9;
 
 /// generated route for
-/// [_i1.CreateAccountScreen]
+/// [_i1.BottomNavigationScreen]
+class BottomNavigationRoute
+    extends _i8.PageRouteInfo<BottomNavigationRouteArgs> {
+  BottomNavigationRoute({
+    _i9.Key? key,
+    int selectedIndex = 0,
+    List<_i8.PageRouteInfo>? children,
+  }) : super(
+         BottomNavigationRoute.name,
+         args: BottomNavigationRouteArgs(
+           key: key,
+           selectedIndex: selectedIndex,
+         ),
+         initialChildren: children,
+       );
+
+  static const String name = 'BottomNavigationRoute';
+
+  static _i8.PageInfo page = _i8.PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<BottomNavigationRouteArgs>(
+        orElse: () => const BottomNavigationRouteArgs(),
+      );
+      return _i1.BottomNavigationScreen(
+        key: args.key,
+        selectedIndex: args.selectedIndex,
+      );
+    },
+  );
+}
+
+class BottomNavigationRouteArgs {
+  const BottomNavigationRouteArgs({this.key, this.selectedIndex = 0});
+
+  final _i9.Key? key;
+
+  final int selectedIndex;
+
+  @override
+  String toString() {
+    return 'BottomNavigationRouteArgs{key: $key, selectedIndex: $selectedIndex}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! BottomNavigationRouteArgs) return false;
+    return key == other.key && selectedIndex == other.selectedIndex;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ selectedIndex.hashCode;
+}
+
+/// generated route for
+/// [_i2.CreateAccountScreen]
 class CreateAccountRoute extends _i8.PageRouteInfo<void> {
   const CreateAccountRoute({List<_i8.PageRouteInfo>? children})
     : super(CreateAccountRoute.name, initialChildren: children);
@@ -38,13 +94,13 @@ class CreateAccountRoute extends _i8.PageRouteInfo<void> {
   static _i8.PageInfo page = _i8.PageInfo(
     name,
     builder: (data) {
-      return const _i1.CreateAccountScreen();
+      return const _i2.CreateAccountScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i2.CreateNewPasswordScreen]
+/// [_i3.CreateNewPasswordScreen]
 class CreateNewPasswordRoute extends _i8.PageRouteInfo<void> {
   const CreateNewPasswordRoute({List<_i8.PageRouteInfo>? children})
     : super(CreateNewPasswordRoute.name, initialChildren: children);
@@ -54,13 +110,13 @@ class CreateNewPasswordRoute extends _i8.PageRouteInfo<void> {
   static _i8.PageInfo page = _i8.PageInfo(
     name,
     builder: (data) {
-      return const _i2.CreateNewPasswordScreen();
+      return const _i3.CreateNewPasswordScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i3.GetHelpScreen]
+/// [_i4.GetHelpScreen]
 class GetHelpRoute extends _i8.PageRouteInfo<void> {
   const GetHelpRoute({List<_i8.PageRouteInfo>? children})
     : super(GetHelpRoute.name, initialChildren: children);
@@ -70,23 +126,7 @@ class GetHelpRoute extends _i8.PageRouteInfo<void> {
   static _i8.PageInfo page = _i8.PageInfo(
     name,
     builder: (data) {
-      return const _i3.GetHelpScreen();
-    },
-  );
-}
-
-/// generated route for
-/// [_i4.HomeScreen]
-class HomeRoute extends _i8.PageRouteInfo<void> {
-  const HomeRoute({List<_i8.PageRouteInfo>? children})
-    : super(HomeRoute.name, initialChildren: children);
-
-  static const String name = 'HomeRoute';
-
-  static _i8.PageInfo page = _i8.PageInfo(
-    name,
-    builder: (data) {
-      return const _i4.HomeScreen();
+      return const _i4.GetHelpScreen();
     },
   );
 }

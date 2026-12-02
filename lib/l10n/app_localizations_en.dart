@@ -258,7 +258,128 @@ class AppLocalizationsEn extends AppLocalizations {
   String get navClaims => 'Claims';
 
   @override
+  String get navProviders => 'Providers';
+
+  @override
   String get navProfile => 'Profile';
+
+  @override
+  String get homeGreetingPrefix => 'Good afternoon,';
+
+  @override
+  String get homeSampleFirstName => 'Fatima';
+
+  @override
+  String get homeSampleFullName => 'Fatima Ahmed';
+
+  @override
+  String get homeSampleInitials => 'FA';
+
+  @override
+  String get privilegeBadge => 'Privilege';
+
+  @override
+  String validToPrefix(String date) {
+    return 'Valid to $date';
+  }
+
+  @override
+  String get eCardAction => 'E-Card';
+
+  @override
+  String get eCardSheetTitle => 'Digital Membership E-Card';
+
+  @override
+  String get eCardSheetSubtitle =>
+      'Present this card at any network healthcare provider.';
+
+  @override
+  String get quickActionFindCare => 'Find\nCare';
+
+  @override
+  String get quickActionSubmitClaim => 'Submit\na claim';
+
+  @override
+  String get quickActionYourPolicy => 'Your\npolicy';
+
+  @override
+  String get quickActionTalkToDoctor => 'Talk to\ndoctor';
+
+  @override
+  String get yourClaimsTitle => 'Your claims';
+
+  @override
+  String get viewAllAction => 'View all';
+
+  @override
+  String get claimDentalCheckup => 'Dental check-up';
+
+  @override
+  String get claimMedicalConsultation => 'Medical consultation';
+
+  @override
+  String claimSummaryFormat(String id, String amount) {
+    return 'Claim $id · $amount';
+  }
+
+  @override
+  String get claimStepReceived => 'Received';
+
+  @override
+  String get claimStepInReview => 'In review';
+
+  @override
+  String get claimStepDecision => 'Decision';
+
+  @override
+  String get claimStepCurrent => 'Current';
+
+  @override
+  String get claimStepPending => 'Pending';
+
+  @override
+  String get anytimeBadge => 'Anytime';
+
+  @override
+  String get talkToADoctorTitle => 'Talk to a doctor';
+
+  @override
+  String get callNowAction => 'Call now';
+
+  @override
+  String get notificationsTitle => 'Notifications';
+
+  @override
+  String get providersDirectorySubtitle =>
+      'Search network hospitals, clinics, and pharmacies near you.';
+
+  @override
+  String get claimsOverviewSubtitle =>
+      'Track your submitted reimbursements and pre-approvals.';
+
+  @override
+  String get profileAccountSubtitle =>
+      'Manage your language, policy details, and account session.';
+
+  @override
+  String get languageLabel => 'Language';
+
+  @override
+  String get exitDialogTitle => 'Are you sure you want to exit?';
+
+  @override
+  String get exitDialogMessage => 'You are about to exit the application.';
+
+  @override
+  String get cancelAction => 'Cancel';
+
+  @override
+  String get exitAction => 'Exit';
+
+  @override
+  String comingSoonMessage(String feature) {
+    return '$feature will be available soon.';
+  }
 
   @override
   String get homeWelcomeTitle => 'Welcome back';

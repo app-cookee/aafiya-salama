@@ -18,4 +18,26 @@ class AppImages {
   static const String icLogin = 'assets/images/ic_login.svg';
   static const String icSuccessCircle = 'assets/images/ic_success_circle.svg';
   static const String flagUae = 'assets/images/flag_uae.png';
+  static const String icNavHome = 'assets/images/ic_nav_home.svg';
+  static const String icNavClaims = 'assets/images/ic_nav_claims.svg';
+  static const String icNavProviders = 'assets/images/ic_nav_providers.svg';
+  static const String icNavProfile = 'assets/images/ic_nav_profile.svg';
+  static const String icBell = 'assets/images/ic_bell.svg';
+  static const String cardPulseLine = 'assets/images/card_pulse_line.svg';
+  static const String icQrCode = 'assets/images/ic_qr_code.svg';
+  static const String icFindCare = 'assets/images/ic_find_care.svg';
+  static const String icSubmitClaim = 'assets/images/ic_submit_claim.svg';
+  static const String icYourPolicy = 'assets/images/ic_your_policy.svg';
+  static const String icTalkDoctor = 'assets/images/ic_talk_doctor.svg';
+  static const String icChevronRightAccent =
+      'assets/images/ic_chevron_right_accent.svg';
+  static const String icChevronRightMuted =
+      'assets/images/ic_chevron_right_muted.svg';
+  static const String icClaimCheck = 'assets/images/ic_claim_check.svg';
+  static const String icClaimLineActive =
+      'assets/images/ic_claim_line_active.svg';
+  static const String icClaimLineInactive =
+      'assets/images/ic_claim_line_inactive.svg';
+  static const String bannerTalkToDoctor =
+      'assets/images/banner_talk_to_doctor.png';
 }

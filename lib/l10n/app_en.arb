@@ -99,7 +99,68 @@
   "navHome": "Home",
   "navPolicies": "Policies",
   "navClaims": "Claims",
+  "navProviders": "Providers",
   "navProfile": "Profile",
+  "homeGreetingPrefix": "Good afternoon,",
+  "homeSampleFirstName": "Fatima",
+  "homeSampleFullName": "Fatima Ahmed",
+  "homeSampleInitials": "FA",
+  "privilegeBadge": "Privilege",
+  "validToPrefix": "Valid to {date}",
+  "@validToPrefix": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "eCardAction": "E-Card",
+  "eCardSheetTitle": "Digital Membership E-Card",
+  "eCardSheetSubtitle": "Present this card at any network healthcare provider.",
+  "quickActionFindCare": "Find\nCare",
+  "quickActionSubmitClaim": "Submit\na claim",
+  "quickActionYourPolicy": "Your\npolicy",
+  "quickActionTalkToDoctor": "Talk to\ndoctor",
+  "yourClaimsTitle": "Your claims",
+  "viewAllAction": "View all",
+  "claimDentalCheckup": "Dental check-up",
+  "claimMedicalConsultation": "Medical consultation",
+  "claimSummaryFormat": "Claim {id} · {amount}",
+  "@claimSummaryFormat": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "claimStepReceived": "Received",
+  "claimStepInReview": "In review",
+  "claimStepDecision": "Decision",
+  "claimStepCurrent": "Current",
+  "claimStepPending": "Pending",
+  "anytimeBadge": "Anytime",
+  "talkToADoctorTitle": "Talk to a doctor",
+  "callNowAction": "Call now",
+  "notificationsTitle": "Notifications",
+  "providersDirectorySubtitle": "Search network hospitals, clinics, and pharmacies near you.",
+  "claimsOverviewSubtitle": "Track your submitted reimbursements and pre-approvals.",
+  "profileAccountSubtitle": "Manage your language, policy details, and account session.",
+  "languageLabel": "Language",
+  "exitDialogTitle": "Are you sure you want to exit?",
+  "exitDialogMessage": "You are about to exit the application.",
+  "cancelAction": "Cancel",
+  "exitAction": "Exit",
+  "comingSoonMessage": "{feature} will be available soon.",
+  "@comingSoonMessage": {
+    "placeholders": {
+      "feature": {
+        "type": "String"
+      }
+    }
+  },
   "homeWelcomeTitle": "Welcome back",
   "homeDashboardSubtitle": "Your healthcare & insurance hub is ready.",
   "homePlaceholderCardTitle": "Active Coverage Overview",

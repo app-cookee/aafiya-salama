@@ -257,7 +257,128 @@ class AppLocalizationsAr extends AppLocalizations {
   String get navClaims => 'المطالبات';
 
   @override
+  String get navProviders => 'مقدمو الخدمة';
+
+  @override
   String get navProfile => 'الملف الشخصي';
+
+  @override
+  String get homeGreetingPrefix => 'مساء الخير،';
+
+  @override
+  String get homeSampleFirstName => 'فاطمة';
+
+  @override
+  String get homeSampleFullName => 'فاطمة أحمد';
+
+  @override
+  String get homeSampleInitials => 'ف أ';
+
+  @override
+  String get privilegeBadge => 'بريفليج';
+
+  @override
+  String validToPrefix(String date) {
+    return 'صالح حتى $date';
+  }
+
+  @override
+  String get eCardAction => 'بطاقتي';
+
+  @override
+  String get eCardSheetTitle => 'بطاقة العضوية الإلكترونية';
+
+  @override
+  String get eCardSheetSubtitle =>
+      'اعرض هذه البطاقة لدى أي مزود رعاية صحية ضمن الشبكة.';
+
+  @override
+  String get quickActionFindCare => 'ابحث عن\nرعاية';
+
+  @override
+  String get quickActionSubmitClaim => 'تقديم\nمطالبة';
+
+  @override
+  String get quickActionYourPolicy => 'وثيقة\nالتأمين';
+
+  @override
+  String get quickActionTalkToDoctor => 'تحدث إلى\nطبيب';
+
+  @override
+  String get yourClaimsTitle => 'مطالباتك';
+
+  @override
+  String get viewAllAction => 'عرض الكل';
+
+  @override
+  String get claimDentalCheckup => 'فحص الأسنان';
+
+  @override
+  String get claimMedicalConsultation => 'استشارة طبية';
+
+  @override
+  String claimSummaryFormat(String id, String amount) {
+    return 'مطالبة $id · $amount';
+  }
+
+  @override
+  String get claimStepReceived => 'تم الاستلام';
+
+  @override
+  String get claimStepInReview => 'قيد المراجعة';
+
+  @override
+  String get claimStepDecision => 'القرار';
+
+  @override
+  String get claimStepCurrent => 'الحالية';
+
+  @override
+  String get claimStepPending => 'معلق';
+
+  @override
+  String get anytimeBadge => 'في أي وقت';
+
+  @override
+  String get talkToADoctorTitle => 'تحدث إلى طبيب';
+
+  @override
+  String get callNowAction => 'اتصل الآن';
+
+  @override
+  String get notificationsTitle => 'الإشعارات';
+
+  @override
+  String get providersDirectorySubtitle =>
+      'ابحث عن المستشفيات والعيادات والصيدليات ضمن الشبكة القريبة منك.';
+
+  @override
+  String get claimsOverviewSubtitle =>
+      'تتبع مطالبات الاسترداد والموافقات المسبقة المقدمة.';
+
+  @override
+  String get profileAccountSubtitle =>
+      'إدارة اللغة وتفاصيل الوثيقة وجلسة الحساب.';
+
+  @override
+  String get languageLabel => 'اللغة';
+
+  @override
+  String get exitDialogTitle => 'هل أنت متأكد أنك تريد الخروج؟';
+
+  @override
+  String get exitDialogMessage => 'أنت على وشك الخروج من التطبيق.';
+
+  @override
+  String get cancelAction => 'إلغاء';
+
+  @override
+  String get exitAction => 'خروج';
+
+  @override
+  String comingSoonMessage(String feature) {
+    return 'ستتوفر ميزة $feature قريباً.';
+  }
 
   @override
   String get homeWelcomeTitle => 'مرحباً بعودتك';

@@ -118,7 +118,7 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
       case OtpFlow.signInEmail:
       case OtpFlow.signInPhone:
       case OtpFlow.registerPhone:
-        context.router.replaceAll([const HomeRoute()]);
+        context.router.replaceAll([BottomNavigationRoute()]);
       case OtpFlow.registerEmail:
         context.router.push(
           OtpVerificationRoute(

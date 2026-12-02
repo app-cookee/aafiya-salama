@@ -20,6 +20,6 @@ class AppRouter extends RootStackRouter {
     AutoRoute(page: OtpVerificationRoute.page, path: '/otp-verification'),
     AutoRoute(page: CreateNewPasswordRoute.page, path: '/create-new-password'),
     AutoRoute(page: GetHelpRoute.page, path: '/get-help'),
-    AutoRoute(page: HomeRoute.page, path: '/home'),
+    AutoRoute(page: BottomNavigationRoute.page, path: '/home'),
   ];
 }

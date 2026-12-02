@@ -14,7 +14,8 @@ import 'package:aafiya_salama/src/presentation/views/auth/get_help/get_help_scre
 import 'package:aafiya_salama/src/presentation/views/auth/otp_verification/otp_verification_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/auth/sign_in/sign_in_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/home/home_screen.dart';
-import 'package:aafiya_salama/src/presentation/views/home/widgets/custom_bottom_nav_bar.dart';
+import 'package:aafiya_salama/src/presentation/views/navigation/bottom_navigation_screen.dart';
+import 'package:aafiya_salama/src/presentation/views/navigation/widgets/custom_bottom_nav_bar.dart';
 import 'package:aafiya_salama/src/presentation/views/splash/widgets/medical_pulse_line.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -136,8 +137,62 @@ void main() {
     await tester.tap(find.text('Verify'));
     await tester.pumpAndSettle();
 
+    expect(find.byType(BottomNavigationScreen), findsOneWidget);
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(find.byType(CustomBottomNavBar), findsOneWidget);
+    expect(find.text('Fatima Ahmed'), findsOneWidget);
+    expect(find.text('Privilege'), findsOneWidget);
+    expect(find.text('Your claims'), findsOneWidget);
+    expect(find.text('Talk to a doctor'), findsOneWidget);
+    expect(find.text('Providers'), findsOneWidget);
+  });
+
+  testWidgets('BottomNavigationScreen switches tabs and opens E-Card sheet', (
+    tester,
+  ) async {
+    await pumpApp(tester, locale: 'en');
+    await AppRouter.instance.replaceAll([BottomNavigationRoute()]);
+    await tester.pumpAndSettle();
+
+    expect(find.byType(HomeScreen), findsOneWidget);
+    expect(find.text('Dental check-up'), findsOneWidget);
+
+    await tester.tap(find.text('E-Card'));
+    await tester.pumpAndSettle();
+    expect(find.text('Digital Membership E-Card'), findsOneWidget);
+    await tester.tapAt(const Offset(10, 10));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Claims'));
+    await tester.pumpAndSettle();
+    expect(
+      find.text('Track your submitted reimbursements and pre-approvals.'),
+      findsOneWidget,
+    );
+
+    await tester.tap(find.text('Providers'));
+    await tester.pumpAndSettle();
+    expect(
+      find.text('Search network hospitals, clinics, and pharmacies near you.'),
+      findsOneWidget,
+    );
+
+    await tester.tap(find.text('Profile'));
+    await tester.pumpAndSettle();
+    expect(find.text('Sign Out'), findsOneWidget);
+  });
+
+  testWidgets('BottomNavigationScreen renders Arabic RTL without overflow', (
+    tester,
+  ) async {
+    await pumpApp(tester, locale: 'ar');
+    await AppRouter.instance.replaceAll([BottomNavigationRoute()]);
+    await tester.pumpAndSettle();
+
+    expect(find.text('فاطمة أحمد'), findsOneWidget);
+    expect(find.text('مطالباتك'), findsOneWidget);
+    expect(find.text('تحدث إلى طبيب'), findsOneWidget);
+    expect(tester.takeException(), isNull);
   });
 
   testWidgets(

@@ -43,7 +43,7 @@ class GetHelpScreen extends StatelessWidget {
             child: SingleChildScrollView(
               padding: EdgeInsetsDirectional.fromSTEB(
                 24.dp,
-                16.dp,
+                26.dp,
                 24.dp,
                 24.dp + context.bottomSafeArea,
               ),
@@ -56,9 +56,10 @@ class GetHelpScreen extends StatelessWidget {
                       fontSize: 13.sp,
                       height: 20 / 13,
                       color: colors.textSecondary,
+                      letterSpacing: 0,
                     ),
                   ),
-                  Gap(14.dp),
+                  Gap(13.dp),
                   SupportContactCard(
                     iconAsset: AppImages.icPhone,
                     title: l10n.callUsInsideUae,

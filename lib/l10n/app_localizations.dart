@@ -566,11 +566,233 @@ abstract class AppLocalizations {
   /// **'Claims'**
   String get navClaims;
 
+  /// No description provided for @navProviders.
+  ///
+  /// In en, this message translates to:
+  /// **'Providers'**
+  String get navProviders;
+
   /// No description provided for @navProfile.
   ///
   /// In en, this message translates to:
   /// **'Profile'**
   String get navProfile;
+
+  /// No description provided for @homeGreetingPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Good afternoon,'**
+  String get homeGreetingPrefix;
+
+  /// No description provided for @homeSampleFirstName.
+  ///
+  /// In en, this message translates to:
+  /// **'Fatima'**
+  String get homeSampleFirstName;
+
+  /// No description provided for @homeSampleFullName.
+  ///
+  /// In en, this message translates to:
+  /// **'Fatima Ahmed'**
+  String get homeSampleFullName;
+
+  /// No description provided for @homeSampleInitials.
+  ///
+  /// In en, this message translates to:
+  /// **'FA'**
+  String get homeSampleInitials;
+
+  /// No description provided for @privilegeBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Privilege'**
+  String get privilegeBadge;
+
+  /// No description provided for @validToPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Valid to {date}'**
+  String validToPrefix(String date);
+
+  /// No description provided for @eCardAction.
+  ///
+  /// In en, this message translates to:
+  /// **'E-Card'**
+  String get eCardAction;
+
+  /// No description provided for @eCardSheetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Digital Membership E-Card'**
+  String get eCardSheetTitle;
+
+  /// No description provided for @eCardSheetSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Present this card at any network healthcare provider.'**
+  String get eCardSheetSubtitle;
+
+  /// No description provided for @quickActionFindCare.
+  ///
+  /// In en, this message translates to:
+  /// **'Find\nCare'**
+  String get quickActionFindCare;
+
+  /// No description provided for @quickActionSubmitClaim.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit\na claim'**
+  String get quickActionSubmitClaim;
+
+  /// No description provided for @quickActionYourPolicy.
+  ///
+  /// In en, this message translates to:
+  /// **'Your\npolicy'**
+  String get quickActionYourPolicy;
+
+  /// No description provided for @quickActionTalkToDoctor.
+  ///
+  /// In en, this message translates to:
+  /// **'Talk to\ndoctor'**
+  String get quickActionTalkToDoctor;
+
+  /// No description provided for @yourClaimsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your claims'**
+  String get yourClaimsTitle;
+
+  /// No description provided for @viewAllAction.
+  ///
+  /// In en, this message translates to:
+  /// **'View all'**
+  String get viewAllAction;
+
+  /// No description provided for @claimDentalCheckup.
+  ///
+  /// In en, this message translates to:
+  /// **'Dental check-up'**
+  String get claimDentalCheckup;
+
+  /// No description provided for @claimMedicalConsultation.
+  ///
+  /// In en, this message translates to:
+  /// **'Medical consultation'**
+  String get claimMedicalConsultation;
+
+  /// No description provided for @claimSummaryFormat.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim {id} · {amount}'**
+  String claimSummaryFormat(String id, String amount);
+
+  /// No description provided for @claimStepReceived.
+  ///
+  /// In en, this message translates to:
+  /// **'Received'**
+  String get claimStepReceived;
+
+  /// No description provided for @claimStepInReview.
+  ///
+  /// In en, this message translates to:
+  /// **'In review'**
+  String get claimStepInReview;
+
+  /// No description provided for @claimStepDecision.
+  ///
+  /// In en, this message translates to:
+  /// **'Decision'**
+  String get claimStepDecision;
+
+  /// No description provided for @claimStepCurrent.
+  ///
+  /// In en, this message translates to:
+  /// **'Current'**
+  String get claimStepCurrent;
+
+  /// No description provided for @claimStepPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending'**
+  String get claimStepPending;
+
+  /// No description provided for @anytimeBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Anytime'**
+  String get anytimeBadge;
+
+  /// No description provided for @talkToADoctorTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Talk to a doctor'**
+  String get talkToADoctorTitle;
+
+  /// No description provided for @callNowAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Call now'**
+  String get callNowAction;
+
+  /// No description provided for @notificationsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get notificationsTitle;
+
+  /// No description provided for @providersDirectorySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Search network hospitals, clinics, and pharmacies near you.'**
+  String get providersDirectorySubtitle;
+
+  /// No description provided for @claimsOverviewSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Track your submitted reimbursements and pre-approvals.'**
+  String get claimsOverviewSubtitle;
+
+  /// No description provided for @profileAccountSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage your language, policy details, and account session.'**
+  String get profileAccountSubtitle;
+
+  /// No description provided for @languageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get languageLabel;
+
+  /// No description provided for @exitDialogTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to exit?'**
+  String get exitDialogTitle;
+
+  /// No description provided for @exitDialogMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'You are about to exit the application.'**
+  String get exitDialogMessage;
+
+  /// No description provided for @cancelAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancelAction;
+
+  /// No description provided for @exitAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Exit'**
+  String get exitAction;
+
+  /// No description provided for @comingSoonMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'{feature} will be available soon.'**
+  String comingSoonMessage(String feature);
 
   /// No description provided for @homeWelcomeTitle.
   ///

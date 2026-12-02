@@ -133,6 +133,7 @@ Container(
 ## 7. English (LTR) + Arabic (RTL) Rules
 
 - Use `EdgeInsetsDirectional`, `AlignmentDirectional`, `BorderRadiusDirectional`, and `TextAlign.start` instead of `left`/`right` equivalents so Arabic mirrors automatically.
+- For directional icons or images (chevrons, back/forward arrows, directional illustrations), pass `matchTextDirection: true` directly to `SvgPicture.asset(...)` / `Image.asset(...)` instead of wrapping them in `Transform.flip` with `Directionality.of(context)`.
 - Use `context.l10n` (`AppLocalizations.of(context)!`) for all generic copy, and `brandStrings.<field>.resolve(context)` for brand-variable copy.
 - Configure locale-aware font family selection in `AppTypography` / `AppThemes` (switching cleanly between the English and Arabic font families based on `locale.languageCode`).
 - Keep `Text` inside `Row`s wrapped in `Expanded` or `Flexible` to survive longer Arabic/English translations on `320px` screens.
