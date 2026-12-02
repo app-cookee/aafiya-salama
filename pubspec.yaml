@@ -30,6 +30,9 @@ dependencies:
     git:
       url: https://github.com/Nihal-Cookee/the_responsive_builder
       ref: main
+  file_picker: ^13.4.1
+  image_picker: ^1.2.4
+  easy_stepper: ^1.2.0
 
 dev_dependencies:
   flutter_test:

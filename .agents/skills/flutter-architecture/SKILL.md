@@ -104,6 +104,8 @@ lib/
    *Why:* `bootstrap.dart` enables `SystemUiMode.edgeToEdge` with transparent status & navigation bars (`AnnotatedRegion<SystemUiOverlayStyle>` in `MyApp`). Do **not** wrap standard screen tops with `SafeArea(top: true)`; start screen content with `Gap(6.h)` for consistent status bar clearance, and pad bottom scroll views / sheets / custom bottom nav bars using `context.bottomSafeArea` (`MediaQuery.viewPaddingOf(context).bottom`) or `SafeArea(top: false)` so content clears the device navigation bar.
 10. **ALWAYS use `#8E2432` (`AppColors.red` / `context.brandColors.error`) for any red, and display `CustomToast` from the top.**
    *Why:* Keeps error, required-field, and destructive accents consistent across the app (`#8E2432` only—never `Colors.red` or other red hexes) and ensures validation/feedback toasts drop down cleanly from the top overlay (`Gap(6.h)` below the top edge) using `#8E2432` for errors.
+11. **NEVER edit existing default properties (especially padding, spacing, radii, or sizes) of common (`core/widgets/`) or existing custom widgets.**
+   *Why:* Existing widgets have been hand-tuned to match Figma pixel-for-pixel. Pass existing optional override parameters at the call site, or—only if a new requirement demands it—add new **optional** properties (with the existing behavior preserved as the default) or create a new widget without altering existing defaults.
 
 ---
 

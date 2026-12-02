@@ -413,4 +413,272 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get otpResentMessage => 'تم إرسال رمز تحقق جديد.';
+
+  @override
+  String get submitClaimTitlePrefix => 'تقديم ';
+
+  @override
+  String get submitClaimTitleEmphasis => 'مطالبة';
+
+  @override
+  String get claimStepDetails => 'تفاصيل المطالبة';
+
+  @override
+  String get claimStepSupportingDocs => 'المستندات الداعمة';
+
+  @override
+  String get claimStepBankDetails => 'البيانات البنكية';
+
+  @override
+  String get claimStepReviewSubmit => 'المراجعة والإرسال';
+
+  @override
+  String get claimCountryLabel => 'الدولة';
+
+  @override
+  String get claimCountryHint => 'اختر الدولة';
+
+  @override
+  String get claimTreatmentReceiverLabel => 'من تلقى العلاج؟';
+
+  @override
+  String get claimTreatmentReceiverHint => 'اختر العضو';
+
+  @override
+  String get claimCareTypeLabel => 'ما نوع الرعاية التي تلقيتها؟';
+
+  @override
+  String get claimCareTypeHint => 'اختر نوع الرعاية';
+
+  @override
+  String get claimHospitalLabel => 'مكان تلقي العلاج';
+
+  @override
+  String get claimHospitalHint => 'أدخل اسم المستشفى';
+
+  @override
+  String get claimDoctorLabel => 'من الطبيب الذي عالجك؟';
+
+  @override
+  String get claimDoctorHint => 'أدخل اسم الطبيب';
+
+  @override
+  String get claimDateOfVisitLabel => 'تاريخ الزيارة';
+
+  @override
+  String get claimDateOfVisitHint => 'DD-MM-YYYY';
+
+  @override
+  String get claimAmountPaidLabel => 'المبلغ المدفوع';
+
+  @override
+  String get nextAction => 'التالي';
+
+  @override
+  String get uploadMedicalReportLabel => 'تحميل التقرير الطبي';
+
+  @override
+  String get uploadMedicalReportAction => 'إرفاق التقرير الطبي هنا';
+
+  @override
+  String get uploadReceiptLabel => 'تحميل الإيصال / إثبات الدفع';
+
+  @override
+  String get uploadReceiptAction => 'إرفاق إثبات الدفع';
+
+  @override
+  String get uploadPrescriptionLabel => 'تحميل الوصفة الطبية';
+
+  @override
+  String get uploadPrescriptionAction => 'إرفاق الوصفة الطبية هنا';
+
+  @override
+  String get uploadLabResultsLabel => 'تحميل نتائج المختبر';
+
+  @override
+  String get uploadLabResultsAction => 'إرفاق نتائج المختبر هنا';
+
+  @override
+  String get uploadOtherDocsLabel => 'تحميل مستندات داعمة أخرى';
+
+  @override
+  String get uploadOtherDocsAction => 'إرفاق مستندات أخرى';
+
+  @override
+  String get uploadFormatHint => 'PDF أو JPG أو PNG • حتى 5 ميجابايت';
+
+  @override
+  String get uploadOptionTitlePrefix => 'اختر ';
+
+  @override
+  String get uploadOptionTitleEmphasis => 'طريقة التحميل';
+
+  @override
+  String get uploadOptionCamera => 'الكاميرا';
+
+  @override
+  String get uploadOptionFiles => 'الملفات';
+
+  @override
+  String get uploadStatusComplete => 'مكتمل';
+
+  @override
+  String get uploadStatusUploading => 'جارٍ التحميل...';
+
+  @override
+  String get uploadStatusFailed => 'فشل';
+
+  @override
+  String get validationUploadRequiredDocs =>
+      'يرجى إرفاق التقرير الطبي وإثبات الدفع.';
+
+  @override
+  String get validationFileTooLarge =>
+      'يجب أن يكون حجم الملف 5 ميجابايت أو أقل.';
+
+  @override
+  String get savedBankAccountsTitle => 'الحسابات البنكية المحفوظة مسبقاً';
+
+  @override
+  String get savedBankAccountsSubtitle =>
+      'اختر حسابك البنكي المفضل أو أضف حساباً جديداً لاستلام مبلغ المطالبة.';
+
+  @override
+  String get useThisBankAccountAction => 'استخدم هذا الحساب البنكي';
+
+  @override
+  String get ibanNoLabel => 'رقم الآيبان';
+
+  @override
+  String get accountNoLabel => 'رقم الحساب';
+
+  @override
+  String get bankAccountHolderLabel => 'اسم صاحب الحساب';
+
+  @override
+  String get bankAccountHolderHint => 'الاسم كما يظهر في الحساب';
+
+  @override
+  String get bankNameLabel => 'اسم البنك';
+
+  @override
+  String get bankNameHint => 'اختر البنك';
+
+  @override
+  String get currencyLabel => 'العملة';
+
+  @override
+  String get currencyHint => 'اختر العملة';
+
+  @override
+  String get bankBranchLabel => 'فرع البنك';
+
+  @override
+  String get bankBranchHint => 'اسم الفرع';
+
+  @override
+  String get ibanLabel => 'رقم الآيبان';
+
+  @override
+  String get ibanHint => 'AE00 0000 0000 0000 0000 000';
+
+  @override
+  String get accountNoFieldLabel => 'رقم الحساب';
+
+  @override
+  String get accountNoHint => '0000 0000 0000 000';
+
+  @override
+  String get swiftCodeLabel => 'رمز السويفت';
+
+  @override
+  String get swiftCodeHint => 'xxxxxxxxx';
+
+  @override
+  String get reviewAlmostThereTitle => 'أوشكت على الانتهاء';
+
+  @override
+  String get reviewAlmostThereSubtitle =>
+      'يرجى مراجعة التفاصيل والتأكد من صحة جميع المعلومات قبل تقديم المطالبة.';
+
+  @override
+  String get reviewTreatmentReceivedBy => 'المستفيد من العلاج';
+
+  @override
+  String get reviewDateOfVisit => 'تاريخ الزيارة';
+
+  @override
+  String get reviewBenefit => 'المنفعة';
+
+  @override
+  String get reviewWhere => 'مكان العلاج';
+
+  @override
+  String get reviewDoctor => 'الطبيب';
+
+  @override
+  String get reviewAmountPaid => 'المبلغ المدفوع';
+
+  @override
+  String get reviewAccountHolder => 'صاحب الحساب';
+
+  @override
+  String get reviewBankBranch => 'فرع البنك';
+
+  @override
+  String get reviewDocumentsTitle => 'المستندات';
+
+  @override
+  String get docTabMedicalReport => 'التقرير الطبي';
+
+  @override
+  String get docTabPrescription => 'الوصفة الطبية';
+
+  @override
+  String get docTabReceipt => 'الإيصال';
+
+  @override
+  String get docTabLabResults => 'نتائج المختبر';
+
+  @override
+  String get docTabOther => 'مستندات أخرى';
+
+  @override
+  String get reviewDisclaimerPrefix => 'بتقديم هذا النموذج...';
+
+  @override
+  String get readMoreAction => 'اقرأ المزيد';
+
+  @override
+  String get submitClaimAction => 'تقديم المطالبة';
+
+  @override
+  String get validationAcceptDisclaimer =>
+      'يرجى الموافقة على إقرار تقديم المطالبة للمتابعة.';
+
+  @override
+  String get claimDisclaimerTitlePrefix => 'إقرار ';
+
+  @override
+  String get claimDisclaimerTitleEmphasis => 'تقديم المطالبة';
+
+  @override
+  String get claimDisclaimerBody =>
+      'بتقديم هذا النموذج، أؤكد أنني المريض المعني أو، في حال كان المريض قاصراً، أنني أحد الوالدين أو الوصي القانوني للمريض. أطلب الحصول على المنافع بموجب هذه المطالبة وأقر بأن جميع المعلومات والتفاصيل الداعمة المقدمة صحيحة ودقيقة وكاملة حسب علمي واعتقادي. كما أفوّض وأوافق لأي طبيب أو أخصائي رعاية صحية أو مستشفى أو عيادة أو مؤسسة طبية ذات صلة بالإفصاح والمناقشة وتزويد شركة التأمين و/أو المسؤول بأي معلومات تتعلق بالحالة الطبية للمريض والعلاج والسجلات الصحية والتاريخ الطبي ومعلومات الخروج، سواء كانت سابقة أو حالية، لغرض تقييم ومعالجة وإدارة هذه المطالبة. وأقر وأوافق على أن النسخة المصورة أو الممسوحة ضوئياً أو الإلكترونية من هذا التفويض والموافقة تُعد صالحة وملزمة وقابلة للتنفيذ مثل المستند الأصلي الموقع.';
+
+  @override
+  String get okayAction => 'حسناً';
+
+  @override
+  String get claimSuccessTitleTop => 'تم تقديم المطالبة';
+
+  @override
+  String get claimSuccessTitleBottom => 'بنجاح';
+
+  @override
+  String get claimSuccessSubtitle =>
+      'تم تقديم مطالبتك بنجاح. سيقوم فريقنا بمراجعتها وإبلاغك بمستجداتها.';
+
+  @override
+  String get backToHomeAction => 'العودة إلى الرئيسية';
 }

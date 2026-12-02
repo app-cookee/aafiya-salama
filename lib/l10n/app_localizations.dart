@@ -853,6 +853,528 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'A new verification code has been sent.'**
   String get otpResentMessage;
+
+  /// No description provided for @submitClaimTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit a '**
+  String get submitClaimTitlePrefix;
+
+  /// No description provided for @submitClaimTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'claim'**
+  String get submitClaimTitleEmphasis;
+
+  /// No description provided for @claimStepDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim Details'**
+  String get claimStepDetails;
+
+  /// No description provided for @claimStepSupportingDocs.
+  ///
+  /// In en, this message translates to:
+  /// **'Supporting Docs'**
+  String get claimStepSupportingDocs;
+
+  /// No description provided for @claimStepBankDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank Details'**
+  String get claimStepBankDetails;
+
+  /// No description provided for @claimStepReviewSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Review & Submit'**
+  String get claimStepReviewSubmit;
+
+  /// No description provided for @claimCountryLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Country'**
+  String get claimCountryLabel;
+
+  /// No description provided for @claimCountryHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select country'**
+  String get claimCountryHint;
+
+  /// No description provided for @claimTreatmentReceiverLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Who received the treatment?'**
+  String get claimTreatmentReceiverLabel;
+
+  /// No description provided for @claimTreatmentReceiverHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select member'**
+  String get claimTreatmentReceiverHint;
+
+  /// No description provided for @claimCareTypeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'What kind of care did you receive?'**
+  String get claimCareTypeLabel;
+
+  /// No description provided for @claimCareTypeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select care type'**
+  String get claimCareTypeHint;
+
+  /// No description provided for @claimHospitalLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Where you were treated'**
+  String get claimHospitalLabel;
+
+  /// No description provided for @claimHospitalHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter hospital name'**
+  String get claimHospitalHint;
+
+  /// No description provided for @claimDoctorLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Which doctor treated you?'**
+  String get claimDoctorLabel;
+
+  /// No description provided for @claimDoctorHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter doctor name'**
+  String get claimDoctorHint;
+
+  /// No description provided for @claimDateOfVisitLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Date of visit'**
+  String get claimDateOfVisitLabel;
+
+  /// No description provided for @claimDateOfVisitHint.
+  ///
+  /// In en, this message translates to:
+  /// **'DD-MM-YYYY'**
+  String get claimDateOfVisitHint;
+
+  /// No description provided for @claimAmountPaidLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount you paid'**
+  String get claimAmountPaidLabel;
+
+  /// No description provided for @nextAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get nextAction;
+
+  /// No description provided for @uploadMedicalReportLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload your medical report'**
+  String get uploadMedicalReportLabel;
+
+  /// No description provided for @uploadMedicalReportAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach medical report here'**
+  String get uploadMedicalReportAction;
+
+  /// No description provided for @uploadReceiptLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload receipt / Proof of payment'**
+  String get uploadReceiptLabel;
+
+  /// No description provided for @uploadReceiptAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach proof of payment'**
+  String get uploadReceiptAction;
+
+  /// No description provided for @uploadPrescriptionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload your prescription'**
+  String get uploadPrescriptionLabel;
+
+  /// No description provided for @uploadPrescriptionAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach prescription here'**
+  String get uploadPrescriptionAction;
+
+  /// No description provided for @uploadLabResultsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload your lab results'**
+  String get uploadLabResultsLabel;
+
+  /// No description provided for @uploadLabResultsAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach lab results here'**
+  String get uploadLabResultsAction;
+
+  /// No description provided for @uploadOtherDocsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload other supporting documents'**
+  String get uploadOtherDocsLabel;
+
+  /// No description provided for @uploadOtherDocsAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach other docs'**
+  String get uploadOtherDocsAction;
+
+  /// No description provided for @uploadFormatHint.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF, JPG or PNG • Up to 5 MB'**
+  String get uploadFormatHint;
+
+  /// No description provided for @uploadOptionTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Select a '**
+  String get uploadOptionTitlePrefix;
+
+  /// No description provided for @uploadOptionTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'upload option'**
+  String get uploadOptionTitleEmphasis;
+
+  /// No description provided for @uploadOptionCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera'**
+  String get uploadOptionCamera;
+
+  /// No description provided for @uploadOptionFiles.
+  ///
+  /// In en, this message translates to:
+  /// **'Files'**
+  String get uploadOptionFiles;
+
+  /// No description provided for @uploadStatusComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete'**
+  String get uploadStatusComplete;
+
+  /// No description provided for @uploadStatusUploading.
+  ///
+  /// In en, this message translates to:
+  /// **'Uploading...'**
+  String get uploadStatusUploading;
+
+  /// No description provided for @uploadStatusFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Failed'**
+  String get uploadStatusFailed;
+
+  /// No description provided for @validationUploadRequiredDocs.
+  ///
+  /// In en, this message translates to:
+  /// **'Please attach your medical report and proof of payment.'**
+  String get validationUploadRequiredDocs;
+
+  /// No description provided for @validationFileTooLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'File must be 5 MB or smaller.'**
+  String get validationFileTooLarge;
+
+  /// No description provided for @savedBankAccountsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Previously Saved Bank Accounts'**
+  String get savedBankAccountsTitle;
+
+  /// No description provided for @savedBankAccountsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Select your preferred bank account, or add a new one to receive your claim amount.'**
+  String get savedBankAccountsSubtitle;
+
+  /// No description provided for @useThisBankAccountAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Use this bank account'**
+  String get useThisBankAccountAction;
+
+  /// No description provided for @ibanNoLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'IBAN No'**
+  String get ibanNoLabel;
+
+  /// No description provided for @accountNoLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Account No'**
+  String get accountNoLabel;
+
+  /// No description provided for @bankAccountHolderLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Account holder name'**
+  String get bankAccountHolderLabel;
+
+  /// No description provided for @bankAccountHolderHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Name as it appears on the account'**
+  String get bankAccountHolderHint;
+
+  /// No description provided for @bankNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank name'**
+  String get bankNameLabel;
+
+  /// No description provided for @bankNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select bank'**
+  String get bankNameHint;
+
+  /// No description provided for @currencyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Currency'**
+  String get currencyLabel;
+
+  /// No description provided for @currencyHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select currency'**
+  String get currencyHint;
+
+  /// No description provided for @bankBranchLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank branch'**
+  String get bankBranchLabel;
+
+  /// No description provided for @bankBranchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Branch name'**
+  String get bankBranchHint;
+
+  /// No description provided for @ibanLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'IBAN'**
+  String get ibanLabel;
+
+  /// No description provided for @ibanHint.
+  ///
+  /// In en, this message translates to:
+  /// **'AE00 0000 0000 0000 0000 000'**
+  String get ibanHint;
+
+  /// No description provided for @accountNoFieldLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Account No'**
+  String get accountNoFieldLabel;
+
+  /// No description provided for @accountNoHint.
+  ///
+  /// In en, this message translates to:
+  /// **'0000 0000 0000 000'**
+  String get accountNoHint;
+
+  /// No description provided for @swiftCodeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'SWIFT code'**
+  String get swiftCodeLabel;
+
+  /// No description provided for @swiftCodeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'xxxxxxxxx'**
+  String get swiftCodeHint;
+
+  /// No description provided for @reviewAlmostThereTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Almost there'**
+  String get reviewAlmostThereTitle;
+
+  /// No description provided for @reviewAlmostThereSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Please take a moment to review your details. Make sure everything looks correct before submitting your claim.'**
+  String get reviewAlmostThereSubtitle;
+
+  /// No description provided for @reviewTreatmentReceivedBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Treatment received by'**
+  String get reviewTreatmentReceivedBy;
+
+  /// No description provided for @reviewDateOfVisit.
+  ///
+  /// In en, this message translates to:
+  /// **'Date of visit'**
+  String get reviewDateOfVisit;
+
+  /// No description provided for @reviewBenefit.
+  ///
+  /// In en, this message translates to:
+  /// **'Benefit'**
+  String get reviewBenefit;
+
+  /// No description provided for @reviewWhere.
+  ///
+  /// In en, this message translates to:
+  /// **'Where'**
+  String get reviewWhere;
+
+  /// No description provided for @reviewDoctor.
+  ///
+  /// In en, this message translates to:
+  /// **'Doctor'**
+  String get reviewDoctor;
+
+  /// No description provided for @reviewAmountPaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount paid'**
+  String get reviewAmountPaid;
+
+  /// No description provided for @reviewAccountHolder.
+  ///
+  /// In en, this message translates to:
+  /// **'Account Holder'**
+  String get reviewAccountHolder;
+
+  /// No description provided for @reviewBankBranch.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank Branch'**
+  String get reviewBankBranch;
+
+  /// No description provided for @reviewDocumentsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Documents'**
+  String get reviewDocumentsTitle;
+
+  /// No description provided for @docTabMedicalReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Medical Report'**
+  String get docTabMedicalReport;
+
+  /// No description provided for @docTabPrescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Prescription'**
+  String get docTabPrescription;
+
+  /// No description provided for @docTabReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Receipt'**
+  String get docTabReceipt;
+
+  /// No description provided for @docTabLabResults.
+  ///
+  /// In en, this message translates to:
+  /// **'Lab Results'**
+  String get docTabLabResults;
+
+  /// No description provided for @docTabOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other Docs'**
+  String get docTabOther;
+
+  /// No description provided for @reviewDisclaimerPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'By submitting this form...'**
+  String get reviewDisclaimerPrefix;
+
+  /// No description provided for @readMoreAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Read More'**
+  String get readMoreAction;
+
+  /// No description provided for @submitClaimAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit claim'**
+  String get submitClaimAction;
+
+  /// No description provided for @validationAcceptDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Please accept the claim submission disclaimer to continue.'**
+  String get validationAcceptDisclaimer;
+
+  /// No description provided for @claimDisclaimerTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim submission '**
+  String get claimDisclaimerTitlePrefix;
+
+  /// No description provided for @claimDisclaimerTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'disclaimer'**
+  String get claimDisclaimerTitleEmphasis;
+
+  /// No description provided for @claimDisclaimerBody.
+  ///
+  /// In en, this message translates to:
+  /// **'By submitting this form, I confirm that I am the patient concerned or, where the patient is under age, the patient\'s parent or legal guardian. I am requesting benefits under this claim and certify that all information and supporting details provided are, to the best of my knowledge and belief, true, accurate, and complete. I further authorize and consent to any physician, healthcare professional, hospital, clinic, or other relevant medical institution to release, discuss, and provide to the Insurer and/or Administrator any information relating to the patient\'s medical condition, treatment, healthcare records, medical history, and discharge information, whether historical or current, for the purpose of evaluating, processing, and administering this claim. I acknowledge and agree that a photocopy, scanned copy, or electronic copy of this authorization and consent shall be considered as valid, binding, and enforceable as the original signed document.'**
+  String get claimDisclaimerBody;
+
+  /// No description provided for @okayAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Okay'**
+  String get okayAction;
+
+  /// No description provided for @claimSuccessTitleTop.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim Submitted'**
+  String get claimSuccessTitleTop;
+
+  /// No description provided for @claimSuccessTitleBottom.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get claimSuccessTitleBottom;
+
+  /// No description provided for @claimSuccessSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your claim has been submitted. Our team will review it and keep you updated on its progress.'**
+  String get claimSuccessSubtitle;
+
+  /// No description provided for @backToHomeAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to home'**
+  String get backToHomeAction;
 }
 
 class _AppLocalizationsDelegate

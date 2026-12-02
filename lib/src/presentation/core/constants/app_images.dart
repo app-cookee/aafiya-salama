@@ -40,4 +40,19 @@ class AppImages {
       'assets/images/ic_claim_line_inactive.svg';
   static const String bannerTalkToDoctor =
       'assets/images/banner_talk_to_doctor.png';
+  static const String icUpload = 'assets/images/ic_upload.svg';
+  static const String icCamera = 'assets/images/ic_camera.svg';
+  static const String icFolder = 'assets/images/ic_folder.svg';
+  static const String icTrash = 'assets/images/ic_trash.svg';
+  static const String icCheckCircle = 'assets/images/ic_check_circle.svg';
+  static const String icXCircle = 'assets/images/ic_x_circle.svg';
+  static const String icUploadCloud = 'assets/images/ic_upload_cloud.svg';
+  static const String icBank = 'assets/images/ic_bank.svg';
+  static const String icDocMedicalReport =
+      'assets/images/ic_doc_medical_report.svg';
+  static const String icDocReceipt = 'assets/images/ic_doc_receipt.svg';
+  static const String icDocPrescription =
+      'assets/images/ic_doc_prescription.svg';
+  static const String icDocLabResults = 'assets/images/ic_doc_lab_results.svg';
+  static const String icDocOther = 'assets/images/ic_doc_other.svg';
 }

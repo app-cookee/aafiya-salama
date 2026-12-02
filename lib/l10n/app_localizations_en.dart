@@ -414,4 +414,271 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get otpResentMessage => 'A new verification code has been sent.';
+
+  @override
+  String get submitClaimTitlePrefix => 'Submit a ';
+
+  @override
+  String get submitClaimTitleEmphasis => 'claim';
+
+  @override
+  String get claimStepDetails => 'Claim Details';
+
+  @override
+  String get claimStepSupportingDocs => 'Supporting Docs';
+
+  @override
+  String get claimStepBankDetails => 'Bank Details';
+
+  @override
+  String get claimStepReviewSubmit => 'Review & Submit';
+
+  @override
+  String get claimCountryLabel => 'Country';
+
+  @override
+  String get claimCountryHint => 'Select country';
+
+  @override
+  String get claimTreatmentReceiverLabel => 'Who received the treatment?';
+
+  @override
+  String get claimTreatmentReceiverHint => 'Select member';
+
+  @override
+  String get claimCareTypeLabel => 'What kind of care did you receive?';
+
+  @override
+  String get claimCareTypeHint => 'Select care type';
+
+  @override
+  String get claimHospitalLabel => 'Where you were treated';
+
+  @override
+  String get claimHospitalHint => 'Enter hospital name';
+
+  @override
+  String get claimDoctorLabel => 'Which doctor treated you?';
+
+  @override
+  String get claimDoctorHint => 'Enter doctor name';
+
+  @override
+  String get claimDateOfVisitLabel => 'Date of visit';
+
+  @override
+  String get claimDateOfVisitHint => 'DD-MM-YYYY';
+
+  @override
+  String get claimAmountPaidLabel => 'Amount you paid';
+
+  @override
+  String get nextAction => 'Next';
+
+  @override
+  String get uploadMedicalReportLabel => 'Upload your medical report';
+
+  @override
+  String get uploadMedicalReportAction => 'Attach medical report here';
+
+  @override
+  String get uploadReceiptLabel => 'Upload receipt / Proof of payment';
+
+  @override
+  String get uploadReceiptAction => 'Attach proof of payment';
+
+  @override
+  String get uploadPrescriptionLabel => 'Upload your prescription';
+
+  @override
+  String get uploadPrescriptionAction => 'Attach prescription here';
+
+  @override
+  String get uploadLabResultsLabel => 'Upload your lab results';
+
+  @override
+  String get uploadLabResultsAction => 'Attach lab results here';
+
+  @override
+  String get uploadOtherDocsLabel => 'Upload other supporting documents';
+
+  @override
+  String get uploadOtherDocsAction => 'Attach other docs';
+
+  @override
+  String get uploadFormatHint => 'PDF, JPG or PNG • Up to 5 MB';
+
+  @override
+  String get uploadOptionTitlePrefix => 'Select a ';
+
+  @override
+  String get uploadOptionTitleEmphasis => 'upload option';
+
+  @override
+  String get uploadOptionCamera => 'Camera';
+
+  @override
+  String get uploadOptionFiles => 'Files';
+
+  @override
+  String get uploadStatusComplete => 'Complete';
+
+  @override
+  String get uploadStatusUploading => 'Uploading...';
+
+  @override
+  String get uploadStatusFailed => 'Failed';
+
+  @override
+  String get validationUploadRequiredDocs =>
+      'Please attach your medical report and proof of payment.';
+
+  @override
+  String get validationFileTooLarge => 'File must be 5 MB or smaller.';
+
+  @override
+  String get savedBankAccountsTitle => 'Previously Saved Bank Accounts';
+
+  @override
+  String get savedBankAccountsSubtitle =>
+      'Select your preferred bank account, or add a new one to receive your claim amount.';
+
+  @override
+  String get useThisBankAccountAction => 'Use this bank account';
+
+  @override
+  String get ibanNoLabel => 'IBAN No';
+
+  @override
+  String get accountNoLabel => 'Account No';
+
+  @override
+  String get bankAccountHolderLabel => 'Account holder name';
+
+  @override
+  String get bankAccountHolderHint => 'Name as it appears on the account';
+
+  @override
+  String get bankNameLabel => 'Bank name';
+
+  @override
+  String get bankNameHint => 'Select bank';
+
+  @override
+  String get currencyLabel => 'Currency';
+
+  @override
+  String get currencyHint => 'Select currency';
+
+  @override
+  String get bankBranchLabel => 'Bank branch';
+
+  @override
+  String get bankBranchHint => 'Branch name';
+
+  @override
+  String get ibanLabel => 'IBAN';
+
+  @override
+  String get ibanHint => 'AE00 0000 0000 0000 0000 000';
+
+  @override
+  String get accountNoFieldLabel => 'Account No';
+
+  @override
+  String get accountNoHint => '0000 0000 0000 000';
+
+  @override
+  String get swiftCodeLabel => 'SWIFT code';
+
+  @override
+  String get swiftCodeHint => 'xxxxxxxxx';
+
+  @override
+  String get reviewAlmostThereTitle => 'Almost there';
+
+  @override
+  String get reviewAlmostThereSubtitle =>
+      'Please take a moment to review your details. Make sure everything looks correct before submitting your claim.';
+
+  @override
+  String get reviewTreatmentReceivedBy => 'Treatment received by';
+
+  @override
+  String get reviewDateOfVisit => 'Date of visit';
+
+  @override
+  String get reviewBenefit => 'Benefit';
+
+  @override
+  String get reviewWhere => 'Where';
+
+  @override
+  String get reviewDoctor => 'Doctor';
+
+  @override
+  String get reviewAmountPaid => 'Amount paid';
+
+  @override
+  String get reviewAccountHolder => 'Account Holder';
+
+  @override
+  String get reviewBankBranch => 'Bank Branch';
+
+  @override
+  String get reviewDocumentsTitle => 'Documents';
+
+  @override
+  String get docTabMedicalReport => 'Medical Report';
+
+  @override
+  String get docTabPrescription => 'Prescription';
+
+  @override
+  String get docTabReceipt => 'Receipt';
+
+  @override
+  String get docTabLabResults => 'Lab Results';
+
+  @override
+  String get docTabOther => 'Other Docs';
+
+  @override
+  String get reviewDisclaimerPrefix => 'By submitting this form...';
+
+  @override
+  String get readMoreAction => 'Read More';
+
+  @override
+  String get submitClaimAction => 'Submit claim';
+
+  @override
+  String get validationAcceptDisclaimer =>
+      'Please accept the claim submission disclaimer to continue.';
+
+  @override
+  String get claimDisclaimerTitlePrefix => 'Claim submission ';
+
+  @override
+  String get claimDisclaimerTitleEmphasis => 'disclaimer';
+
+  @override
+  String get claimDisclaimerBody =>
+      'By submitting this form, I confirm that I am the patient concerned or, where the patient is under age, the patient\'s parent or legal guardian. I am requesting benefits under this claim and certify that all information and supporting details provided are, to the best of my knowledge and belief, true, accurate, and complete. I further authorize and consent to any physician, healthcare professional, hospital, clinic, or other relevant medical institution to release, discuss, and provide to the Insurer and/or Administrator any information relating to the patient\'s medical condition, treatment, healthcare records, medical history, and discharge information, whether historical or current, for the purpose of evaluating, processing, and administering this claim. I acknowledge and agree that a photocopy, scanned copy, or electronic copy of this authorization and consent shall be considered as valid, binding, and enforceable as the original signed document.';
+
+  @override
+  String get okayAction => 'Okay';
+
+  @override
+  String get claimSuccessTitleTop => 'Claim Submitted';
+
+  @override
+  String get claimSuccessTitleBottom => 'Successfully';
+
+  @override
+  String get claimSuccessSubtitle =>
+      'Your claim has been submitted. Our team will review it and keep you updated on its progress.';
+
+  @override
+  String get backToHomeAction => 'Back to home';
 }

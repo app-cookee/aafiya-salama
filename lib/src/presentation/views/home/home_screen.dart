@@ -1,5 +1,6 @@
 import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
+import 'package:aafiya_salama/app/router/app_router.gr.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/claim_status_card.dart';
@@ -9,6 +10,7 @@ import 'package:aafiya_salama/src/presentation/views/home/widgets/home_header.da
 import 'package:aafiya_salama/src/presentation/views/home/widgets/home_quick_actions.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/membership_card.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/talk_to_doctor_banner.dart';
+import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
@@ -86,7 +88,7 @@ class HomeScreen extends StatelessWidget {
             HomeQuickActions(
               onFindCareTap: onFindCare,
               onSubmitClaimTap: () =>
-                  _showFeatureNotice(context, l10n.quickActionSubmitClaim),
+                  context.router.push(const SubmitClaimRoute()),
               onYourPolicyTap: () =>
                   _showFeatureNotice(context, l10n.quickActionYourPolicy),
               onTalkToDoctorTap: () =>

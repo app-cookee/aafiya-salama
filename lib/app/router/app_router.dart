@@ -21,5 +21,6 @@ class AppRouter extends RootStackRouter {
     AutoRoute(page: CreateNewPasswordRoute.page, path: '/create-new-password'),
     AutoRoute(page: GetHelpRoute.page, path: '/get-help'),
     AutoRoute(page: BottomNavigationRoute.page, path: '/home'),
+    AutoRoute(page: SubmitClaimRoute.page, path: '/submit-claim'),
   ];
 }
