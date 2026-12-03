@@ -25,6 +25,10 @@ Future<void> bootstrap(BrandConfig brandConfig) async {
 
   FlutterError.onError = (details) {
     FlutterError.presentError(details);
+    debugPrint('FlutterError: ${details.exceptionAsString()}');
+    if (details.stack != null) {
+      debugPrint(details.stack.toString());
+    }
     log(
       'FlutterError: ${details.exceptionAsString()}',
       stackTrace: details.stack,
@@ -32,6 +36,7 @@ Future<void> bootstrap(BrandConfig brandConfig) async {
   };
 
   PlatformDispatcher.instance.onError = (error, stack) {
+    debugPrint('Uncaught async error: $error\n$stack');
     log('Uncaught async error: $error', stackTrace: stack);
     return true;
   };

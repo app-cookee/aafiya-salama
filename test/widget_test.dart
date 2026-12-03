@@ -14,6 +14,7 @@ import 'package:aafiya_salama/src/presentation/views/auth/get_help/get_help_scre
 import 'package:aafiya_salama/src/presentation/views/auth/otp_verification/otp_verification_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/auth/sign_in/sign_in_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/home/home_screen.dart';
+import 'package:aafiya_salama/src/presentation/views/home/widgets/e_card_dialog.dart';
 import 'package:aafiya_salama/src/presentation/views/navigation/bottom_navigation_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/navigation/widgets/custom_bottom_nav_bar.dart';
 import 'package:aafiya_salama/src/presentation/views/splash/widgets/medical_pulse_line.dart';
@@ -159,9 +160,12 @@ void main() {
 
     await tester.tap(find.text('E-Card'));
     await tester.pumpAndSettle();
-    expect(find.text('Digital Membership E-Card'), findsOneWidget);
+    expect(find.byType(ECardDialog), findsOneWidget);
+    await tester.tapAt(const Offset(10, 10));
     await tester.tapAt(const Offset(10, 10));
     await tester.pumpAndSettle();
+    expect(find.byType(ECardDialog), findsNothing);
+    expect(find.byType(HomeScreen), findsOneWidget);
 
     await tester.tap(find.text('Claims'));
     await tester.pumpAndSettle();

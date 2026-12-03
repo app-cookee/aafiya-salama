@@ -62,4 +62,6 @@ class AppImages {
       'assets/images/ic_chevron_right_thin.svg';
   static const String icChevronLeftLg = 'assets/images/ic_chevron_left_lg.svg';
   static const String icHomeOutline = 'assets/images/ic_home_outline.svg';
+  static const String icClose = 'assets/images/ic_close.svg';
+  static const String cardDummy = 'assets/images/card_dummy.png';
 }

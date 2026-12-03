@@ -5,7 +5,7 @@ import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/claim_status_card.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/claims_section.dart';
-import 'package:aafiya_salama/src/presentation/views/home/widgets/e_card_bottom_sheet.dart';
+import 'package:aafiya_salama/src/presentation/views/home/widgets/e_card_dialog.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/home_header.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/home_quick_actions.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/membership_card.dart';
@@ -77,13 +77,7 @@ class HomeScreen extends StatelessWidget {
               memberId: l10n.memberIdHint,
               validToDate: '31 Dec 2027',
               tierLabel: l10n.privilegeBadge,
-              onECardTap: () => ECardBottomSheet.show(
-                context,
-                memberName: l10n.homeSampleFullName,
-                memberId: l10n.memberIdHint,
-                validToDate: '31 Dec 2027',
-                tierLabel: l10n.privilegeBadge,
-              ),
+              onECardTap: () => ECardDialog.show(context),
             ),
             HomeQuickActions(
               onFindCareTap: onFindCare,
