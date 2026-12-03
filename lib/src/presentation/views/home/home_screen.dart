@@ -3,7 +3,9 @@ import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
+import 'package:aafiya_salama/src/presentation/views/claims/models/claim_models.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/claim_status_card.dart';
+import 'package:aafiya_salama/src/presentation/views/submit_claim/models/submit_claim_form_data.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/claims_section.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/e_card_dialog.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/home_header.dart';
@@ -91,7 +93,40 @@ class HomeScreen extends StatelessWidget {
             ClaimsSection(
               claims: claims,
               onViewAllTap: onViewAllClaims,
-              onClaimTap: (_) => onViewAllClaims(),
+              onClaimTap: (item) => context.router.push(
+                ClaimDetailsRoute(
+                  record: ClaimRecord(
+                    id: item.claimId,
+                    title: item.title,
+                    clinicName: l10n.sampleClinicName,
+                    summaryAmount: item.amount,
+                    listAmount: 'AED 260',
+                    receivedDate: item.receivedDate,
+                    dateOfVisit: '04 Oct 2026',
+                    where: l10n.sampleHospitalName,
+                    doctor: l10n.sampleDoctorShortName,
+                    amountPaid: 'AED 180',
+                    amountApproved: l10n.claimNotYetDecided,
+                    category: ClaimCategoryTab.reimbursement,
+                    status: ClaimStatus.inReview,
+                    iconType: ClaimIconType.medical,
+                    memberName: l10n.sampleMemberSpouseName,
+                    memberInitials: 'AK',
+                    memberRelation: l10n.sampleMemberSpouseRelation,
+                    memberMaskedId: '•••• 8031',
+                    documents: const [
+                      UploadedClaimFile(
+                        id: 'home-doc-1',
+                        name: 'Name_of_document.pdf',
+                        sizeBytes: 204800,
+                        extensionLabel: 'PDF',
+                        category: ClaimDocumentCategory.medicalReport,
+                        status: ClaimUploadStatus.complete,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
             ),
             TalkToDoctorBanner(
               onCallNowTap: () =>

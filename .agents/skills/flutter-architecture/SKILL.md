@@ -106,6 +106,8 @@ lib/
    *Why:* Keeps error, required-field, and destructive accents consistent across the app (`#8E2432` only—never `Colors.red` or other red hexes) and ensures validation/feedback toasts drop down cleanly from the top overlay (`Gap(6.h)` below the top edge) using `#8E2432` for errors.
 11. **NEVER edit existing default properties (especially padding, spacing, radii, or sizes) of common (`core/widgets/`) or existing custom widgets.**
    *Why:* Existing widgets have been hand-tuned to match Figma pixel-for-pixel. Pass existing optional override parameters at the call site, or—only if a new requirement demands it—add new **optional** properties (with the existing behavior preserved as the default) or create a new widget without altering existing defaults.
+12. **NEVER fabricate or hand-draw missing PNG/SVG image assets when implementing from Figma screenshots or CSS.**
+   *Why:* Hand-created placeholder SVGs/images diverge from the real brand/design assets. Reuse existing assets from `AppImages` / `BrandAssets` where they already exist; for any icon, illustration, or image in the screenshot/CSS that is not yet in `assets/`, use a clean temporary fallback or placeholder in code and explicitly list every missing image/asset needed at the end of your response so the user can supply the real files.
 
 ---
 

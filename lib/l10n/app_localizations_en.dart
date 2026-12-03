@@ -681,4 +681,85 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get backToHomeAction => 'Back to home';
+
+  @override
+  String get claimsHeaderPrefix => 'My ';
+
+  @override
+  String get claimsHeaderClaimsEmphasis => 'claims';
+
+  @override
+  String get claimsHeaderPreApprovalsEmphasis => 'pre-approvals';
+
+  @override
+  String get claimsTabReimbursement => 'Reimbursement';
+
+  @override
+  String get claimsTabPreApprovals => 'Pre-approvals';
+
+  @override
+  String get claimFilterAll => 'All';
+
+  @override
+  String get claimStatusApproved => 'Approved';
+
+  @override
+  String get claimStatusDeclined => 'Declined';
+
+  @override
+  String get claimsEmptyMessage => 'No claims found for the selected filter.';
+
+  @override
+  String get claimDetailsPrefix => 'Claim ';
+
+  @override
+  String get approvalDetailsPrefix => 'Approval ';
+
+  @override
+  String get detailsEmphasis => 'details';
+
+  @override
+  String get claimMemberTitle => 'Member';
+
+  @override
+  String get claimDetailsCardTitle => 'Claim';
+
+  @override
+  String get approvalDetailsCardTitle => 'Approval';
+
+  @override
+  String get claimTypeLabel => 'Type';
+
+  @override
+  String get claimTypePreApproval => 'Pre-approval';
+
+  @override
+  String get claimAmountApprovedLabel => 'Amount approved';
+
+  @override
+  String get claimNotYetDecided => 'Not yet decided';
+
+  @override
+  String get downloadAllDocumentsAction => 'Download all documents';
+
+  @override
+  String get downloadApprovalDetailsAction => 'Download approval details';
+
+  @override
+  String get sampleClinicName => 'Family dental clinic';
+
+  @override
+  String get sampleHospitalName => 'Medical Clinic';
+
+  @override
+  String get sampleDoctorShortName => 'Ahmed';
+
+  @override
+  String get sampleMemberSpouseName => 'Aisha Khalid';
+
+  @override
+  String get sampleMemberSpouseRelation => 'Spouse';
+
+  @override
+  String get submitAClaimAction => 'Submit a claim';
 }

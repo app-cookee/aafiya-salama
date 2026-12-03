@@ -681,4 +681,85 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get backToHomeAction => 'العودة إلى الرئيسية';
+
+  @override
+  String get claimsHeaderPrefix => '';
+
+  @override
+  String get claimsHeaderClaimsEmphasis => 'مطالباتي';
+
+  @override
+  String get claimsHeaderPreApprovalsEmphasis => 'موافقاتي المسبقة';
+
+  @override
+  String get claimsTabReimbursement => 'التعويض';
+
+  @override
+  String get claimsTabPreApprovals => 'الموافقات المسبقة';
+
+  @override
+  String get claimFilterAll => 'الكل';
+
+  @override
+  String get claimStatusApproved => 'تمت الموافقة';
+
+  @override
+  String get claimStatusDeclined => 'مرفوض';
+
+  @override
+  String get claimsEmptyMessage => 'لا توجد مطالبات للتصفية المحددة.';
+
+  @override
+  String get claimDetailsPrefix => 'تفاصيل ';
+
+  @override
+  String get approvalDetailsPrefix => 'تفاصيل ';
+
+  @override
+  String get detailsEmphasis => 'المطالبة';
+
+  @override
+  String get claimMemberTitle => 'العضو';
+
+  @override
+  String get claimDetailsCardTitle => 'المطالبة';
+
+  @override
+  String get approvalDetailsCardTitle => 'الموافقة';
+
+  @override
+  String get claimTypeLabel => 'النوع';
+
+  @override
+  String get claimTypePreApproval => 'موافقة مسبقة';
+
+  @override
+  String get claimAmountApprovedLabel => 'المبلغ المعتمد';
+
+  @override
+  String get claimNotYetDecided => 'لم يُحدد بعد';
+
+  @override
+  String get downloadAllDocumentsAction => 'تنزيل جميع المستندات';
+
+  @override
+  String get downloadApprovalDetailsAction => 'تنزيل تفاصيل الموافقة';
+
+  @override
+  String get sampleClinicName => 'عيادة الأسنان العائلية';
+
+  @override
+  String get sampleHospitalName => 'العيادة الطبية';
+
+  @override
+  String get sampleDoctorShortName => 'أحمد';
+
+  @override
+  String get sampleMemberSpouseName => 'عائشة خالد';
+
+  @override
+  String get sampleMemberSpouseRelation => 'الزوجة';
+
+  @override
+  String get submitAClaimAction => 'تقديم مطالبة';
 }

@@ -22,5 +22,7 @@ class AppRouter extends RootStackRouter {
     AutoRoute(page: GetHelpRoute.page, path: '/get-help'),
     AutoRoute(page: BottomNavigationRoute.page, path: '/home'),
     AutoRoute(page: SubmitClaimRoute.page, path: '/submit-claim'),
+    AutoRoute(page: ClaimDetailsRoute.page, path: '/claim-details'),
+    AutoRoute(page: ApprovalDetailsRoute.page, path: '/approval-details'),
   ];
 }

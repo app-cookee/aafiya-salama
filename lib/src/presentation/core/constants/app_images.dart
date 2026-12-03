@@ -63,5 +63,10 @@ class AppImages {
   static const String icChevronLeftLg = 'assets/images/ic_chevron_left_lg.svg';
   static const String icHomeOutline = 'assets/images/ic_home_outline.svg';
   static const String icClose = 'assets/images/ic_close.svg';
+  static const String icPlus = 'assets/images/ic_plus.svg';
+  static const String icDownload = 'assets/images/ic_download.svg';
+  static const String icClaimMedical = 'assets/images/ic_claim_medical.png';
+  static const String icClaimDental = 'assets/images/ic_claim_dental.png';
+  static const String icClaimOptical = 'assets/images/ic_claim_optical.png';
   static const String cardDummy = 'assets/images/card_dummy.png';
 }

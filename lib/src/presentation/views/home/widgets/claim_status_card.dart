@@ -29,13 +29,15 @@ class ClaimStatusCard extends StatelessWidget {
   const ClaimStatusCard({
     super.key,
     required this.item,
-    required this.onTap,
+    this.onTap,
     this.width,
+    this.trailing,
   });
 
   final ClaimSummaryItem item;
-  final VoidCallback onTap;
+  final VoidCallback? onTap;
   final double? width;
+  final Widget? trailing;
 
   @override
   Widget build(BuildContext context) {
@@ -89,12 +91,13 @@ class ClaimStatusCard extends StatelessWidget {
                   ),
                 ),
                 Gap(8.dp),
-                SvgPicture.asset(
-                  AppImages.icChevronRightMuted,
-                  width: 24.dp,
-                  height: 24.dp,
-                  matchTextDirection: true,
-                ),
+                trailing ??
+                    SvgPicture.asset(
+                      AppImages.icChevronRightMuted,
+                      width: 24.dp,
+                      height: 24.dp,
+                      matchTextDirection: true,
+                    ),
               ],
             ),
           ),

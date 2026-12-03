@@ -1375,6 +1375,168 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Back to home'**
   String get backToHomeAction;
+
+  /// No description provided for @claimsHeaderPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'My '**
+  String get claimsHeaderPrefix;
+
+  /// No description provided for @claimsHeaderClaimsEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'claims'**
+  String get claimsHeaderClaimsEmphasis;
+
+  /// No description provided for @claimsHeaderPreApprovalsEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'pre-approvals'**
+  String get claimsHeaderPreApprovalsEmphasis;
+
+  /// No description provided for @claimsTabReimbursement.
+  ///
+  /// In en, this message translates to:
+  /// **'Reimbursement'**
+  String get claimsTabReimbursement;
+
+  /// No description provided for @claimsTabPreApprovals.
+  ///
+  /// In en, this message translates to:
+  /// **'Pre-approvals'**
+  String get claimsTabPreApprovals;
+
+  /// No description provided for @claimFilterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get claimFilterAll;
+
+  /// No description provided for @claimStatusApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved'**
+  String get claimStatusApproved;
+
+  /// No description provided for @claimStatusDeclined.
+  ///
+  /// In en, this message translates to:
+  /// **'Declined'**
+  String get claimStatusDeclined;
+
+  /// No description provided for @claimsEmptyMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'No claims found for the selected filter.'**
+  String get claimsEmptyMessage;
+
+  /// No description provided for @claimDetailsPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim '**
+  String get claimDetailsPrefix;
+
+  /// No description provided for @approvalDetailsPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Approval '**
+  String get approvalDetailsPrefix;
+
+  /// No description provided for @detailsEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'details'**
+  String get detailsEmphasis;
+
+  /// No description provided for @claimMemberTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Member'**
+  String get claimMemberTitle;
+
+  /// No description provided for @claimDetailsCardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim'**
+  String get claimDetailsCardTitle;
+
+  /// No description provided for @approvalDetailsCardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Approval'**
+  String get approvalDetailsCardTitle;
+
+  /// No description provided for @claimTypeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get claimTypeLabel;
+
+  /// No description provided for @claimTypePreApproval.
+  ///
+  /// In en, this message translates to:
+  /// **'Pre-approval'**
+  String get claimTypePreApproval;
+
+  /// No description provided for @claimAmountApprovedLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount approved'**
+  String get claimAmountApprovedLabel;
+
+  /// No description provided for @claimNotYetDecided.
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet decided'**
+  String get claimNotYetDecided;
+
+  /// No description provided for @downloadAllDocumentsAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Download all documents'**
+  String get downloadAllDocumentsAction;
+
+  /// No description provided for @downloadApprovalDetailsAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Download approval details'**
+  String get downloadApprovalDetailsAction;
+
+  /// No description provided for @sampleClinicName.
+  ///
+  /// In en, this message translates to:
+  /// **'Family dental clinic'**
+  String get sampleClinicName;
+
+  /// No description provided for @sampleHospitalName.
+  ///
+  /// In en, this message translates to:
+  /// **'Medical Clinic'**
+  String get sampleHospitalName;
+
+  /// No description provided for @sampleDoctorShortName.
+  ///
+  /// In en, this message translates to:
+  /// **'Ahmed'**
+  String get sampleDoctorShortName;
+
+  /// No description provided for @sampleMemberSpouseName.
+  ///
+  /// In en, this message translates to:
+  /// **'Aisha Khalid'**
+  String get sampleMemberSpouseName;
+
+  /// No description provided for @sampleMemberSpouseRelation.
+  ///
+  /// In en, this message translates to:
+  /// **'Spouse'**
+  String get sampleMemberSpouseRelation;
+
+  /// No description provided for @submitAClaimAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit a claim'**
+  String get submitAClaimAction;
 }
 
 class _AppLocalizationsDelegate
