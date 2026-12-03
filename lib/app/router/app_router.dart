@@ -24,5 +24,6 @@ class AppRouter extends RootStackRouter {
     AutoRoute(page: SubmitClaimRoute.page, path: '/submit-claim'),
     AutoRoute(page: ClaimDetailsRoute.page, path: '/claim-details'),
     AutoRoute(page: ApprovalDetailsRoute.page, path: '/approval-details'),
+    AutoRoute(page: ProviderDetailsRoute.page, path: '/provider-details'),
   ];
 }

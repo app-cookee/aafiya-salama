@@ -762,4 +762,121 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get submitAClaimAction => 'Submit a claim';
+
+  @override
+  String get findCareTitlePrefix => 'Find ';
+
+  @override
+  String get findCareTitleEmphasis => 'care';
+
+  @override
+  String get searchProvidersHint => 'Search providers';
+
+  @override
+  String get providerTypeAll => 'All';
+
+  @override
+  String get providerTypeHospital => 'Hospital';
+
+  @override
+  String get providerTypeClinic => 'Clinic';
+
+  @override
+  String get providerTypePharmacy => 'Pharmacy';
+
+  @override
+  String get filterResultsTitlePrefix => 'Filter ';
+
+  @override
+  String get filterResultsTitleEmphasis => 'results';
+
+  @override
+  String get providerTypeLabel => 'Provider Type';
+
+  @override
+  String get chooseCountryLabel => 'Choose a country';
+
+  @override
+  String get selectEmirateLabel => 'Select an emirate';
+
+  @override
+  String get selectEmiratesHint => 'Select emirates';
+
+  @override
+  String get preferredDistanceLabel => 'Choose your preferred distance';
+
+  @override
+  String distanceKm(String km) {
+    return '$km Km';
+  }
+
+  @override
+  String get distance5Km => '5 Km';
+
+  @override
+  String get distance10Km => '10 Km';
+
+  @override
+  String get distance15Km => '15 Km';
+
+  @override
+  String get distance20PlusKm => '20+ Km';
+
+  @override
+  String get applyFiltersAction => 'Apply filters';
+
+  @override
+  String get clearFiltersAction => 'Clear filters';
+
+  @override
+  String get providersEmptyMessage =>
+      'No providers match your current search or filters.';
+
+  @override
+  String get countryUaeShort => 'UAE';
+
+  @override
+  String get countryKsa => 'Saudi Arabia';
+
+  @override
+  String get countryKsaShort => 'KSA';
+
+  @override
+  String get emirateDubai => 'Dubai';
+
+  @override
+  String get emirateAbuDhabi => 'Abu Dhabi';
+
+  @override
+  String get emirateSharjah => 'Sharjah';
+
+  @override
+  String get emirateAjman => 'Ajman';
+
+  @override
+  String get emirateRiyadh => 'Riyadh';
+
+  @override
+  String get providerPhoneLabel => 'Phone';
+
+  @override
+  String get providerEmailLabel => 'Email';
+
+  @override
+  String get providerWeekdaysLabel => 'Weekdays';
+
+  @override
+  String get providerOpeningHoursLabel => 'Opening hours';
+
+  @override
+  String get providerFridaysLabel => 'Fridays';
+
+  @override
+  String get providerServicesTitle => 'Services';
+
+  @override
+  String get careAcceptedSubtitle => 'Show your e-card at reception';
+
+  @override
+  String get callProviderAction => 'Call Now';
 }

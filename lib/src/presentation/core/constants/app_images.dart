@@ -69,4 +69,14 @@ class AppImages {
   static const String icClaimDental = 'assets/images/ic_claim_dental.png';
   static const String icClaimOptical = 'assets/images/ic_claim_optical.png';
   static const String cardDummy = 'assets/images/card_dummy.png';
+  static const String icSearch = 'assets/images/ic_search.svg';
+  static const String icBriefcaseMedical =
+      'assets/images/ic_briefcase_medical.svg';
+  static const String icBuilding = 'assets/images/ic_building.svg';
+  static const String icLocationPin = 'assets/images/ic_location_pin.svg';
+  static const String icShieldTick = 'assets/images/ic_shield_tick.svg';
+  static const String icCloseChip = 'assets/images/ic_close_chip.svg';
+  static const String icFilterLines = 'assets/images/ic_filter_lines.svg';
+  static const String providerHospitalDummy =
+      'assets/images/provider_hospital_dummy.png';
 }

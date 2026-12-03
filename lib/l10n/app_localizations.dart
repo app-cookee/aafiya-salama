@@ -1537,6 +1537,234 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Submit a claim'**
   String get submitAClaimAction;
+
+  /// No description provided for @findCareTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Find '**
+  String get findCareTitlePrefix;
+
+  /// No description provided for @findCareTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'care'**
+  String get findCareTitleEmphasis;
+
+  /// No description provided for @searchProvidersHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search providers'**
+  String get searchProvidersHint;
+
+  /// No description provided for @providerTypeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get providerTypeAll;
+
+  /// No description provided for @providerTypeHospital.
+  ///
+  /// In en, this message translates to:
+  /// **'Hospital'**
+  String get providerTypeHospital;
+
+  /// No description provided for @providerTypeClinic.
+  ///
+  /// In en, this message translates to:
+  /// **'Clinic'**
+  String get providerTypeClinic;
+
+  /// No description provided for @providerTypePharmacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Pharmacy'**
+  String get providerTypePharmacy;
+
+  /// No description provided for @filterResultsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter '**
+  String get filterResultsTitlePrefix;
+
+  /// No description provided for @filterResultsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'results'**
+  String get filterResultsTitleEmphasis;
+
+  /// No description provided for @providerTypeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Provider Type'**
+  String get providerTypeLabel;
+
+  /// No description provided for @chooseCountryLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a country'**
+  String get chooseCountryLabel;
+
+  /// No description provided for @selectEmirateLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Select an emirate'**
+  String get selectEmirateLabel;
+
+  /// No description provided for @selectEmiratesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select emirates'**
+  String get selectEmiratesHint;
+
+  /// No description provided for @preferredDistanceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your preferred distance'**
+  String get preferredDistanceLabel;
+
+  /// No description provided for @distanceKm.
+  ///
+  /// In en, this message translates to:
+  /// **'{km} Km'**
+  String distanceKm(String km);
+
+  /// No description provided for @distance5Km.
+  ///
+  /// In en, this message translates to:
+  /// **'5 Km'**
+  String get distance5Km;
+
+  /// No description provided for @distance10Km.
+  ///
+  /// In en, this message translates to:
+  /// **'10 Km'**
+  String get distance10Km;
+
+  /// No description provided for @distance15Km.
+  ///
+  /// In en, this message translates to:
+  /// **'15 Km'**
+  String get distance15Km;
+
+  /// No description provided for @distance20PlusKm.
+  ///
+  /// In en, this message translates to:
+  /// **'20+ Km'**
+  String get distance20PlusKm;
+
+  /// No description provided for @applyFiltersAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply filters'**
+  String get applyFiltersAction;
+
+  /// No description provided for @clearFiltersAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear filters'**
+  String get clearFiltersAction;
+
+  /// No description provided for @providersEmptyMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'No providers match your current search or filters.'**
+  String get providersEmptyMessage;
+
+  /// No description provided for @countryUaeShort.
+  ///
+  /// In en, this message translates to:
+  /// **'UAE'**
+  String get countryUaeShort;
+
+  /// No description provided for @countryKsa.
+  ///
+  /// In en, this message translates to:
+  /// **'Saudi Arabia'**
+  String get countryKsa;
+
+  /// No description provided for @countryKsaShort.
+  ///
+  /// In en, this message translates to:
+  /// **'KSA'**
+  String get countryKsaShort;
+
+  /// No description provided for @emirateDubai.
+  ///
+  /// In en, this message translates to:
+  /// **'Dubai'**
+  String get emirateDubai;
+
+  /// No description provided for @emirateAbuDhabi.
+  ///
+  /// In en, this message translates to:
+  /// **'Abu Dhabi'**
+  String get emirateAbuDhabi;
+
+  /// No description provided for @emirateSharjah.
+  ///
+  /// In en, this message translates to:
+  /// **'Sharjah'**
+  String get emirateSharjah;
+
+  /// No description provided for @emirateAjman.
+  ///
+  /// In en, this message translates to:
+  /// **'Ajman'**
+  String get emirateAjman;
+
+  /// No description provided for @emirateRiyadh.
+  ///
+  /// In en, this message translates to:
+  /// **'Riyadh'**
+  String get emirateRiyadh;
+
+  /// No description provided for @providerPhoneLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get providerPhoneLabel;
+
+  /// No description provided for @providerEmailLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get providerEmailLabel;
+
+  /// No description provided for @providerWeekdaysLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekdays'**
+  String get providerWeekdaysLabel;
+
+  /// No description provided for @providerOpeningHoursLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Opening hours'**
+  String get providerOpeningHoursLabel;
+
+  /// No description provided for @providerFridaysLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Fridays'**
+  String get providerFridaysLabel;
+
+  /// No description provided for @providerServicesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Services'**
+  String get providerServicesTitle;
+
+  /// No description provided for @careAcceptedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Show your e-card at reception'**
+  String get careAcceptedSubtitle;
+
+  /// No description provided for @callProviderAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Call Now'**
+  String get callProviderAction;
 }
 
 class _AppLocalizationsDelegate

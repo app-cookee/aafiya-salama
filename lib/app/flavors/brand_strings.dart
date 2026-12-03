@@ -36,6 +36,10 @@ class BrandStrings {
     this.supportEmail = 'salamacare@salama.ae',
     this.supportPhoneInsideUae = '+971 800 339 0000',
     this.supportPhoneOutsideUae = '+971 800 339 0000',
+    this.careAcceptedTitle = const LocalizedText(
+      en: 'Salama Care Accepted',
+      ar: 'يقبل تأمين سلامة كير',
+    ),
   });
 
   final LocalizedText appName;
@@ -46,6 +50,7 @@ class BrandStrings {
   final String supportEmail;
   final String supportPhoneInsideUae;
   final String supportPhoneOutsideUae;
+  final LocalizedText careAcceptedTitle;
 
   BrandStrings copyWith({
     LocalizedText? appName,
@@ -56,6 +61,7 @@ class BrandStrings {
     String? supportEmail,
     String? supportPhoneInsideUae,
     String? supportPhoneOutsideUae,
+    LocalizedText? careAcceptedTitle,
   }) {
     return BrandStrings(
       appName: appName ?? this.appName,
@@ -68,6 +74,7 @@ class BrandStrings {
           supportPhoneInsideUae ?? this.supportPhoneInsideUae,
       supportPhoneOutsideUae:
           supportPhoneOutsideUae ?? this.supportPhoneOutsideUae,
+      careAcceptedTitle: careAcceptedTitle ?? this.careAcceptedTitle,
     );
   }
 }

@@ -762,4 +762,121 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get submitAClaimAction => 'تقديم مطالبة';
+
+  @override
+  String get findCareTitlePrefix => 'ابحث عن ';
+
+  @override
+  String get findCareTitleEmphasis => 'الرعاية';
+
+  @override
+  String get searchProvidersHint => 'ابحث عن مقدم خدمة';
+
+  @override
+  String get providerTypeAll => 'الكل';
+
+  @override
+  String get providerTypeHospital => 'مستشفى';
+
+  @override
+  String get providerTypeClinic => 'عيادة';
+
+  @override
+  String get providerTypePharmacy => 'صيدلية';
+
+  @override
+  String get filterResultsTitlePrefix => 'تصفية ';
+
+  @override
+  String get filterResultsTitleEmphasis => 'النتائج';
+
+  @override
+  String get providerTypeLabel => 'نوع مقدم الخدمة';
+
+  @override
+  String get chooseCountryLabel => 'اختر الدولة';
+
+  @override
+  String get selectEmirateLabel => 'اختر الإمارة';
+
+  @override
+  String get selectEmiratesHint => 'اختر الإمارة';
+
+  @override
+  String get preferredDistanceLabel => 'اختر المسافة المفضلة';
+
+  @override
+  String distanceKm(String km) {
+    return '$km كم';
+  }
+
+  @override
+  String get distance5Km => '5 كم';
+
+  @override
+  String get distance10Km => '10 كم';
+
+  @override
+  String get distance15Km => '15 كم';
+
+  @override
+  String get distance20PlusKm => '20+ كم';
+
+  @override
+  String get applyFiltersAction => 'تطبيق التصفية';
+
+  @override
+  String get clearFiltersAction => 'مسح التصفية';
+
+  @override
+  String get providersEmptyMessage =>
+      'لا يوجد مقدمو خدمة يطابقون البحث أو التصفية الحالية.';
+
+  @override
+  String get countryUaeShort => 'الإمارات';
+
+  @override
+  String get countryKsa => 'المملكة العربية السعودية';
+
+  @override
+  String get countryKsaShort => 'السعودية';
+
+  @override
+  String get emirateDubai => 'دبي';
+
+  @override
+  String get emirateAbuDhabi => 'أبوظبي';
+
+  @override
+  String get emirateSharjah => 'الشارقة';
+
+  @override
+  String get emirateAjman => 'عجمان';
+
+  @override
+  String get emirateRiyadh => 'الرياض';
+
+  @override
+  String get providerPhoneLabel => 'الهاتف';
+
+  @override
+  String get providerEmailLabel => 'البريد الإلكتروني';
+
+  @override
+  String get providerWeekdaysLabel => 'أيام الأسبوع';
+
+  @override
+  String get providerOpeningHoursLabel => 'ساعات العمل';
+
+  @override
+  String get providerFridaysLabel => 'الجمعة';
+
+  @override
+  String get providerServicesTitle => 'الخدمات';
+
+  @override
+  String get careAcceptedSubtitle => 'أظهر بطاقتك الإلكترونية عند الاستقبال';
+
+  @override
+  String get callProviderAction => 'اتصل الآن';
 }

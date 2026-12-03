@@ -284,5 +284,51 @@
   "sampleDoctorShortName": "Ahmed",
   "sampleMemberSpouseName": "Aisha Khalid",
   "sampleMemberSpouseRelation": "Spouse",
-  "submitAClaimAction": "Submit a claim"
+  "submitAClaimAction": "Submit a claim",
+  "findCareTitlePrefix": "Find ",
+  "findCareTitleEmphasis": "care",
+  "searchProvidersHint": "Search providers",
+  "providerTypeAll": "All",
+  "providerTypeHospital": "Hospital",
+  "providerTypeClinic": "Clinic",
+  "providerTypePharmacy": "Pharmacy",
+  "filterResultsTitlePrefix": "Filter ",
+  "filterResultsTitleEmphasis": "results",
+  "providerTypeLabel": "Provider Type",
+  "chooseCountryLabel": "Choose a country",
+  "selectEmirateLabel": "Select an emirate",
+  "selectEmiratesHint": "Select emirates",
+  "preferredDistanceLabel": "Choose your preferred distance",
+  "distanceKm": "{km} Km",
+  "@distanceKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "distance5Km": "5 Km",
+  "distance10Km": "10 Km",
+  "distance15Km": "15 Km",
+  "distance20PlusKm": "20+ Km",
+  "applyFiltersAction": "Apply filters",
+  "clearFiltersAction": "Clear filters",
+  "providersEmptyMessage": "No providers match your current search or filters.",
+  "countryUae": "United Arab Emirates",
+  "countryUaeShort": "UAE",
+  "countryKsa": "Saudi Arabia",
+  "countryKsaShort": "KSA",
+  "emirateDubai": "Dubai",
+  "emirateAbuDhabi": "Abu Dhabi",
+  "emirateSharjah": "Sharjah",
+  "emirateAjman": "Ajman",
+  "emirateRiyadh": "Riyadh",
+  "providerPhoneLabel": "Phone",
+  "providerEmailLabel": "Email",
+  "providerWeekdaysLabel": "Weekdays",
+  "providerOpeningHoursLabel": "Opening hours",
+  "providerFridaysLabel": "Fridays",
+  "providerServicesTitle": "Services",
+  "careAcceptedSubtitle": "Show your e-card at reception",
+  "callProviderAction": "Call Now"
 }
