@@ -42,9 +42,9 @@ class ClaimStepActionsRow extends StatelessWidget {
               border: Border.all(color: colors.border, width: 1.3.dp),
             ),
             child: SvgPicture.asset(
-              AppImages.icChevronLeft,
-              width: 24.dp,
-              height: 24.dp,
+              AppImages.icChevronLeftLg,
+              width: 30.dp,
+              height: 30.dp,
               matchTextDirection: true,
               colorFilter: ColorFilter.mode(colors.primary, BlendMode.srcIn),
             ),

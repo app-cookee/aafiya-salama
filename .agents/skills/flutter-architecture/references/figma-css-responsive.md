@@ -142,7 +142,7 @@ Container(
 
 ## 8. Reusable Widgets (`lib/src/presentation/core/widgets/`)
 
-1. **Reuse before creating:** Always inspect `lib/src/presentation/core/widgets/` before building common UI pieces (`app_card_container.dart`, `primary_button_widget.dart`, `custom_text_field.dart`, `custom_dropdown_field.dart`, `custom_page_header.dart`, `custom_segmented_tabs.dart`, `custom_bottomsheet_widget.dart`, `custom_checkbox_tile.dart`, `custom_toast.dart`, `language_switch_pill.dart`, `otp_code_input.dart`, `tap_scale.dart`).
+1. **Reuse before creating:** Always inspect `lib/src/presentation/core/widgets/` before building common UI pieces (`app_card_container.dart`, `primary_button_widget.dart`, `custom_text_field.dart`, `custom_dropdown_field.dart`, `custom_page_header.dart`, `custom_segmented_tabs.dart`, `custom_bottomsheet_widget.dart`, `success_bottom_sheet.dart`, `custom_checkbox_tile.dart`, `custom_toast.dart`, `language_switch_pill.dart`, `otp_code_input.dart`, `tap_scale.dart`).
 2. **Placement split:**
    - Used (or intended) across **2+ features/screens** -> `lib/src/presentation/core/widgets/`
    - Specific to **one screen/feature** -> `lib/src/presentation/views/<feature>/widgets/`

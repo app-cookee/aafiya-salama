@@ -74,7 +74,9 @@ class _SplashScreenState extends State<SplashScreen>
 
   void _navigateToSignIn() {
     if (!mounted) return;
-    context.router.replace(const SignInRoute());
+    // TODO(dev): Restore SignInRoute after development.
+    // context.router.replace(const SignInRoute());
+    context.router.replace(BottomNavigationRoute());
   }
 
   Future<void> _startEntrance() async {

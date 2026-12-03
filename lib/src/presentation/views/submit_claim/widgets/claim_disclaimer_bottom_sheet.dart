@@ -29,6 +29,7 @@ class ClaimDisclaimerBottomSheet extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        Gap(5.dp),
         Text.rich(
           TextSpan(
             children: [
@@ -57,15 +58,20 @@ class ClaimDisclaimerBottomSheet extends StatelessWidget {
         Text(
           l10n.claimDisclaimerBody,
           style: AppTypography.regular(context).copyWith(
-            fontSize: 13.sp,
-            height: 20 / 13,
+            fontSize: 12.sp,
+            height: 18 / 12,
+            letterSpacing: (-0.036).sp,
             color: colors.textSecondary,
           ),
         ),
-        Gap(24.dp),
+        Gap(12.dp),
         PrimaryButtonWidget(
           label: l10n.okayAction,
           leadingIconAsset: AppImages.icCheck,
+          padding: EdgeInsetsDirectional.symmetric(
+            horizontal: 16.dp,
+            vertical: 8.dp,
+          ),
           onTap: () => Navigator.of(context).pop(),
         ),
       ],

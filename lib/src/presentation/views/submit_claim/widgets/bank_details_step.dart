@@ -75,25 +75,25 @@ class BankDetailsStep extends StatelessWidget {
           ),
         ),
         Gap(12.dp),
-        SizedBox(
-          height: 196.dp,
+        Container(
+          clipBehavior: .none,
+          color: colors.scaffoldBg,
+          height: 178.dp,
           child: PageView.builder(
+            clipBehavior: .none,
             controller: savedBankPageController,
             itemCount: savedBanks.length,
             onPageChanged: (index) => activeSavedBankIndex.value = index,
             itemBuilder: (context, index) {
               final bank = savedBanks[index];
-              return Padding(
-                padding: EdgeInsets.symmetric(vertical: 8.dp),
-                child: _SavedBankCard(
-                  bank: bank,
-                  onUseTap: () => onUseSavedBank(bank),
-                ),
+              return _SavedBankCard(
+                bank: bank,
+                onUseTap: () => onUseSavedBank(bank),
               );
             },
           ),
         ),
-        Gap(4.dp),
+        Gap(11.dp),
         ValueListenableBuilder<int>(
           valueListenable: activeSavedBankIndex,
           builder: (context, activeIndex, _) {
@@ -209,7 +209,7 @@ class BankDetailsStep extends StatelessWidget {
         ClaimStepActionsRow(
           onBack: onBack,
           primaryLabel: l10n.nextAction,
-          primaryTrailingIconAsset: AppImages.icArrowRight,
+          primaryLeadingIconAsset: AppImages.icArrowRight,
           onPrimaryTap: onNext,
         ),
       ],
@@ -289,18 +289,24 @@ class _SavedBankCard extends StatelessWidget {
               ),
             ],
           ),
-          Gap(12.dp),
+          Gap(13.dp),
           _CardMetaRow(label: l10n.ibanNoLabel, value: bank.maskedIban),
           Gap(4.dp),
           _CardMetaRow(label: l10n.accountNoLabel, value: bank.maskedAccountNo),
-          Gap(12.dp),
+          Gap(14.dp),
           PrimaryButtonWidget(
             label: l10n.useThisBankAccountAction,
-            leadingIconAsset: AppImages.icChevronRight,
+            leadingWidget: SvgPicture.asset(
+              AppImages.icChevronRightThin,
+              width: 16.dp,
+              height: 16.dp,
+              matchTextDirection: true,
+              colorFilter: ColorFilter.mode(colors.onPrimary, BlendMode.srcIn),
+            ),
             minHeight: 34.dp,
             padding: EdgeInsetsDirectional.symmetric(
               horizontal: 16.dp,
-              vertical: 6.dp,
+              vertical: 8.dp,
             ),
             textStyle: AppTypography.medium(context).copyWith(
               fontSize: 12.sp,

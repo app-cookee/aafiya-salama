@@ -94,7 +94,7 @@ class SupportingDocsStep extends StatelessWidget {
             ClaimStepActionsRow(
               onBack: onBack,
               primaryLabel: l10n.nextAction,
-              primaryTrailingIconAsset: AppImages.icArrowRight,
+              primaryLeadingIconAsset: AppImages.icArrowRight,
               onPrimaryTap: onNext,
             ),
           ],
@@ -175,22 +175,14 @@ class _DocumentUploadSection extends StatelessWidget {
               ),
               child: Row(
                 children: [
-                  Container(
+                  SizedBox(
                     width: 56.dp,
                     height: 56.dp,
-                    alignment: Alignment.center,
-                    decoration: BoxDecoration(
-                      color: colors.subtleSurface,
-                      shape: BoxShape.circle,
-                    ),
-                    child: SvgPicture.asset(
+                    child: Image.asset(
                       iconAsset,
-                      width: 28.dp,
-                      height: 28.dp,
-                      colorFilter: ColorFilter.mode(
-                        colors.primary,
-                        BlendMode.srcIn,
-                      ),
+                      width: 56.dp,
+                      height: 56.dp,
+                      fit: BoxFit.contain,
                     ),
                   ),
                   Gap(8.dp),
@@ -266,9 +258,11 @@ class _UploadedFileCard extends StatelessWidget {
     final l10n = context.l10n;
     final isFailed = file.status == ClaimUploadStatus.failed;
     final isUploading = file.status == ClaimUploadStatus.uploading;
-    final badgeColor = file.extensionLabel == 'PDF'
-        ? colors.error
-        : colors.primary;
+    final fileIconAsset = switch (file.extensionLabel.toUpperCase()) {
+      'PDF' => AppImages.icPdfFile,
+      'JPG' || 'JPEG' => AppImages.icJpgFile,
+      _ => AppImages.icPngFile,
+    };
 
     return Container(
       width: double.infinity,
@@ -294,7 +288,12 @@ class _UploadedFileCard extends StatelessWidget {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          _FileBadge(label: file.extensionLabel, badgeColor: badgeColor),
+          Image.asset(
+            fileIconAsset,
+            width: 28.dp,
+            height: 28.dp,
+            fit: BoxFit.contain,
+          ),
           Gap(12.dp),
           Expanded(
             child: Column(
@@ -389,56 +388,6 @@ class _UploadedFileCard extends StatelessWidget {
   }
 }
 
-class _FileBadge extends StatelessWidget {
-  const _FileBadge({required this.label, required this.badgeColor});
-
-  final String label;
-  final Color badgeColor;
-
-  @override
-  Widget build(BuildContext context) {
-    final colors = context.brandColors;
-
-    return SizedBox(
-      width: 28.dp,
-      height: 28.dp,
-      child: Stack(
-        alignment: Alignment.center,
-        children: [
-          Container(
-            width: 22.dp,
-            height: 26.dp,
-            decoration: BoxDecoration(
-              color: colors.cardBg,
-              borderRadius: BorderRadius.circular(3.dp),
-              border: Border.all(color: colors.cardBorder, width: 1.dp),
-            ),
-          ),
-          Positioned(
-            bottom: 4.dp,
-            left: 0,
-            child: Container(
-              padding: EdgeInsets.symmetric(horizontal: 3.dp, vertical: 1.dp),
-              decoration: BoxDecoration(
-                color: badgeColor,
-                borderRadius: BorderRadius.circular(2.dp),
-              ),
-              child: Text(
-                label,
-                style: AppTypography.bold(context).copyWith(
-                  fontSize: 7.sp,
-                  height: 8 / 7,
-                  color: colors.onPrimary,
-                ),
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
 class _DashedRRectPainter extends CustomPainter {
   const _DashedRRectPainter({
     required this.color,
@@ -462,7 +411,7 @@ class _DashedRRectPainter extends CustomPainter {
       Radius.circular(radius),
     );
     final path = Path()..addRRect(rrect);
-    const dashWidth = 6.0;
+    const dashWidth = 4.0;
     const dashSpace = 4.0;
 
     for (final metric in path.computeMetrics()) {

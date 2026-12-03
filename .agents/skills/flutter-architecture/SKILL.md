@@ -175,6 +175,7 @@ Always reuse these before creating new widgets:
 | `CustomPageHeader` | Circular `32.dp` elevated back button (RTL-mirrored chevron) + two-tone `Light` + `SemiBold` `18.sp` title |
 | `CustomSegmentedTabs<T>` | `paleTeal` pill track with sliding `onPrimary` active pill (`AnimatedPositionedDirectional`) |
 | `CustomBottomSheetWidget` | `36.dp` top radius, `paleTeal` drag handle (`45.dp x 5.dp`), `SafeArea(top: false)`; use `showCustomBottomSheet()` for blurred `primary` (`alpha: 0.65`) backdrop |
+| `SuccessBottomSheet` | Confirmation/success modal (`showSuccessBottomSheet()`, `91.dp` `icSuccessCircle`, `28.sp` Light + SemiBold title, `12.sp` subtitle, full-width pill CTA) |
 | `CustomCheckboxTile` | `24.dp` rounded box (`8.dp` radius) + localized label or custom `labelWidget` |
 | `CustomToast` | Top-overlay toast (`CustomToast.show`) sliding from top (`Gap(6.h)`), `error` (`#8E2432`) or `primary` |
 | `LanguageSwitchPill` | EN / عَرَبِيّ pill toggle (`112.dp x 40.dp` min) |

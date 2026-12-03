@@ -49,10 +49,17 @@ class AppImages {
   static const String icUploadCloud = 'assets/images/ic_upload_cloud.svg';
   static const String icBank = 'assets/images/ic_bank.svg';
   static const String icDocMedicalReport =
-      'assets/images/ic_doc_medical_report.svg';
-  static const String icDocReceipt = 'assets/images/ic_doc_receipt.svg';
+      'assets/images/ic_doc_medical_report.png';
+  static const String icDocReceipt = 'assets/images/ic_doc_receipt.png';
   static const String icDocPrescription =
-      'assets/images/ic_doc_prescription.svg';
-  static const String icDocLabResults = 'assets/images/ic_doc_lab_results.svg';
-  static const String icDocOther = 'assets/images/ic_doc_other.svg';
+      'assets/images/ic_doc_prescription.png';
+  static const String icDocLabResults = 'assets/images/ic_doc_lab_results.png';
+  static const String icDocOther = 'assets/images/ic_doc_other.png';
+  static const String icPdfFile = 'assets/images/ic_pdf_file.png';
+  static const String icJpgFile = 'assets/images/ic_jpg_file.png';
+  static const String icPngFile = 'assets/images/ic_png_file.png';
+  static const String icChevronRightThin =
+      'assets/images/ic_chevron_right_thin.svg';
+  static const String icChevronLeftLg = 'assets/images/ic_chevron_left_lg.svg';
+  static const String icHomeOutline = 'assets/images/ic_home_outline.svg';
 }

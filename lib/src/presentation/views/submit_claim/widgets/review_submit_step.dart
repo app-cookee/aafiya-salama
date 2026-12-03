@@ -104,11 +104,11 @@ class ReviewSubmitStep extends StatelessWidget {
             color: colors.textSecondary,
           ),
         ),
-        Gap(16.dp),
+        Gap(12.dp),
         AppCardContainer(
           width: double.infinity,
           padding: EdgeInsets.all(16.dp),
-          elevation: CardElevation.medium,
+          elevation: CardElevation.low,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -121,7 +121,7 @@ class ReviewSubmitStep extends StatelessWidget {
                   color: colors.textPrimary,
                 ),
               ),
-              Gap(12.dp),
+              Gap(16.dp),
               Row(
                 children: [
                   Container(
@@ -141,7 +141,7 @@ class ReviewSubmitStep extends StatelessWidget {
                       ),
                     ),
                   ),
-                  Gap(12.dp),
+                  Gap(8.dp),
                   Expanded(
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
@@ -154,6 +154,7 @@ class ReviewSubmitStep extends StatelessWidget {
                             color: colors.textPrimary,
                           ),
                         ),
+                        Gap(2.dp),
                         Text(
                           '${member?.relation ?? ''} • ${member?.maskedId ?? ''}',
                           style: AppTypography.regular(context).copyWith(
@@ -170,7 +171,7 @@ class ReviewSubmitStep extends StatelessWidget {
             ],
           ),
         ),
-        Gap(16.dp),
+        Gap(12.dp),
         _KeyValueSummaryCard(
           title: l10n.claimStepDetails,
           rows: [
@@ -182,7 +183,7 @@ class ReviewSubmitStep extends StatelessWidget {
             (label: l10n.reviewAmountPaid, value: '$currency $amountPaid'),
           ],
         ),
-        Gap(16.dp),
+        Gap(12.dp),
         _KeyValueSummaryCard(
           title: l10n.claimStepBankDetails,
           rows: [
@@ -197,10 +198,10 @@ class ReviewSubmitStep extends StatelessWidget {
               (label: l10n.swiftCodeLabel, value: swiftCode),
           ],
         ),
-        Gap(16.dp),
+        Gap(12.dp),
         AppCardContainer(
           width: double.infinity,
-          padding: EdgeInsets.all(16.dp),
+          borderRadius: 24.dp,
           elevation: CardElevation.medium,
           child: ValueListenableBuilder<ClaimDocumentCategory>(
             valueListenable: selectedDocTab,
@@ -210,53 +211,64 @@ class ReviewSubmitStep extends StatelessWidget {
                   .toList();
 
               return Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Text(
-                    l10n.reviewDocumentsTitle,
-                    style: AppTypography.semiBold(context).copyWith(
-                      fontSize: 16.sp,
-                      height: 24 / 16,
-                      letterSpacing: (-0.048).sp,
-                      color: colors.textPrimary,
+                  Padding(
+                    padding: EdgeInsetsDirectional.fromSTEB(
+                      16.dp,
+                      16.dp,
+                      16.dp,
+                      12.dp,
+                    ),
+                    child: Text(
+                      l10n.reviewDocumentsTitle,
+                      style: AppTypography.medium(context).copyWith(
+                        fontSize: 16.sp,
+                        height: 24 / 16,
+                        letterSpacing: (-0.048).sp,
+                        color: colors.textPrimary,
+                      ),
                     ),
                   ),
-                  Gap(12.dp),
                   SingleChildScrollView(
                     scrollDirection: Axis.horizontal,
+                    padding: EdgeInsetsDirectional.symmetric(horizontal: 16.dp),
                     child: Row(
                       children: List.generate(docCategories.length, (index) {
                         final item = docCategories[index];
                         final isSelected = item.category == activeCategory;
                         return Padding(
                           padding: EdgeInsetsDirectional.only(
-                            end: index < docCategories.length - 1 ? 8.dp : 0,
+                            end: index < docCategories.length - 1 ? 7.dp : 0,
                           ),
                           child: TapScale(
                             onTap: () => selectedDocTab.value = item.category,
                             child: AnimatedContainer(
                               duration: const Duration(milliseconds: 160),
+                              constraints: BoxConstraints(minHeight: 36.dp),
+                              alignment: Alignment.center,
                               padding: EdgeInsetsDirectional.symmetric(
-                                horizontal: 14.dp,
-                                vertical: 8.dp,
+                                horizontal: 20.dp,
+                                vertical: 10.dp,
                               ),
                               decoration: BoxDecoration(
                                 color: isSelected
                                     ? colors.primary
                                     : colors.cardBg,
                                 borderRadius: BorderRadius.circular(999.dp),
-                                border: Border.all(
-                                  color: isSelected
-                                      ? colors.primary
-                                      : colors.border,
-                                  width: 1.dp,
-                                ),
+                                border: isSelected
+                                    ? null
+                                    : Border.all(
+                                        color: colors.border,
+                                        width: 1.dp,
+                                      ),
                               ),
                               child: Text(
                                 item.label,
-                                style: AppTypography.medium(context).copyWith(
+                                style: AppTypography.semiBold(context).copyWith(
                                   fontSize: 12.sp,
                                   height: 16 / 12,
+                                  letterSpacing: (-0.036).sp,
                                   color: isSelected
                                       ? colors.onPrimary
                                       : colors.textPrimary,
@@ -268,21 +280,31 @@ class ReviewSubmitStep extends StatelessWidget {
                       }),
                     ),
                   ),
-                  Gap(12.dp),
-                  if (filteredFiles.isEmpty)
-                    Text(
-                      '-',
-                      style: AppTypography.regular(context).copyWith(
-                        fontSize: 13.sp,
-                        height: 20 / 13,
-                        color: colors.textMuted,
-                      ),
-                    )
-                  else
-                    for (var i = 0; i < filteredFiles.length; i++) ...[
-                      _ReviewDocTile(file: filteredFiles[i]),
-                      if (i < filteredFiles.length - 1) Gap(8.dp),
-                    ],
+                  Padding(
+                    padding: EdgeInsets.all(16.dp),
+                    child: filteredFiles.isEmpty
+                        ? Text(
+                            '-',
+                            style: AppTypography.regular(context).copyWith(
+                              fontSize: 14.sp,
+                              height: 22 / 14,
+                              color: colors.textMuted,
+                            ),
+                          )
+                        : Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              for (
+                                var i = 0;
+                                i < filteredFiles.length;
+                                i++
+                              ) ...[
+                                _ReviewDocTile(file: filteredFiles[i]),
+                                if (i < filteredFiles.length - 1) Gap(12.dp),
+                              ],
+                            ],
+                          ),
+                  ),
                 ],
               );
             },
@@ -352,57 +374,76 @@ class _KeyValueSummaryCard extends StatelessWidget {
 
     return AppCardContainer(
       width: double.infinity,
-      padding: EdgeInsets.all(16.dp),
-      elevation: CardElevation.medium,
+      borderRadius: 24.dp,
+      elevation: CardElevation.low,
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            title,
-            style: AppTypography.semiBold(context).copyWith(
-              fontSize: 16.sp,
-              height: 24 / 16,
-              letterSpacing: (-0.048).sp,
-              color: colors.textPrimary,
+          Padding(
+            padding: EdgeInsets.all(16.dp),
+            child: Text(
+              title,
+              style: AppTypography.medium(context).copyWith(
+                fontSize: 16.sp,
+                height: 24 / 16,
+                letterSpacing: (-0.048).sp,
+                color: colors.textPrimary,
+              ),
             ),
           ),
-          Gap(12.dp),
-          for (var i = 0; i < rows.length; i++) ...[
-            Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
+          Padding(
+            padding: EdgeInsetsDirectional.symmetric(horizontal: 16.dp),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Expanded(
-                  flex: 2,
-                  child: Text(
-                    rows[i].label,
-                    style: AppTypography.regular(context).copyWith(
-                      fontSize: 13.sp,
-                      height: 20 / 13,
-                      color: colors.textSecondary,
+                for (var i = 0; i < rows.length; i++)
+                  Container(
+                    padding: EdgeInsetsDirectional.symmetric(vertical: 12.dp),
+                    decoration: BoxDecoration(
+                      border: i < rows.length - 1
+                          ? Border(
+                              bottom: BorderSide(
+                                color: colors.border,
+                                width: 1.dp,
+                              ),
+                            )
+                          : null,
+                    ),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.center,
+                      children: [
+                        Expanded(
+                          flex: 2,
+                          child: Text(
+                            rows[i].label,
+                            style: AppTypography.medium(context).copyWith(
+                              fontSize: 14.sp,
+                              height: 20 / 14,
+                              letterSpacing: (-0.042).sp,
+                              color: colors.textSecondary,
+                            ),
+                          ),
+                        ),
+                        Gap(12.dp),
+                        Expanded(
+                          flex: 3,
+                          child: Text(
+                            rows[i].value,
+                            textAlign: TextAlign.end,
+                            style: AppTypography.semiBold(context).copyWith(
+                              fontSize: 14.sp,
+                              height: 20 / 14,
+                              letterSpacing: (-0.042).sp,
+                              color: colors.textPrimary,
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
                   ),
-                ),
-                Gap(12.dp),
-                Expanded(
-                  flex: 3,
-                  child: Text(
-                    rows[i].value,
-                    textAlign: TextAlign.end,
-                    style: AppTypography.semiBold(context).copyWith(
-                      fontSize: 13.sp,
-                      height: 20 / 13,
-                      color: colors.textPrimary,
-                    ),
-                  ),
-                ),
               ],
             ),
-            if (i < rows.length - 1) ...[
-              Gap(10.dp),
-              Divider(height: 1.dp, thickness: 1.dp, color: colors.cardBorder),
-              Gap(10.dp),
-            ],
-          ],
+          ),
         ],
       ),
     );
@@ -417,37 +458,28 @@ class _ReviewDocTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = context.brandColors;
-    final badgeColor = file.extensionLabel == 'PDF'
-        ? colors.error
-        : colors.primary;
+    final fileIconAsset = switch (file.extensionLabel.toUpperCase()) {
+      'PDF' => AppImages.icPdfFile,
+      'JPG' || 'JPEG' => AppImages.icJpgFile,
+      _ => AppImages.icPngFile,
+    };
 
     return Container(
       width: double.infinity,
-      padding: EdgeInsetsDirectional.symmetric(
-        horizontal: 14.dp,
-        vertical: 12.dp,
-      ),
+      padding: EdgeInsets.all(16.dp),
       decoration: BoxDecoration(
         color: colors.cardBg,
-        borderRadius: BorderRadius.circular(14.dp),
-        border: Border.all(color: colors.cardBorder, width: 1.dp),
+        borderRadius: BorderRadius.circular(12.dp),
+        border: Border.all(color: colors.border, width: 1.dp),
       ),
       child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Container(
-            padding: EdgeInsets.symmetric(horizontal: 6.dp, vertical: 4.dp),
-            decoration: BoxDecoration(
-              color: badgeColor,
-              borderRadius: BorderRadius.circular(4.dp),
-            ),
-            child: Text(
-              file.extensionLabel,
-              style: AppTypography.bold(context).copyWith(
-                fontSize: 9.sp,
-                height: 12 / 9,
-                color: colors.onPrimary,
-              ),
-            ),
+          Image.asset(
+            fileIconAsset,
+            width: 40.dp,
+            height: 40.dp,
+            fit: BoxFit.contain,
           ),
           Gap(12.dp),
           Expanded(
@@ -459,16 +491,18 @@ class _ReviewDocTile extends StatelessWidget {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: AppTypography.regular(context).copyWith(
-                    fontSize: 13.sp,
-                    height: 18 / 13,
+                    fontSize: 14.sp,
+                    height: 22 / 14,
                     color: colors.textPrimary,
                   ),
                 ),
+                Gap(2.dp),
                 Text(
                   file.formattedSize,
                   style: AppTypography.medium(context).copyWith(
-                    fontSize: 12.sp,
-                    height: 16 / 12,
+                    fontSize: 14.sp,
+                    height: 20 / 14,
+                    letterSpacing: (-0.042).sp,
                     color: colors.textSecondary,
                   ),
                 ),
