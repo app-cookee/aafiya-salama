@@ -879,4 +879,69 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get callProviderAction => 'اتصل الآن';
+
+  @override
+  String get profileHeaderTitle => 'ملفي الشخصي';
+
+  @override
+  String get profileMemberNumber => 'عضو SC0000 0000 00';
+
+  @override
+  String get profileEmiratesIdMasked => '784 •••••••••••••••';
+
+  @override
+  String get profileEmiratesIdFull => '784-1990-1234567-1';
+
+  @override
+  String get profileEmailMasked => 'f•••••@••••••com';
+
+  @override
+  String get profileEmailFull => 'fatima.ahmed@salama.ae';
+
+  @override
+  String get profileMobileLabel => 'الجوال';
+
+  @override
+  String get profileMobileMasked => '+971 9•••••••00';
+
+  @override
+  String get profileMobileFull => '+971 50 123 4500';
+
+  @override
+  String get profileShowDetails => 'عرض التفاصيل';
+
+  @override
+  String get profileHideDetails => 'إخفاء التفاصيل';
+
+  @override
+  String get profileMyFamily => 'عائلتي';
+
+  @override
+  String get profileMyPolicy => 'وثيقتي';
+
+  @override
+  String get profileBankAccounts => 'الحسابات البنكية';
+
+  @override
+  String get profileDownloadCenter => 'مركز التنزيلات';
+
+  @override
+  String get profileMyEPrescriptions => 'وصفاتي الإلكترونية';
+
+  @override
+  String get profileEnquiriesComplaints => 'الاستفسارات والشكاوى';
+
+  @override
+  String get profileContactUs => 'تواصل معنا';
+
+  @override
+  String get profileLogOut => 'تسجيل الخروج';
+
+  @override
+  String get profileSettingsTitle => 'الإعدادات';
+
+  @override
+  String profileComingSoon(String feature) {
+    return '$feature قريباً';
+  }
 }

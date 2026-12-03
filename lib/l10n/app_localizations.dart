@@ -1765,6 +1765,132 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Call Now'**
   String get callProviderAction;
+
+  /// No description provided for @profileHeaderTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My profile'**
+  String get profileHeaderTitle;
+
+  /// No description provided for @profileMemberNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Member SC0000 0000 00'**
+  String get profileMemberNumber;
+
+  /// No description provided for @profileEmiratesIdMasked.
+  ///
+  /// In en, this message translates to:
+  /// **'784 •••••••••••••••'**
+  String get profileEmiratesIdMasked;
+
+  /// No description provided for @profileEmiratesIdFull.
+  ///
+  /// In en, this message translates to:
+  /// **'784-1990-1234567-1'**
+  String get profileEmiratesIdFull;
+
+  /// No description provided for @profileEmailMasked.
+  ///
+  /// In en, this message translates to:
+  /// **'f•••••@••••••com'**
+  String get profileEmailMasked;
+
+  /// No description provided for @profileEmailFull.
+  ///
+  /// In en, this message translates to:
+  /// **'fatima.ahmed@salama.ae'**
+  String get profileEmailFull;
+
+  /// No description provided for @profileMobileLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile'**
+  String get profileMobileLabel;
+
+  /// No description provided for @profileMobileMasked.
+  ///
+  /// In en, this message translates to:
+  /// **'+971 9•••••••00'**
+  String get profileMobileMasked;
+
+  /// No description provided for @profileMobileFull.
+  ///
+  /// In en, this message translates to:
+  /// **'+971 50 123 4500'**
+  String get profileMobileFull;
+
+  /// No description provided for @profileShowDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Show details'**
+  String get profileShowDetails;
+
+  /// No description provided for @profileHideDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide details'**
+  String get profileHideDetails;
+
+  /// No description provided for @profileMyFamily.
+  ///
+  /// In en, this message translates to:
+  /// **'My Family'**
+  String get profileMyFamily;
+
+  /// No description provided for @profileMyPolicy.
+  ///
+  /// In en, this message translates to:
+  /// **'My Policy'**
+  String get profileMyPolicy;
+
+  /// No description provided for @profileBankAccounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank Accounts'**
+  String get profileBankAccounts;
+
+  /// No description provided for @profileDownloadCenter.
+  ///
+  /// In en, this message translates to:
+  /// **'Download Center'**
+  String get profileDownloadCenter;
+
+  /// No description provided for @profileMyEPrescriptions.
+  ///
+  /// In en, this message translates to:
+  /// **'My ePrescriptions'**
+  String get profileMyEPrescriptions;
+
+  /// No description provided for @profileEnquiriesComplaints.
+  ///
+  /// In en, this message translates to:
+  /// **'Enquires & Complaints'**
+  String get profileEnquiriesComplaints;
+
+  /// No description provided for @profileContactUs.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact Us'**
+  String get profileContactUs;
+
+  /// No description provided for @profileLogOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Log out'**
+  String get profileLogOut;
+
+  /// No description provided for @profileSettingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get profileSettingsTitle;
+
+  /// No description provided for @profileComingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'{feature} is coming soon'**
+  String profileComingSoon(String feature);
 }
 
 class _AppLocalizationsDelegate

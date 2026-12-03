@@ -330,5 +330,33 @@
   "providerFridaysLabel": "Fridays",
   "providerServicesTitle": "Services",
   "careAcceptedSubtitle": "Show your e-card at reception",
-  "callProviderAction": "Call Now"
+  "callProviderAction": "Call Now",
+  "profileHeaderTitle": "My profile",
+  "profileMemberNumber": "Member SC0000 0000 00",
+  "profileEmiratesIdMasked": "784 •••••••••••••••",
+  "profileEmiratesIdFull": "784-1990-1234567-1",
+  "profileEmailMasked": "f•••••@••••••com",
+  "profileEmailFull": "fatima.ahmed@salama.ae",
+  "profileMobileLabel": "Mobile",
+  "profileMobileMasked": "+971 9•••••••00",
+  "profileMobileFull": "+971 50 123 4500",
+  "profileShowDetails": "Show details",
+  "profileHideDetails": "Hide details",
+  "profileMyFamily": "My Family",
+  "profileMyPolicy": "My Policy",
+  "profileBankAccounts": "Bank Accounts",
+  "profileDownloadCenter": "Download Center",
+  "profileMyEPrescriptions": "My ePrescriptions",
+  "profileEnquiriesComplaints": "Enquires & Complaints",
+  "profileContactUs": "Contact Us",
+  "profileLogOut": "Log out",
+  "profileSettingsTitle": "Settings",
+  "profileComingSoon": "{feature} is coming soon",
+  "@profileComingSoon": {
+    "placeholders": {
+      "feature": {
+        "type": "String"
+      }
+    }
+  }
 }

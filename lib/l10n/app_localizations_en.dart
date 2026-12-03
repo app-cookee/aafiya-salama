@@ -879,4 +879,69 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get callProviderAction => 'Call Now';
+
+  @override
+  String get profileHeaderTitle => 'My profile';
+
+  @override
+  String get profileMemberNumber => 'Member SC0000 0000 00';
+
+  @override
+  String get profileEmiratesIdMasked => '784 •••••••••••••••';
+
+  @override
+  String get profileEmiratesIdFull => '784-1990-1234567-1';
+
+  @override
+  String get profileEmailMasked => 'f•••••@••••••com';
+
+  @override
+  String get profileEmailFull => 'fatima.ahmed@salama.ae';
+
+  @override
+  String get profileMobileLabel => 'Mobile';
+
+  @override
+  String get profileMobileMasked => '+971 9•••••••00';
+
+  @override
+  String get profileMobileFull => '+971 50 123 4500';
+
+  @override
+  String get profileShowDetails => 'Show details';
+
+  @override
+  String get profileHideDetails => 'Hide details';
+
+  @override
+  String get profileMyFamily => 'My Family';
+
+  @override
+  String get profileMyPolicy => 'My Policy';
+
+  @override
+  String get profileBankAccounts => 'Bank Accounts';
+
+  @override
+  String get profileDownloadCenter => 'Download Center';
+
+  @override
+  String get profileMyEPrescriptions => 'My ePrescriptions';
+
+  @override
+  String get profileEnquiriesComplaints => 'Enquires & Complaints';
+
+  @override
+  String get profileContactUs => 'Contact Us';
+
+  @override
+  String get profileLogOut => 'Log out';
+
+  @override
+  String get profileSettingsTitle => 'Settings';
+
+  @override
+  String profileComingSoon(String feature) {
+    return '$feature is coming soon';
+  }
 }

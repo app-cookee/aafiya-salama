@@ -79,4 +79,14 @@ class AppImages {
   static const String icFilterLines = 'assets/images/ic_filter_lines.svg';
   static const String providerHospitalDummy =
       'assets/images/provider_hospital_dummy.png';
+  static const String icSettings = 'assets/images/ic_settings.svg';
+  static const String icEyeOff = 'assets/images/ic_eye_off.svg';
+  static const String icFamily = 'assets/images/ic_family.svg';
+  static const String icHeart = 'assets/images/ic_heart.svg';
+  static const String icDownloadCenter = 'assets/images/ic_download_center.svg';
+  static const String icEPrescription = 'assets/images/ic_eprescription.svg';
+  static const String icEnquiries = 'assets/images/ic_enquiries.svg';
+  static const String icContactUs = 'assets/images/ic_contact_us.svg';
+  static const String icAboutCare = 'assets/images/ic_about_care.svg';
+  static const String icLogout = 'assets/images/ic_logout.svg';
 }
