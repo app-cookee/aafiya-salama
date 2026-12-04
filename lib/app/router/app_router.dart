@@ -34,6 +34,9 @@ class AppRouter extends RootStackRouter {
     AutoRoute(page: ChangeEmailRoute.page, path: '/change-email'),
     AutoRoute(page: ChangePinRoute.page, path: '/change-pin'),
     AutoRoute(page: ChangePasswordRoute.page, path: '/change-password'),
+    AutoRoute(page: DownloadCenterRoute.page, path: '/download-center'),
+    AutoRoute(page: MyEPrescriptionsRoute.page, path: '/my-eprescriptions'),
+    AutoRoute(page: NewEPrescriptionRoute.page, path: '/new-eprescription'),
     AutoRoute(page: TalkToDoctorRoute.page, path: '/talk-to-doctor'),
   ];
 }

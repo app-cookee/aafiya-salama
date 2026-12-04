@@ -14,7 +14,7 @@ class SegmentTabOption<T> {
 
 /// Reusable pill segmented tab control matching Figma's pale-teal track
 /// with a smoothly sliding white active pill (LTR & RTL safe).
-class CustomSegmentedTabs<T> extends StatelessWidget {
+class CustomSegmentedTabs<T> extends StatefulWidget {
   const CustomSegmentedTabs({
     super.key,
     required this.options,
@@ -51,24 +51,71 @@ class CustomSegmentedTabs<T> extends StatelessWidget {
   final Curve curve;
 
   @override
+  State<CustomSegmentedTabs<T>> createState() => _CustomSegmentedTabsState<T>();
+}
+
+class _CustomSegmentedTabsState<T> extends State<CustomSegmentedTabs<T>>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _controller;
+
+  double _alignmentForSelection() {
+    if (widget.options.length <= 1) return 0.0;
+    final foundIndex = widget.options.indexWhere(
+      (o) => o.value == widget.selectedValue,
+    );
+    final selectedIndex = foundIndex < 0 ? 0 : foundIndex;
+    return -1.0 + (2.0 * selectedIndex / (widget.options.length - 1));
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    _controller = AnimationController(
+      vsync: this,
+      duration: widget.duration,
+      lowerBound: -1.0,
+      upperBound: 1.0,
+      value: _alignmentForSelection(),
+    );
+  }
+
+  @override
+  void didUpdateWidget(covariant CustomSegmentedTabs<T> oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    final target = _alignmentForSelection();
+    if (_controller.value != target) {
+      _controller.animateTo(
+        target,
+        duration: widget.duration,
+        curve: widget.curve,
+      );
+    }
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
-    if (options.isEmpty) return const SizedBox.shrink();
+    if (widget.options.isEmpty) return const SizedBox.shrink();
 
     final colors = context.brandColors;
-    final effectiveTrackColor = trackColor ?? colors.paleTeal;
-    final effectiveActiveBg = activeTabColor ?? colors.onPrimary;
-    final effectiveActiveText = activeTextColor ?? colors.textPrimary;
-    final effectiveInactiveText = inactiveTextColor ?? colors.textPrimary;
-    final effectiveTrackPadding = trackPadding ?? EdgeInsets.all(4.dp);
+    final effectiveTrackColor = widget.trackColor ?? colors.paleTeal;
+    final effectiveActiveBg = widget.activeTabColor ?? colors.onPrimary;
+    final effectiveActiveText = widget.activeTextColor ?? colors.textPrimary;
+    final effectiveInactiveText =
+        widget.inactiveTextColor ?? colors.textPrimary;
+    final effectiveTrackPadding = widget.trackPadding ?? EdgeInsets.all(4.dp);
     final effectiveTabPadding =
-        tabPadding ??
+        widget.tabPadding ??
         EdgeInsetsDirectional.symmetric(horizontal: 8.dp, vertical: 6.dp);
-    final effectiveRadius = borderRadius ?? 999.dp;
-    final effectiveTabRadius = tabBorderRadius ?? 99.dp;
-    final effectiveMinHeight = tabMinHeight ?? 32.dp;
-    final baseStyle = textStyle ?? AppTypography.semiBold(context);
-    final foundIndex = options.indexWhere((o) => o.value == selectedValue);
-    final selectedIndex = foundIndex < 0 ? 0 : foundIndex;
+    final effectiveRadius = widget.borderRadius ?? 999.dp;
+    final effectiveTabRadius = widget.tabBorderRadius ?? 99.dp;
+    final effectiveMinHeight = widget.tabMinHeight ?? 32.dp;
+    final baseStyle = widget.textStyle ?? AppTypography.semiBold(context);
 
     return Container(
       width: double.infinity,
@@ -77,19 +124,20 @@ class CustomSegmentedTabs<T> extends StatelessWidget {
         color: effectiveTrackColor,
         borderRadius: BorderRadius.circular(effectiveRadius),
       ),
-      child: LayoutBuilder(
-        builder: (context, constraints) {
-          final tabWidth = constraints.maxWidth / options.length;
-
-          return Stack(
-            children: [
-              AnimatedPositionedDirectional(
-                duration: duration,
-                curve: curve,
-                top: 0,
-                bottom: 0,
-                start: selectedIndex * tabWidth,
-                width: tabWidth,
+      child: Stack(
+        children: [
+          Positioned.fill(
+            child: AnimatedBuilder(
+              animation: _controller,
+              builder: (context, child) {
+                return Align(
+                  alignment: AlignmentDirectional(_controller.value, 0.0),
+                  child: child,
+                );
+              },
+              child: FractionallySizedBox(
+                widthFactor: 1 / widget.options.length,
+                heightFactor: 1.0,
                 child: DecoratedBox(
                   decoration: BoxDecoration(
                     color: effectiveActiveBg,
@@ -97,46 +145,44 @@ class CustomSegmentedTabs<T> extends StatelessWidget {
                   ),
                 ),
               ),
-              Row(
-                children: options.map((option) {
-                  final isSelected = option.value == selectedValue;
-                  return Expanded(
-                    child: GestureDetector(
-                      behavior: HitTestBehavior.opaque,
-                      onTap: () => onChanged(option.value),
-                      child: Container(
-                        constraints: BoxConstraints(
-                          minHeight: effectiveMinHeight,
+            ),
+          ),
+          Row(
+            children: widget.options.map((option) {
+              final isSelected = option.value == widget.selectedValue;
+              return Expanded(
+                child: GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  onTap: () => widget.onChanged(option.value),
+                  child: Container(
+                    constraints: BoxConstraints(minHeight: effectiveMinHeight),
+                    padding: effectiveTabPadding,
+                    alignment: Alignment.center,
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: AnimatedDefaultTextStyle(
+                        duration: widget.duration,
+                        curve: widget.curve,
+                        style: baseStyle.copyWith(
+                          fontSize: 12.sp,
+                          height: 20 / 12,
+                          color: isSelected
+                              ? effectiveActiveText
+                              : effectiveInactiveText,
                         ),
-                        padding: effectiveTabPadding,
-                        alignment: Alignment.center,
-                        child: FittedBox(
-                          fit: BoxFit.scaleDown,
-                          child: AnimatedDefaultTextStyle(
-                            duration: duration,
-                            curve: curve,
-                            style: baseStyle.copyWith(
-                              fontSize: 12.sp,
-                              height: 20 / 12,
-                              color: isSelected
-                                  ? effectiveActiveText
-                                  : effectiveInactiveText,
-                            ),
-                            child: Text(
-                              option.label,
-                              maxLines: 1,
-                              textAlign: TextAlign.center,
-                            ),
-                          ),
+                        child: Text(
+                          option.label,
+                          maxLines: 1,
+                          textAlign: TextAlign.center,
                         ),
                       ),
                     ),
-                  );
-                }).toList(),
-              ),
-            ],
-          );
-        },
+                  ),
+                ),
+              );
+            }).toList(),
+          ),
+        ],
       ),
     );
   }

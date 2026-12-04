@@ -67,12 +67,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
       ProfileMenuItem(
         label: l10n.profileDownloadCenter,
         iconAsset: AppImages.icDownloadCenter,
-        onTap: () => _showComingSoon(context, l10n.profileDownloadCenter),
+        onTap: () => context.router.push(const DownloadCenterRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileMyEPrescriptions,
         iconAsset: AppImages.icEPrescription,
-        onTap: () => _showComingSoon(context, l10n.profileMyEPrescriptions),
+        onTap: () => context.router.push(const MyEPrescriptionsRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileEnquiriesComplaints,

@@ -96,4 +96,6 @@ class AppImages {
   static const String icPasscode = 'assets/images/ic_passcode.svg';
   static const String icFaceId = 'assets/images/ic_face_id.svg';
   static const String icEdit = 'assets/images/ic_edit.svg';
+  static const String icFile = 'assets/images/ic_file.svg';
+  static const String icMedicinePill = 'assets/images/ic_medicine_pill.svg';
 }

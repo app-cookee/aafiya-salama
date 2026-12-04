@@ -2521,6 +2521,216 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your password has been changed successfully.'**
   String get passwordUpdatedSubtitle;
+
+  /// No description provided for @downloadCenterTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Download '**
+  String get downloadCenterTitlePrefix;
+
+  /// No description provided for @downloadCenterTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'center'**
+  String get downloadCenterTitleEmphasis;
+
+  /// No description provided for @downloadDocumentAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Download'**
+  String get downloadDocumentAction;
+
+  /// No description provided for @downloadingFileMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading {title}...'**
+  String downloadingFileMessage(String title);
+
+  /// No description provided for @myEPrescriptionsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'My '**
+  String get myEPrescriptionsTitlePrefix;
+
+  /// No description provided for @myEPrescriptionsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'ePrescriptions'**
+  String get myEPrescriptionsTitleEmphasis;
+
+  /// No description provided for @prescriptionsTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Prescriptions'**
+  String get prescriptionsTab;
+
+  /// No description provided for @referralsTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals'**
+  String get referralsTab;
+
+  /// No description provided for @prescriptionDrugsAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Drugs'**
+  String get prescriptionDrugsAction;
+
+  /// No description provided for @prescriptionStatusInReview.
+  ///
+  /// In en, this message translates to:
+  /// **'In review'**
+  String get prescriptionStatusInReview;
+
+  /// No description provided for @prescriptionStatusApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved'**
+  String get prescriptionStatusApproved;
+
+  /// No description provided for @requestNewMedicineAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Request new medicine'**
+  String get requestNewMedicineAction;
+
+  /// No description provided for @noReferralsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get noReferralsTitlePrefix;
+
+  /// No description provided for @noReferralsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'referrals yet'**
+  String get noReferralsTitleEmphasis;
+
+  /// No description provided for @noReferralsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Check back later for updates on your referrals.'**
+  String get noReferralsSubtitle;
+
+  /// No description provided for @drugDetailsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Drug '**
+  String get drugDetailsTitlePrefix;
+
+  /// No description provided for @drugDetailsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'details'**
+  String get drugDetailsTitleEmphasis;
+
+  /// No description provided for @closeAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get closeAction;
+
+  /// No description provided for @newEPrescriptionTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'New '**
+  String get newEPrescriptionTitlePrefix;
+
+  /// No description provided for @newEPrescriptionTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'ePrescription'**
+  String get newEPrescriptionTitleEmphasis;
+
+  /// No description provided for @prescriptionMemberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Member'**
+  String get prescriptionMemberLabel;
+
+  /// No description provided for @prescriptionMemberHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select member'**
+  String get prescriptionMemberHint;
+
+  /// No description provided for @attachPrescriptionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach prescription here'**
+  String get attachPrescriptionTitle;
+
+  /// No description provided for @uploadIdOrInsuranceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload emirates ID or insurance card'**
+  String get uploadIdOrInsuranceLabel;
+
+  /// No description provided for @idOrInsuranceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Emirates ID or insurance'**
+  String get idOrInsuranceTitle;
+
+  /// No description provided for @idOrInsuranceSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A clear photo or scan'**
+  String get idOrInsuranceSubtitle;
+
+  /// No description provided for @deliveryAddressLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery address'**
+  String get deliveryAddressLabel;
+
+  /// No description provided for @deliveryAddressHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Building, street, area, city'**
+  String get deliveryAddressHint;
+
+  /// No description provided for @notesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes'**
+  String get notesLabel;
+
+  /// No description provided for @notesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Add delivery instructions'**
+  String get notesHint;
+
+  /// No description provided for @submitRequestAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit request'**
+  String get submitRequestAction;
+
+  /// No description provided for @validationUploadPrescriptionDocs.
+  ///
+  /// In en, this message translates to:
+  /// **'Please attach your prescription and Emirates ID or insurance card.'**
+  String get validationUploadPrescriptionDocs;
+
+  /// No description provided for @requestSubmittedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Request '**
+  String get requestSubmittedTitlePrefix;
+
+  /// No description provided for @requestSubmittedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted Successfully'**
+  String get requestSubmittedTitleEmphasis;
+
+  /// No description provided for @requestSubmittedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'We have received your medicine request. We will let you know as soon as your medicine is on its way.'**
+  String get requestSubmittedSubtitle;
 }
 
 class _AppLocalizationsDelegate

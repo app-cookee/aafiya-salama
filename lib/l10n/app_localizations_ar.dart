@@ -487,7 +487,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get uploadReceiptAction => 'إرفاق إثبات الدفع';
 
   @override
-  String get uploadPrescriptionLabel => 'تحميل الوصفة الطبية';
+  String get uploadPrescriptionLabel => 'إرفاق الوصفة الطبية';
 
   @override
   String get uploadPrescriptionAction => 'إرفاق الوصفة الطبية هنا';
@@ -1275,4 +1275,114 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get passwordUpdatedSubtitle => 'تم تغيير كلمة المرور الخاصة بك بنجاح.';
+
+  @override
+  String get downloadCenterTitlePrefix => 'مركز ';
+
+  @override
+  String get downloadCenterTitleEmphasis => 'التنزيلات';
+
+  @override
+  String get downloadDocumentAction => 'تنزيل';
+
+  @override
+  String downloadingFileMessage(String title) {
+    return 'جاري تنزيل $title...';
+  }
+
+  @override
+  String get myEPrescriptionsTitlePrefix => 'وصفاتي ';
+
+  @override
+  String get myEPrescriptionsTitleEmphasis => 'الإلكترونية';
+
+  @override
+  String get prescriptionsTab => 'الوصفات';
+
+  @override
+  String get referralsTab => 'الإحالات';
+
+  @override
+  String get prescriptionDrugsAction => 'الأدوية';
+
+  @override
+  String get prescriptionStatusInReview => 'قيد المراجعة';
+
+  @override
+  String get prescriptionStatusApproved => 'موافق عليها';
+
+  @override
+  String get requestNewMedicineAction => 'طلب دواء جديد';
+
+  @override
+  String get noReferralsTitlePrefix => 'لا توجد ';
+
+  @override
+  String get noReferralsTitleEmphasis => 'إحالات بعد';
+
+  @override
+  String get noReferralsSubtitle => 'تحقق لاحقاً لمتابعة تحديثات إحالاتك.';
+
+  @override
+  String get drugDetailsTitlePrefix => 'تفاصيل ';
+
+  @override
+  String get drugDetailsTitleEmphasis => 'الأدوية';
+
+  @override
+  String get closeAction => 'إغلاق';
+
+  @override
+  String get newEPrescriptionTitlePrefix => 'وصفة إلكترونية ';
+
+  @override
+  String get newEPrescriptionTitleEmphasis => 'جديدة';
+
+  @override
+  String get prescriptionMemberLabel => 'العضو';
+
+  @override
+  String get prescriptionMemberHint => 'اختر العضو';
+
+  @override
+  String get attachPrescriptionTitle => 'أرفق الوصفة الطبية هنا';
+
+  @override
+  String get uploadIdOrInsuranceLabel =>
+      'إرفاق الهوية الإماراتية أو بطاقة التأمين';
+
+  @override
+  String get idOrInsuranceTitle => 'الهوية الإماراتية أو بطاقة التأمين';
+
+  @override
+  String get idOrInsuranceSubtitle => 'صورة واضحة أو مسح ضوئي';
+
+  @override
+  String get deliveryAddressLabel => 'عنوان التوصيل';
+
+  @override
+  String get deliveryAddressHint => 'المبنى، الشارع، المنطقة، المدينة';
+
+  @override
+  String get notesLabel => 'ملاحظات';
+
+  @override
+  String get notesHint => 'أضف تعليمات التوصيل';
+
+  @override
+  String get submitRequestAction => 'إرسال الطلب';
+
+  @override
+  String get validationUploadPrescriptionDocs =>
+      'يرجى إرفاق الوصفة الطبية والهوية الإماراتية أو بطاقة التأمين.';
+
+  @override
+  String get requestSubmittedTitlePrefix => 'تم إرسال الطلب ';
+
+  @override
+  String get requestSubmittedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get requestSubmittedSubtitle =>
+      'لقد استلمنا طلب الدواء الخاص بك. سنبلغك فور شحن أدويتك.';
 }

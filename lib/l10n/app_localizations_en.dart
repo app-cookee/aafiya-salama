@@ -1277,4 +1277,114 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get passwordUpdatedSubtitle =>
       'Your password has been changed successfully.';
+
+  @override
+  String get downloadCenterTitlePrefix => 'Download ';
+
+  @override
+  String get downloadCenterTitleEmphasis => 'center';
+
+  @override
+  String get downloadDocumentAction => 'Download';
+
+  @override
+  String downloadingFileMessage(String title) {
+    return 'Downloading $title...';
+  }
+
+  @override
+  String get myEPrescriptionsTitlePrefix => 'My ';
+
+  @override
+  String get myEPrescriptionsTitleEmphasis => 'ePrescriptions';
+
+  @override
+  String get prescriptionsTab => 'Prescriptions';
+
+  @override
+  String get referralsTab => 'Referrals';
+
+  @override
+  String get prescriptionDrugsAction => 'Drugs';
+
+  @override
+  String get prescriptionStatusInReview => 'In review';
+
+  @override
+  String get prescriptionStatusApproved => 'Approved';
+
+  @override
+  String get requestNewMedicineAction => 'Request new medicine';
+
+  @override
+  String get noReferralsTitlePrefix => 'No ';
+
+  @override
+  String get noReferralsTitleEmphasis => 'referrals yet';
+
+  @override
+  String get noReferralsSubtitle =>
+      'Check back later for updates on your referrals.';
+
+  @override
+  String get drugDetailsTitlePrefix => 'Drug ';
+
+  @override
+  String get drugDetailsTitleEmphasis => 'details';
+
+  @override
+  String get closeAction => 'Close';
+
+  @override
+  String get newEPrescriptionTitlePrefix => 'New ';
+
+  @override
+  String get newEPrescriptionTitleEmphasis => 'ePrescription';
+
+  @override
+  String get prescriptionMemberLabel => 'Member';
+
+  @override
+  String get prescriptionMemberHint => 'Select member';
+
+  @override
+  String get attachPrescriptionTitle => 'Attach prescription here';
+
+  @override
+  String get uploadIdOrInsuranceLabel => 'Upload emirates ID or insurance card';
+
+  @override
+  String get idOrInsuranceTitle => 'Emirates ID or insurance';
+
+  @override
+  String get idOrInsuranceSubtitle => 'A clear photo or scan';
+
+  @override
+  String get deliveryAddressLabel => 'Delivery address';
+
+  @override
+  String get deliveryAddressHint => 'Building, street, area, city';
+
+  @override
+  String get notesLabel => 'Notes';
+
+  @override
+  String get notesHint => 'Add delivery instructions';
+
+  @override
+  String get submitRequestAction => 'Submit request';
+
+  @override
+  String get validationUploadPrescriptionDocs =>
+      'Please attach your prescription and Emirates ID or insurance card.';
+
+  @override
+  String get requestSubmittedTitlePrefix => 'Request ';
+
+  @override
+  String get requestSubmittedTitleEmphasis => 'Submitted Successfully';
+
+  @override
+  String get requestSubmittedSubtitle =>
+      'We have received your medicine request. We will let you know as soon as your medicine is on its way.';
 }

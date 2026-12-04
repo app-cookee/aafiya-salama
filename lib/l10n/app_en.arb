@@ -492,5 +492,48 @@
   "changePasswordAction": "Change password",
   "passwordUpdatedTitlePrefix": "Password updated ",
   "passwordUpdatedTitleEmphasis": "Successfully",
-  "passwordUpdatedSubtitle": "Your password has been changed successfully."
+  "passwordUpdatedSubtitle": "Your password has been changed successfully.",
+  "downloadCenterTitlePrefix": "Download ",
+  "downloadCenterTitleEmphasis": "center",
+  "downloadDocumentAction": "Download",
+  "downloadingFileMessage": "Downloading {title}...",
+  "@downloadingFileMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "myEPrescriptionsTitlePrefix": "My ",
+  "myEPrescriptionsTitleEmphasis": "ePrescriptions",
+  "prescriptionsTab": "Prescriptions",
+  "referralsTab": "Referrals",
+  "prescriptionDrugsAction": "Drugs",
+  "prescriptionStatusInReview": "In review",
+  "prescriptionStatusApproved": "Approved",
+  "requestNewMedicineAction": "Request new medicine",
+  "noReferralsTitlePrefix": "No ",
+  "noReferralsTitleEmphasis": "referrals yet",
+  "noReferralsSubtitle": "Check back later for updates on your referrals.",
+  "drugDetailsTitlePrefix": "Drug ",
+  "drugDetailsTitleEmphasis": "details",
+  "closeAction": "Close",
+  "newEPrescriptionTitlePrefix": "New ",
+  "newEPrescriptionTitleEmphasis": "ePrescription",
+  "prescriptionMemberLabel": "Member",
+  "prescriptionMemberHint": "Select member",
+  "uploadPrescriptionLabel": "Upload your prescription",
+  "attachPrescriptionTitle": "Attach prescription here",
+  "uploadIdOrInsuranceLabel": "Upload emirates ID or insurance card",
+  "idOrInsuranceTitle": "Emirates ID or insurance",
+  "idOrInsuranceSubtitle": "A clear photo or scan",
+  "deliveryAddressLabel": "Delivery address",
+  "deliveryAddressHint": "Building, street, area, city",
+  "notesLabel": "Notes",
+  "notesHint": "Add delivery instructions",
+  "submitRequestAction": "Submit request",
+  "validationUploadPrescriptionDocs": "Please attach your prescription and Emirates ID or insurance card.",
+  "requestSubmittedTitlePrefix": "Request ",
+  "requestSubmittedTitleEmphasis": "Submitted Successfully",
+  "requestSubmittedSubtitle": "We have received your medicine request. We will let you know as soon as your medicine is on its way."
 }
