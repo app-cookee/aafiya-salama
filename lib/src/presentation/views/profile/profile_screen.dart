@@ -11,7 +11,6 @@ import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_details_card.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_identity_header.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_menu_card.dart';
-import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_settings_sheet.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -117,7 +116,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
               trailing: TapScale(
                 key: const Key('profile_settings_button'),
-                onTap: () => showProfileSettingsSheet(context),
+                onTap: () => context.router.push(const AppSettingsRoute()),
                 child: Container(
                   width: 42.dp,
                   height: 42.dp,

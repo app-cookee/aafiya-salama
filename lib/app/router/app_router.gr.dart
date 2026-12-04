@@ -11,53 +11,63 @@
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 
 import 'package:aafiya_salama/src/presentation/views/auth/create_account/create_account_screen.dart'
-    as _i6;
-import 'package:aafiya_salama/src/presentation/views/auth/create_new_password/create_new_password_screen.dart'
-    as _i7;
-import 'package:aafiya_salama/src/presentation/views/auth/get_help/get_help_screen.dart'
-    as _i8;
-import 'package:aafiya_salama/src/presentation/views/auth/otp_verification/otp_verification_screen.dart'
     as _i11;
-import 'package:aafiya_salama/src/presentation/views/auth/sign_in/sign_in_screen.dart'
+import 'package:aafiya_salama/src/presentation/views/auth/create_new_password/create_new_password_screen.dart'
+    as _i12;
+import 'package:aafiya_salama/src/presentation/views/auth/get_help/get_help_screen.dart'
     as _i13;
+import 'package:aafiya_salama/src/presentation/views/auth/otp_verification/otp_verification_screen.dart'
+    as _i16;
+import 'package:aafiya_salama/src/presentation/views/auth/sign_in/sign_in_screen.dart'
+    as _i18;
 import 'package:aafiya_salama/src/presentation/views/claims/approval_details_screen.dart'
-    as _i2;
+    as _i3;
 import 'package:aafiya_salama/src/presentation/views/claims/claim_details_screen.dart'
-    as _i5;
+    as _i10;
 import 'package:aafiya_salama/src/presentation/views/claims/models/claim_models.dart'
-    as _i19;
+    as _i24;
 import 'package:aafiya_salama/src/presentation/views/navigation/bottom_navigation_screen.dart'
-    as _i4;
+    as _i5;
+import 'package:aafiya_salama/src/presentation/views/profile/app_settings/app_settings_screen.dart'
+    as _i2;
+import 'package:aafiya_salama/src/presentation/views/profile/app_settings/change_email_screen.dart'
+    as _i6;
+import 'package:aafiya_salama/src/presentation/views/profile/app_settings/change_mobile_screen.dart'
+    as _i7;
+import 'package:aafiya_salama/src/presentation/views/profile/app_settings/change_password_screen.dart'
+    as _i8;
+import 'package:aafiya_salama/src/presentation/views/profile/app_settings/change_pin_screen.dart'
+    as _i9;
 import 'package:aafiya_salama/src/presentation/views/profile/bank_accounts/add_bank_account_screen.dart'
     as _i1;
 import 'package:aafiya_salama/src/presentation/views/profile/bank_accounts/bank_accounts_screen.dart'
-    as _i3;
+    as _i4;
 import 'package:aafiya_salama/src/presentation/views/profile/my_family/my_family_screen.dart'
-    as _i9;
-import 'package:aafiya_salama/src/presentation/views/profile/my_policy/my_policy_screen.dart'
-    as _i10;
-import 'package:aafiya_salama/src/presentation/views/providers/models/provider_models.dart'
-    as _i20;
-import 'package:aafiya_salama/src/presentation/views/providers/provider_details_screen.dart'
-    as _i12;
-import 'package:aafiya_salama/src/presentation/views/splash/splash_screen.dart'
     as _i14;
-import 'package:aafiya_salama/src/presentation/views/submit_claim/submit_claim_screen.dart'
+import 'package:aafiya_salama/src/presentation/views/profile/my_policy/my_policy_screen.dart'
     as _i15;
+import 'package:aafiya_salama/src/presentation/views/providers/models/provider_models.dart'
+    as _i25;
+import 'package:aafiya_salama/src/presentation/views/providers/provider_details_screen.dart'
+    as _i17;
+import 'package:aafiya_salama/src/presentation/views/splash/splash_screen.dart'
+    as _i19;
+import 'package:aafiya_salama/src/presentation/views/submit_claim/submit_claim_screen.dart'
+    as _i20;
 import 'package:aafiya_salama/src/presentation/views/talk_to_doctor/talk_to_doctor_screen.dart'
-    as _i16;
-import 'package:auto_route/auto_route.dart' as _i17;
-import 'package:flutter/material.dart' as _i18;
+    as _i21;
+import 'package:auto_route/auto_route.dart' as _i22;
+import 'package:flutter/material.dart' as _i23;
 
 /// generated route for
 /// [_i1.AddBankAccountScreen]
-class AddBankAccountRoute extends _i17.PageRouteInfo<void> {
-  const AddBankAccountRoute({List<_i17.PageRouteInfo>? children})
+class AddBankAccountRoute extends _i22.PageRouteInfo<void> {
+  const AddBankAccountRoute({List<_i22.PageRouteInfo>? children})
     : super(AddBankAccountRoute.name, initialChildren: children);
 
   static const String name = 'AddBankAccountRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
       return const _i1.AddBankAccountScreen();
@@ -66,13 +76,29 @@ class AddBankAccountRoute extends _i17.PageRouteInfo<void> {
 }
 
 /// generated route for
-/// [_i2.ApprovalDetailsScreen]
+/// [_i2.AppSettingsScreen]
+class AppSettingsRoute extends _i22.PageRouteInfo<void> {
+  const AppSettingsRoute({List<_i22.PageRouteInfo>? children})
+    : super(AppSettingsRoute.name, initialChildren: children);
+
+  static const String name = 'AppSettingsRoute';
+
+  static _i22.PageInfo page = _i22.PageInfo(
+    name,
+    builder: (data) {
+      return const _i2.AppSettingsScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [_i3.ApprovalDetailsScreen]
 class ApprovalDetailsRoute
-    extends _i17.PageRouteInfo<ApprovalDetailsRouteArgs> {
+    extends _i22.PageRouteInfo<ApprovalDetailsRouteArgs> {
   ApprovalDetailsRoute({
-    _i18.Key? key,
-    required _i19.ClaimRecord record,
-    List<_i17.PageRouteInfo>? children,
+    _i23.Key? key,
+    required _i24.ClaimRecord record,
+    List<_i22.PageRouteInfo>? children,
   }) : super(
          ApprovalDetailsRoute.name,
          args: ApprovalDetailsRouteArgs(key: key, record: record),
@@ -81,11 +107,11 @@ class ApprovalDetailsRoute
 
   static const String name = 'ApprovalDetailsRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
       final args = data.argsAs<ApprovalDetailsRouteArgs>();
-      return _i2.ApprovalDetailsScreen(key: args.key, record: args.record);
+      return _i3.ApprovalDetailsScreen(key: args.key, record: args.record);
     },
   );
 }
@@ -93,9 +119,9 @@ class ApprovalDetailsRoute
 class ApprovalDetailsRouteArgs {
   const ApprovalDetailsRouteArgs({this.key, required this.record});
 
-  final _i18.Key? key;
+  final _i23.Key? key;
 
-  final _i19.ClaimRecord record;
+  final _i24.ClaimRecord record;
 
   @override
   String toString() {
@@ -114,29 +140,29 @@ class ApprovalDetailsRouteArgs {
 }
 
 /// generated route for
-/// [_i3.BankAccountsScreen]
-class BankAccountsRoute extends _i17.PageRouteInfo<void> {
-  const BankAccountsRoute({List<_i17.PageRouteInfo>? children})
+/// [_i4.BankAccountsScreen]
+class BankAccountsRoute extends _i22.PageRouteInfo<void> {
+  const BankAccountsRoute({List<_i22.PageRouteInfo>? children})
     : super(BankAccountsRoute.name, initialChildren: children);
 
   static const String name = 'BankAccountsRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
-      return const _i3.BankAccountsScreen();
+      return const _i4.BankAccountsScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i4.BottomNavigationScreen]
+/// [_i5.BottomNavigationScreen]
 class BottomNavigationRoute
-    extends _i17.PageRouteInfo<BottomNavigationRouteArgs> {
+    extends _i22.PageRouteInfo<BottomNavigationRouteArgs> {
   BottomNavigationRoute({
-    _i18.Key? key,
+    _i23.Key? key,
     int selectedIndex = 0,
-    List<_i17.PageRouteInfo>? children,
+    List<_i22.PageRouteInfo>? children,
   }) : super(
          BottomNavigationRoute.name,
          args: BottomNavigationRouteArgs(
@@ -148,13 +174,13 @@ class BottomNavigationRoute
 
   static const String name = 'BottomNavigationRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
       final args = data.argsAs<BottomNavigationRouteArgs>(
         orElse: () => const BottomNavigationRouteArgs(),
       );
-      return _i4.BottomNavigationScreen(
+      return _i5.BottomNavigationScreen(
         key: args.key,
         selectedIndex: args.selectedIndex,
       );
@@ -165,7 +191,7 @@ class BottomNavigationRoute
 class BottomNavigationRouteArgs {
   const BottomNavigationRouteArgs({this.key, this.selectedIndex = 0});
 
-  final _i18.Key? key;
+  final _i23.Key? key;
 
   final int selectedIndex;
 
@@ -186,12 +212,76 @@ class BottomNavigationRouteArgs {
 }
 
 /// generated route for
-/// [_i5.ClaimDetailsScreen]
-class ClaimDetailsRoute extends _i17.PageRouteInfo<ClaimDetailsRouteArgs> {
+/// [_i6.ChangeEmailScreen]
+class ChangeEmailRoute extends _i22.PageRouteInfo<void> {
+  const ChangeEmailRoute({List<_i22.PageRouteInfo>? children})
+    : super(ChangeEmailRoute.name, initialChildren: children);
+
+  static const String name = 'ChangeEmailRoute';
+
+  static _i22.PageInfo page = _i22.PageInfo(
+    name,
+    builder: (data) {
+      return const _i6.ChangeEmailScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [_i7.ChangeMobileScreen]
+class ChangeMobileRoute extends _i22.PageRouteInfo<void> {
+  const ChangeMobileRoute({List<_i22.PageRouteInfo>? children})
+    : super(ChangeMobileRoute.name, initialChildren: children);
+
+  static const String name = 'ChangeMobileRoute';
+
+  static _i22.PageInfo page = _i22.PageInfo(
+    name,
+    builder: (data) {
+      return const _i7.ChangeMobileScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [_i8.ChangePasswordScreen]
+class ChangePasswordRoute extends _i22.PageRouteInfo<void> {
+  const ChangePasswordRoute({List<_i22.PageRouteInfo>? children})
+    : super(ChangePasswordRoute.name, initialChildren: children);
+
+  static const String name = 'ChangePasswordRoute';
+
+  static _i22.PageInfo page = _i22.PageInfo(
+    name,
+    builder: (data) {
+      return const _i8.ChangePasswordScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [_i9.ChangePinScreen]
+class ChangePinRoute extends _i22.PageRouteInfo<void> {
+  const ChangePinRoute({List<_i22.PageRouteInfo>? children})
+    : super(ChangePinRoute.name, initialChildren: children);
+
+  static const String name = 'ChangePinRoute';
+
+  static _i22.PageInfo page = _i22.PageInfo(
+    name,
+    builder: (data) {
+      return const _i9.ChangePinScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [_i10.ClaimDetailsScreen]
+class ClaimDetailsRoute extends _i22.PageRouteInfo<ClaimDetailsRouteArgs> {
   ClaimDetailsRoute({
-    _i18.Key? key,
-    required _i19.ClaimRecord record,
-    List<_i17.PageRouteInfo>? children,
+    _i23.Key? key,
+    required _i24.ClaimRecord record,
+    List<_i22.PageRouteInfo>? children,
   }) : super(
          ClaimDetailsRoute.name,
          args: ClaimDetailsRouteArgs(key: key, record: record),
@@ -200,11 +290,11 @@ class ClaimDetailsRoute extends _i17.PageRouteInfo<ClaimDetailsRouteArgs> {
 
   static const String name = 'ClaimDetailsRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
       final args = data.argsAs<ClaimDetailsRouteArgs>();
-      return _i5.ClaimDetailsScreen(key: args.key, record: args.record);
+      return _i10.ClaimDetailsScreen(key: args.key, record: args.record);
     },
   );
 }
@@ -212,9 +302,9 @@ class ClaimDetailsRoute extends _i17.PageRouteInfo<ClaimDetailsRouteArgs> {
 class ClaimDetailsRouteArgs {
   const ClaimDetailsRouteArgs({this.key, required this.record});
 
-  final _i18.Key? key;
+  final _i23.Key? key;
 
-  final _i19.ClaimRecord record;
+  final _i24.ClaimRecord record;
 
   @override
   String toString() {
@@ -233,77 +323,77 @@ class ClaimDetailsRouteArgs {
 }
 
 /// generated route for
-/// [_i6.CreateAccountScreen]
-class CreateAccountRoute extends _i17.PageRouteInfo<void> {
-  const CreateAccountRoute({List<_i17.PageRouteInfo>? children})
+/// [_i11.CreateAccountScreen]
+class CreateAccountRoute extends _i22.PageRouteInfo<void> {
+  const CreateAccountRoute({List<_i22.PageRouteInfo>? children})
     : super(CreateAccountRoute.name, initialChildren: children);
 
   static const String name = 'CreateAccountRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
-      return const _i6.CreateAccountScreen();
+      return const _i11.CreateAccountScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i7.CreateNewPasswordScreen]
-class CreateNewPasswordRoute extends _i17.PageRouteInfo<void> {
-  const CreateNewPasswordRoute({List<_i17.PageRouteInfo>? children})
+/// [_i12.CreateNewPasswordScreen]
+class CreateNewPasswordRoute extends _i22.PageRouteInfo<void> {
+  const CreateNewPasswordRoute({List<_i22.PageRouteInfo>? children})
     : super(CreateNewPasswordRoute.name, initialChildren: children);
 
   static const String name = 'CreateNewPasswordRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
-      return const _i7.CreateNewPasswordScreen();
+      return const _i12.CreateNewPasswordScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i8.GetHelpScreen]
-class GetHelpRoute extends _i17.PageRouteInfo<void> {
-  const GetHelpRoute({List<_i17.PageRouteInfo>? children})
+/// [_i13.GetHelpScreen]
+class GetHelpRoute extends _i22.PageRouteInfo<void> {
+  const GetHelpRoute({List<_i22.PageRouteInfo>? children})
     : super(GetHelpRoute.name, initialChildren: children);
 
   static const String name = 'GetHelpRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
-      return const _i8.GetHelpScreen();
+      return const _i13.GetHelpScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i9.MyFamilyScreen]
-class MyFamilyRoute extends _i17.PageRouteInfo<void> {
-  const MyFamilyRoute({List<_i17.PageRouteInfo>? children})
+/// [_i14.MyFamilyScreen]
+class MyFamilyRoute extends _i22.PageRouteInfo<void> {
+  const MyFamilyRoute({List<_i22.PageRouteInfo>? children})
     : super(MyFamilyRoute.name, initialChildren: children);
 
   static const String name = 'MyFamilyRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
-      return const _i9.MyFamilyScreen();
+      return const _i14.MyFamilyScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i10.MyPolicyScreen]
-class MyPolicyRoute extends _i17.PageRouteInfo<MyPolicyRouteArgs> {
+/// [_i15.MyPolicyScreen]
+class MyPolicyRoute extends _i22.PageRouteInfo<MyPolicyRouteArgs> {
   MyPolicyRoute({
-    _i18.Key? key,
+    _i23.Key? key,
     String? memberName,
     String? memberId,
-    List<_i17.PageRouteInfo>? children,
+    List<_i22.PageRouteInfo>? children,
   }) : super(
          MyPolicyRoute.name,
          args: MyPolicyRouteArgs(
@@ -316,13 +406,13 @@ class MyPolicyRoute extends _i17.PageRouteInfo<MyPolicyRouteArgs> {
 
   static const String name = 'MyPolicyRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
       final args = data.argsAs<MyPolicyRouteArgs>(
         orElse: () => const MyPolicyRouteArgs(),
       );
-      return _i10.MyPolicyScreen(
+      return _i15.MyPolicyScreen(
         key: args.key,
         memberName: args.memberName,
         memberId: args.memberId,
@@ -334,7 +424,7 @@ class MyPolicyRoute extends _i17.PageRouteInfo<MyPolicyRouteArgs> {
 class MyPolicyRouteArgs {
   const MyPolicyRouteArgs({this.key, this.memberName, this.memberId});
 
-  final _i18.Key? key;
+  final _i23.Key? key;
 
   final String? memberName;
 
@@ -359,15 +449,15 @@ class MyPolicyRouteArgs {
 }
 
 /// generated route for
-/// [_i11.OtpVerificationScreen]
+/// [_i16.OtpVerificationScreen]
 class OtpVerificationRoute
-    extends _i17.PageRouteInfo<OtpVerificationRouteArgs> {
+    extends _i22.PageRouteInfo<OtpVerificationRouteArgs> {
   OtpVerificationRoute({
-    _i18.Key? key,
-    required _i11.OtpFlow flow,
+    _i23.Key? key,
+    required _i16.OtpFlow flow,
     String emailDestination = 'jhxxxx@gmail.com',
     String phoneDestination = '+971 985xxxxxxx',
-    List<_i17.PageRouteInfo>? children,
+    List<_i22.PageRouteInfo>? children,
   }) : super(
          OtpVerificationRoute.name,
          args: OtpVerificationRouteArgs(
@@ -381,11 +471,11 @@ class OtpVerificationRoute
 
   static const String name = 'OtpVerificationRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
       final args = data.argsAs<OtpVerificationRouteArgs>();
-      return _i11.OtpVerificationScreen(
+      return _i16.OtpVerificationScreen(
         key: args.key,
         flow: args.flow,
         emailDestination: args.emailDestination,
@@ -403,9 +493,9 @@ class OtpVerificationRouteArgs {
     this.phoneDestination = '+971 985xxxxxxx',
   });
 
-  final _i18.Key? key;
+  final _i23.Key? key;
 
-  final _i11.OtpFlow flow;
+  final _i16.OtpFlow flow;
 
   final String emailDestination;
 
@@ -435,13 +525,13 @@ class OtpVerificationRouteArgs {
 }
 
 /// generated route for
-/// [_i12.ProviderDetailsScreen]
+/// [_i17.ProviderDetailsScreen]
 class ProviderDetailsRoute
-    extends _i17.PageRouteInfo<ProviderDetailsRouteArgs> {
+    extends _i22.PageRouteInfo<ProviderDetailsRouteArgs> {
   ProviderDetailsRoute({
-    _i18.Key? key,
-    required _i20.HealthcareProvider provider,
-    List<_i17.PageRouteInfo>? children,
+    _i23.Key? key,
+    required _i25.HealthcareProvider provider,
+    List<_i22.PageRouteInfo>? children,
   }) : super(
          ProviderDetailsRoute.name,
          args: ProviderDetailsRouteArgs(key: key, provider: provider),
@@ -450,11 +540,11 @@ class ProviderDetailsRoute
 
   static const String name = 'ProviderDetailsRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
       final args = data.argsAs<ProviderDetailsRouteArgs>();
-      return _i12.ProviderDetailsScreen(key: args.key, provider: args.provider);
+      return _i17.ProviderDetailsScreen(key: args.key, provider: args.provider);
     },
   );
 }
@@ -462,9 +552,9 @@ class ProviderDetailsRoute
 class ProviderDetailsRouteArgs {
   const ProviderDetailsRouteArgs({this.key, required this.provider});
 
-  final _i18.Key? key;
+  final _i23.Key? key;
 
-  final _i20.HealthcareProvider provider;
+  final _i25.HealthcareProvider provider;
 
   @override
   String toString() {
@@ -483,65 +573,65 @@ class ProviderDetailsRouteArgs {
 }
 
 /// generated route for
-/// [_i13.SignInScreen]
-class SignInRoute extends _i17.PageRouteInfo<void> {
-  const SignInRoute({List<_i17.PageRouteInfo>? children})
+/// [_i18.SignInScreen]
+class SignInRoute extends _i22.PageRouteInfo<void> {
+  const SignInRoute({List<_i22.PageRouteInfo>? children})
     : super(SignInRoute.name, initialChildren: children);
 
   static const String name = 'SignInRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
-      return const _i13.SignInScreen();
+      return const _i18.SignInScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i14.SplashScreen]
-class SplashRoute extends _i17.PageRouteInfo<void> {
-  const SplashRoute({List<_i17.PageRouteInfo>? children})
+/// [_i19.SplashScreen]
+class SplashRoute extends _i22.PageRouteInfo<void> {
+  const SplashRoute({List<_i22.PageRouteInfo>? children})
     : super(SplashRoute.name, initialChildren: children);
 
   static const String name = 'SplashRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
-      return const _i14.SplashScreen();
+      return const _i19.SplashScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i15.SubmitClaimScreen]
-class SubmitClaimRoute extends _i17.PageRouteInfo<void> {
-  const SubmitClaimRoute({List<_i17.PageRouteInfo>? children})
+/// [_i20.SubmitClaimScreen]
+class SubmitClaimRoute extends _i22.PageRouteInfo<void> {
+  const SubmitClaimRoute({List<_i22.PageRouteInfo>? children})
     : super(SubmitClaimRoute.name, initialChildren: children);
 
   static const String name = 'SubmitClaimRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
-      return const _i15.SubmitClaimScreen();
+      return const _i20.SubmitClaimScreen();
     },
   );
 }
 
 /// generated route for
-/// [_i16.TalkToDoctorScreen]
-class TalkToDoctorRoute extends _i17.PageRouteInfo<void> {
-  const TalkToDoctorRoute({List<_i17.PageRouteInfo>? children})
+/// [_i21.TalkToDoctorScreen]
+class TalkToDoctorRoute extends _i22.PageRouteInfo<void> {
+  const TalkToDoctorRoute({List<_i22.PageRouteInfo>? children})
     : super(TalkToDoctorRoute.name, initialChildren: children);
 
   static const String name = 'TalkToDoctorRoute';
 
-  static _i17.PageInfo page = _i17.PageInfo(
+  static _i22.PageInfo page = _i22.PageInfo(
     name,
     builder: (data) {
-      return const _i16.TalkToDoctorScreen();
+      return const _i21.TalkToDoctorScreen();
     },
   );
 }

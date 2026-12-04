@@ -29,6 +29,11 @@ class AppRouter extends RootStackRouter {
     AutoRoute(page: AddBankAccountRoute.page, path: '/add-bank-account'),
     AutoRoute(page: MyPolicyRoute.page, path: '/my-policy'),
     AutoRoute(page: MyFamilyRoute.page, path: '/my-family'),
+    AutoRoute(page: AppSettingsRoute.page, path: '/app-settings'),
+    AutoRoute(page: ChangeMobileRoute.page, path: '/change-mobile'),
+    AutoRoute(page: ChangeEmailRoute.page, path: '/change-email'),
+    AutoRoute(page: ChangePinRoute.page, path: '/change-pin'),
+    AutoRoute(page: ChangePasswordRoute.page, path: '/change-password'),
     AutoRoute(page: TalkToDoctorRoute.page, path: '/talk-to-doctor'),
   ];
 }

@@ -76,7 +76,7 @@ void main() {
     },
   );
 
-  testWidgets('ProfileScreen opens settings sheet and renders Arabic RTL', (
+  testWidgets('ProfileScreen renders Arabic RTL without overflow', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -87,11 +87,6 @@ void main() {
     expect(find.text('ملفي الشخصي'), findsOneWidget);
     expect(find.text('عرض التفاصيل'), findsOneWidget);
     expect(find.text('تسجيل الخروج'), findsOneWidget);
-
-    await tester.tap(find.byKey(const Key('profile_settings_button')));
-    await tester.pumpAndSettle();
-
-    expect(find.text('الإعدادات'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

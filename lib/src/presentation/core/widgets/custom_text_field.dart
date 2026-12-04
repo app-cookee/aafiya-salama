@@ -24,6 +24,7 @@ class CustomTextField extends StatefulWidget {
     this.suffixWidget,
     this.isPassword = false,
     this.readOnly = false,
+    this.enabled = true,
     this.onTap,
     this.onChanged,
     this.validator,
@@ -52,6 +53,7 @@ class CustomTextField extends StatefulWidget {
   final Widget? suffixWidget;
   final bool isPassword;
   final bool readOnly;
+  final bool enabled;
   final VoidCallback? onTap;
   final ValueChanged<String>? onChanged;
   final FormFieldValidator<String>? validator;
@@ -157,7 +159,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
                 _focusedNotifier,
               ]),
               builder: (context, _) {
-                final isFocused = _focusedNotifier.value;
+                final isFocused = widget.enabled && _focusedNotifier.value;
                 final isObscured = _obscureNotifier.value;
                 final activeBorderColor = effectiveError != null
                     ? colors.error
@@ -209,6 +211,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
                           child: TextField(
                             controller: widget.controller,
                             focusNode: _focusNode,
+                            enabled: widget.enabled,
                             readOnly: widget.readOnly,
                             onTap: widget.onTap,
                             obscureText: widget.isPassword && isObscured,

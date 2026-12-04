@@ -2179,6 +2179,348 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'policy'**
   String memberPolicyTitleEmphasis(Object name);
+
+  /// No description provided for @appSettingsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'App '**
+  String get appSettingsTitlePrefix;
+
+  /// No description provided for @appSettingsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'settings'**
+  String get appSettingsTitleEmphasis;
+
+  /// No description provided for @generalSettingsSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'General Settings'**
+  String get generalSettingsSectionTitle;
+
+  /// No description provided for @appLanguageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'App Language'**
+  String get appLanguageLabel;
+
+  /// No description provided for @englishLanguageName.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get englishLanguageName;
+
+  /// No description provided for @arabicLanguageName.
+  ///
+  /// In en, this message translates to:
+  /// **'عَرَبِيّ'**
+  String get arabicLanguageName;
+
+  /// No description provided for @changeMobileNoItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Change Mobile No'**
+  String get changeMobileNoItem;
+
+  /// No description provided for @changeEmailIdItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Change Email ID'**
+  String get changeEmailIdItem;
+
+  /// No description provided for @securitySettingsSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Security Settings'**
+  String get securitySettingsSectionTitle;
+
+  /// No description provided for @changePasswordItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Change Password'**
+  String get changePasswordItem;
+
+  /// No description provided for @setChangeAppPinItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Set/Change App PIN'**
+  String get setChangeAppPinItem;
+
+  /// No description provided for @useBiometricsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Use Face ID or fingerprint'**
+  String get useBiometricsLabel;
+
+  /// No description provided for @myAddressLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'My address'**
+  String get myAddressLabel;
+
+  /// No description provided for @editAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get editAction;
+
+  /// No description provided for @saveAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get saveAction;
+
+  /// No description provided for @sampleAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'Al Olaya Street, Building 2456, King Fahd District, Riyadh 12271, Saudi Arabia.'**
+  String get sampleAddress;
+
+  /// No description provided for @addressSavedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Address updated'**
+  String get addressSavedMessage;
+
+  /// No description provided for @selectPreferredLanguagePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Select '**
+  String get selectPreferredLanguagePrefix;
+
+  /// No description provided for @selectPreferredLanguageEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'preferred language'**
+  String get selectPreferredLanguageEmphasis;
+
+  /// No description provided for @changeLanguageAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Change language'**
+  String get changeLanguageAction;
+
+  /// No description provided for @changeMobileTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Change '**
+  String get changeMobileTitlePrefix;
+
+  /// No description provided for @changeMobileTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'mobile No'**
+  String get changeMobileTitleEmphasis;
+
+  /// No description provided for @newMobileNumberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'New Mobile number'**
+  String get newMobileNumberLabel;
+
+  /// No description provided for @sendOtpAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Send OTP'**
+  String get sendOtpAction;
+
+  /// No description provided for @otpSentToDestination.
+  ///
+  /// In en, this message translates to:
+  /// **'We have sent a 6 digit code to'**
+  String get otpSentToDestination;
+
+  /// No description provided for @verifyAndChangeNumberAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify & Change Number'**
+  String get verifyAndChangeNumberAction;
+
+  /// No description provided for @mobileUpdatedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile Number Updated '**
+  String get mobileUpdatedTitlePrefix;
+
+  /// No description provided for @mobileUpdatedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get mobileUpdatedTitleEmphasis;
+
+  /// No description provided for @mobileUpdatedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your new mobile number has been saved and will be used for contact and OTP verification.'**
+  String get mobileUpdatedSubtitle;
+
+  /// No description provided for @changeEmailTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Change '**
+  String get changeEmailTitlePrefix;
+
+  /// No description provided for @changeEmailTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'email ID'**
+  String get changeEmailTitleEmphasis;
+
+  /// No description provided for @newEmailAddressLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'New email address'**
+  String get newEmailAddressLabel;
+
+  /// No description provided for @newEmailAddressHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your new email address'**
+  String get newEmailAddressHint;
+
+  /// No description provided for @verifyAndChangeEmailAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify & Change Email'**
+  String get verifyAndChangeEmailAction;
+
+  /// No description provided for @emailUpdatedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Email Address Updated '**
+  String get emailUpdatedTitlePrefix;
+
+  /// No description provided for @emailUpdatedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get emailUpdatedTitleEmphasis;
+
+  /// No description provided for @emailUpdatedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your new email address has been saved and will be used for communication and OTP verification.'**
+  String get emailUpdatedSubtitle;
+
+  /// No description provided for @changePinTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Change app '**
+  String get changePinTitlePrefix;
+
+  /// No description provided for @changePinTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'PIN'**
+  String get changePinTitleEmphasis;
+
+  /// No description provided for @currentPinLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Current PIN'**
+  String get currentPinLabel;
+
+  /// No description provided for @newPinLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'New PIN'**
+  String get newPinLabel;
+
+  /// No description provided for @confirmNewPinLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm new PIN'**
+  String get confirmNewPinLabel;
+
+  /// No description provided for @changePinAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Change PIN'**
+  String get changePinAction;
+
+  /// No description provided for @validationCompletePin.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter the 4-digit PIN.'**
+  String get validationCompletePin;
+
+  /// No description provided for @validationPinsDoNotMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'PINs do not match.'**
+  String get validationPinsDoNotMatch;
+
+  /// No description provided for @pinChangedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'App PIN Changed '**
+  String get pinChangedTitlePrefix;
+
+  /// No description provided for @pinChangedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get pinChangedTitleEmphasis;
+
+  /// No description provided for @pinChangedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your App PIN has been updated. Use your new PIN the next time you log in.'**
+  String get pinChangedSubtitle;
+
+  /// No description provided for @changePasswordTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Change '**
+  String get changePasswordTitlePrefix;
+
+  /// No description provided for @changePasswordTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'password'**
+  String get changePasswordTitleEmphasis;
+
+  /// No description provided for @currentPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Current password'**
+  String get currentPasswordLabel;
+
+  /// No description provided for @currentPasswordHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter current password'**
+  String get currentPasswordHint;
+
+  /// No description provided for @enterNewPasswordHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter new password'**
+  String get enterNewPasswordHint;
+
+  /// No description provided for @changePasswordAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Change password'**
+  String get changePasswordAction;
+
+  /// No description provided for @passwordUpdatedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Password updated '**
+  String get passwordUpdatedTitlePrefix;
+
+  /// No description provided for @passwordUpdatedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get passwordUpdatedTitleEmphasis;
+
+  /// No description provided for @passwordUpdatedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your password has been changed successfully.'**
+  String get passwordUpdatedSubtitle;
 }
 
 class _AppLocalizationsDelegate

@@ -1101,4 +1101,180 @@ class AppLocalizationsEn extends AppLocalizations {
   String memberPolicyTitleEmphasis(Object name) {
     return 'policy';
   }
+
+  @override
+  String get appSettingsTitlePrefix => 'App ';
+
+  @override
+  String get appSettingsTitleEmphasis => 'settings';
+
+  @override
+  String get generalSettingsSectionTitle => 'General Settings';
+
+  @override
+  String get appLanguageLabel => 'App Language';
+
+  @override
+  String get englishLanguageName => 'English';
+
+  @override
+  String get arabicLanguageName => 'عَرَبِيّ';
+
+  @override
+  String get changeMobileNoItem => 'Change Mobile No';
+
+  @override
+  String get changeEmailIdItem => 'Change Email ID';
+
+  @override
+  String get securitySettingsSectionTitle => 'Security Settings';
+
+  @override
+  String get changePasswordItem => 'Change Password';
+
+  @override
+  String get setChangeAppPinItem => 'Set/Change App PIN';
+
+  @override
+  String get useBiometricsLabel => 'Use Face ID or fingerprint';
+
+  @override
+  String get myAddressLabel => 'My address';
+
+  @override
+  String get editAction => 'Edit';
+
+  @override
+  String get saveAction => 'Save';
+
+  @override
+  String get sampleAddress =>
+      'Al Olaya Street, Building 2456, King Fahd District, Riyadh 12271, Saudi Arabia.';
+
+  @override
+  String get addressSavedMessage => 'Address updated';
+
+  @override
+  String get selectPreferredLanguagePrefix => 'Select ';
+
+  @override
+  String get selectPreferredLanguageEmphasis => 'preferred language';
+
+  @override
+  String get changeLanguageAction => 'Change language';
+
+  @override
+  String get changeMobileTitlePrefix => 'Change ';
+
+  @override
+  String get changeMobileTitleEmphasis => 'mobile No';
+
+  @override
+  String get newMobileNumberLabel => 'New Mobile number';
+
+  @override
+  String get sendOtpAction => 'Send OTP';
+
+  @override
+  String get otpSentToDestination => 'We have sent a 6 digit code to';
+
+  @override
+  String get verifyAndChangeNumberAction => 'Verify & Change Number';
+
+  @override
+  String get mobileUpdatedTitlePrefix => 'Mobile Number Updated ';
+
+  @override
+  String get mobileUpdatedTitleEmphasis => 'Successfully';
+
+  @override
+  String get mobileUpdatedSubtitle =>
+      'Your new mobile number has been saved and will be used for contact and OTP verification.';
+
+  @override
+  String get changeEmailTitlePrefix => 'Change ';
+
+  @override
+  String get changeEmailTitleEmphasis => 'email ID';
+
+  @override
+  String get newEmailAddressLabel => 'New email address';
+
+  @override
+  String get newEmailAddressHint => 'Enter your new email address';
+
+  @override
+  String get verifyAndChangeEmailAction => 'Verify & Change Email';
+
+  @override
+  String get emailUpdatedTitlePrefix => 'Email Address Updated ';
+
+  @override
+  String get emailUpdatedTitleEmphasis => 'Successfully';
+
+  @override
+  String get emailUpdatedSubtitle =>
+      'Your new email address has been saved and will be used for communication and OTP verification.';
+
+  @override
+  String get changePinTitlePrefix => 'Change app ';
+
+  @override
+  String get changePinTitleEmphasis => 'PIN';
+
+  @override
+  String get currentPinLabel => 'Current PIN';
+
+  @override
+  String get newPinLabel => 'New PIN';
+
+  @override
+  String get confirmNewPinLabel => 'Confirm new PIN';
+
+  @override
+  String get changePinAction => 'Change PIN';
+
+  @override
+  String get validationCompletePin => 'Please enter the 4-digit PIN.';
+
+  @override
+  String get validationPinsDoNotMatch => 'PINs do not match.';
+
+  @override
+  String get pinChangedTitlePrefix => 'App PIN Changed ';
+
+  @override
+  String get pinChangedTitleEmphasis => 'Successfully';
+
+  @override
+  String get pinChangedSubtitle =>
+      'Your App PIN has been updated. Use your new PIN the next time you log in.';
+
+  @override
+  String get changePasswordTitlePrefix => 'Change ';
+
+  @override
+  String get changePasswordTitleEmphasis => 'password';
+
+  @override
+  String get currentPasswordLabel => 'Current password';
+
+  @override
+  String get currentPasswordHint => 'Enter current password';
+
+  @override
+  String get enterNewPasswordHint => 'Enter new password';
+
+  @override
+  String get changePasswordAction => 'Change password';
+
+  @override
+  String get passwordUpdatedTitlePrefix => 'Password updated ';
+
+  @override
+  String get passwordUpdatedTitleEmphasis => 'Successfully';
+
+  @override
+  String get passwordUpdatedSubtitle =>
+      'Your password has been changed successfully.';
 }

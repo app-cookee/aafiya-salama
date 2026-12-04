@@ -91,4 +91,9 @@ class AppImages {
   static const String icContactUs = 'assets/images/ic_contact_us.svg';
   static const String icAboutCare = 'assets/images/ic_about_care.svg';
   static const String icLogout = 'assets/images/ic_logout.svg';
+  static const String icTranslate = 'assets/images/ic_translate.svg';
+  static const String icLock = 'assets/images/ic_lock.svg';
+  static const String icPasscode = 'assets/images/ic_passcode.svg';
+  static const String icFaceId = 'assets/images/ic_face_id.svg';
+  static const String icEdit = 'assets/images/ic_edit.svg';
 }

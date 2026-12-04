@@ -21,6 +21,7 @@ class OtpCodeInput extends StatefulWidget {
     this.inactiveBorderColor,
     this.backgroundColor,
     this.initialValue,
+    this.obscureText = false,
   });
 
   final int length;
@@ -32,6 +33,7 @@ class OtpCodeInput extends StatefulWidget {
   final Color? inactiveBorderColor;
   final Color? backgroundColor;
   final String? initialValue;
+  final bool obscureText;
 
   @override
   State<OtpCodeInput> createState() => _OtpCodeInputState();
@@ -171,6 +173,8 @@ class _OtpCodeInputState extends State<OtpCodeInput> {
                       focusNode: _focusNodes[index],
                       keyboardType: TextInputType.number,
                       textAlign: TextAlign.center,
+                      obscureText: widget.obscureText,
+                      obscuringCharacter: '●',
                       maxLength: widget.length,
                       inputFormatters: [FilteringTextInputFormatter.digitsOnly],
                       onChanged: (val) => _handleChanged(index, val),

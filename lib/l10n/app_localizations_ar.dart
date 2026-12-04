@@ -1100,4 +1100,179 @@ class AppLocalizationsAr extends AppLocalizations {
   String memberPolicyTitleEmphasis(Object name) {
     return '$name';
   }
+
+  @override
+  String get appSettingsTitlePrefix => 'إعدادات ';
+
+  @override
+  String get appSettingsTitleEmphasis => 'التطبيق';
+
+  @override
+  String get generalSettingsSectionTitle => 'الإعدادات العامة';
+
+  @override
+  String get appLanguageLabel => 'لغة التطبيق';
+
+  @override
+  String get englishLanguageName => 'English';
+
+  @override
+  String get arabicLanguageName => 'عَرَبِيّ';
+
+  @override
+  String get changeMobileNoItem => 'تغيير رقم الجوال';
+
+  @override
+  String get changeEmailIdItem => 'تغيير البريد الإلكتروني';
+
+  @override
+  String get securitySettingsSectionTitle => 'إعدادات الأمان';
+
+  @override
+  String get changePasswordItem => 'تغيير كلمة المرور';
+
+  @override
+  String get setChangeAppPinItem => 'تعيين/تغيير رمز التطبيق';
+
+  @override
+  String get useBiometricsLabel => 'استخدام بصمة الوجه أو الإصبع';
+
+  @override
+  String get myAddressLabel => 'عنواني';
+
+  @override
+  String get editAction => 'تعديل';
+
+  @override
+  String get saveAction => 'حفظ';
+
+  @override
+  String get sampleAddress =>
+      'شارع العليا، مبنى 2456، حي الملك فهد، الرياض 12271، المملكة العربية السعودية.';
+
+  @override
+  String get addressSavedMessage => 'تم تحديث العنوان';
+
+  @override
+  String get selectPreferredLanguagePrefix => 'اختر ';
+
+  @override
+  String get selectPreferredLanguageEmphasis => 'اللغة المفضلة';
+
+  @override
+  String get changeLanguageAction => 'تغيير اللغة';
+
+  @override
+  String get changeMobileTitlePrefix => 'تغيير ';
+
+  @override
+  String get changeMobileTitleEmphasis => 'رقم الجوال';
+
+  @override
+  String get newMobileNumberLabel => 'رقم الجوال الجديد';
+
+  @override
+  String get sendOtpAction => 'إرسال رمز التحقق';
+
+  @override
+  String get otpSentToDestination => 'لقد أرسلنا رمزاً مكوناً من 6 أرقام إلى';
+
+  @override
+  String get verifyAndChangeNumberAction => 'تحقق وتغيير الرقم';
+
+  @override
+  String get mobileUpdatedTitlePrefix => 'تم تحديث رقم الجوال ';
+
+  @override
+  String get mobileUpdatedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get mobileUpdatedSubtitle =>
+      'تم حفظ رقم جوالك الجديد وسيُستخدم للتواصل والتحقق عبر رمز OTP.';
+
+  @override
+  String get changeEmailTitlePrefix => 'تغيير ';
+
+  @override
+  String get changeEmailTitleEmphasis => 'البريد الإلكتروني';
+
+  @override
+  String get newEmailAddressLabel => 'البريد الإلكتروني الجديد';
+
+  @override
+  String get newEmailAddressHint => 'أدخل بريدك الإلكتروني الجديد';
+
+  @override
+  String get verifyAndChangeEmailAction => 'تحقق وتغيير البريد';
+
+  @override
+  String get emailUpdatedTitlePrefix => 'تم تحديث البريد الإلكتروني ';
+
+  @override
+  String get emailUpdatedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get emailUpdatedSubtitle =>
+      'تم حفظ بريدك الإلكتروني الجديد وسيُستخدم للتواصل والتحقق عبر رمز OTP.';
+
+  @override
+  String get changePinTitlePrefix => 'تغيير رمز ';
+
+  @override
+  String get changePinTitleEmphasis => 'التطبيق';
+
+  @override
+  String get currentPinLabel => 'الرمز الحالي';
+
+  @override
+  String get newPinLabel => 'الرمز الجديد';
+
+  @override
+  String get confirmNewPinLabel => 'تأكيد الرمز الجديد';
+
+  @override
+  String get changePinAction => 'تغيير الرمز';
+
+  @override
+  String get validationCompletePin => 'يرجى إدخال الرمز المكون من 4 أرقام.';
+
+  @override
+  String get validationPinsDoNotMatch => 'الرمزان غير متطابقين.';
+
+  @override
+  String get pinChangedTitlePrefix => 'تم تغيير رمز التطبيق ';
+
+  @override
+  String get pinChangedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get pinChangedSubtitle =>
+      'تم تحديث رمز التطبيق الخاص بك. استخدم رمزك الجديد في المرة القادمة لتسجيل الدخول.';
+
+  @override
+  String get changePasswordTitlePrefix => 'تغيير ';
+
+  @override
+  String get changePasswordTitleEmphasis => 'كلمة المرور';
+
+  @override
+  String get currentPasswordLabel => 'كلمة المرور الحالية';
+
+  @override
+  String get currentPasswordHint => 'أدخل كلمة المرور الحالية';
+
+  @override
+  String get enterNewPasswordHint => 'أدخل كلمة المرور الجديدة';
+
+  @override
+  String get changePasswordAction => 'تغيير كلمة المرور';
+
+  @override
+  String get passwordUpdatedTitlePrefix => 'تم تحديث كلمة المرور ';
+
+  @override
+  String get passwordUpdatedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get passwordUpdatedSubtitle => 'تم تغيير كلمة المرور الخاصة بك بنجاح.';
 }
