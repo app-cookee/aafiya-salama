@@ -991,4 +991,90 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get doneAction => 'Done';
+  String get myPolicyHeaderTitle => 'My policy';
+
+  @override
+  String get policyDetailsTitle => 'Policy Details';
+
+  @override
+  String get policyNumberLabel => 'Policy Number';
+
+  @override
+  String get memberIdLabel => 'Member ID';
+
+  @override
+  String get membershipStatusLabel => 'Membership Status';
+
+  @override
+  String get statusAssigned => 'Assigned';
+
+  @override
+  String get coverStartedLabel => 'Cover Started';
+
+  @override
+  String get validUntilLabel => 'Valid until';
+
+  @override
+  String get tierLabel => 'Tier';
+
+  @override
+  String get carePrivilegeTier => 'Care Privilege';
+
+  @override
+  String get whereCoveredLabel => 'Where you are covered';
+
+  @override
+  String get uaeAndGcc => 'UAE & GCC';
+
+  @override
+  String get insurerLabel => 'Insurer';
+
+  @override
+  String get yourFamilyLabel => 'Your family';
+
+  @override
+  String linkedMembersCount(int count) {
+    return '$count Linked members';
+  }
+
+  @override
+  String get whatIsCoveredTitle => 'What is covered';
+
+  @override
+  String get coverageInpatient => 'Inpatient';
+
+  @override
+  String get coverageOutpatient => 'Outpatient';
+
+  @override
+  String get coverageEmergencyServices => 'Emergency services';
+
+  @override
+  String get downloadTableOfBenefitsAction => 'Download Table of Benefits';
+
+  @override
+  String get downloadPolicyDocumentAction => 'Download Policy Document';
+
+  @override
+  String downloadingDocumentMessage(String document) {
+    return 'Downloading $document...';
+  }
+
+  @override
+  String get talkToDoctorSubtitle =>
+      'Speak with a licensed doctor, without an appointment';
+
+  @override
+  String get talkToDoctorLicensed => 'Licensed doctors';
+
+  @override
+  String get talkToDoctorNoAppointment => 'No appointment needed';
+
+  @override
+  String get talkToDoctorPrivateSecure => 'Private and secure';
+
+  @override
+  String doctorSupportLine(String number) {
+    return 'Doctor support $number';
+  }
 }

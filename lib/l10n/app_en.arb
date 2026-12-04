@@ -374,4 +374,52 @@
   "bankAccountsEmptyTitle": "No bank accounts yet",
   "bankAccountsEmptySubtitle": "Add a bank account to receive your claim reimbursements.",
   "doneAction": "Done"
+  "myPolicyHeaderTitle": "My policy",
+  "policyDetailsTitle": "Policy Details",
+  "policyNumberLabel": "Policy Number",
+  "memberIdLabel": "Member ID",
+  "membershipStatusLabel": "Membership Status",
+  "statusAssigned": "Assigned",
+  "coverStartedLabel": "Cover Started",
+  "validUntilLabel": "Valid until",
+  "tierLabel": "Tier",
+  "carePrivilegeTier": "Care Privilege",
+  "whereCoveredLabel": "Where you are covered",
+  "uaeAndGcc": "UAE & GCC",
+  "insurerLabel": "Insurer",
+  "yourFamilyLabel": "Your family",
+  "linkedMembersCount": "{count} Linked members",
+  "@linkedMembersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "whatIsCoveredTitle": "What is covered",
+  "coverageInpatient": "Inpatient",
+  "coverageOutpatient": "Outpatient",
+  "coverageEmergencyServices": "Emergency services",
+  "downloadTableOfBenefitsAction": "Download Table of Benefits",
+  "downloadPolicyDocumentAction": "Download Policy Document",
+  "downloadingDocumentMessage": "Downloading {document}...",
+  "@downloadingDocumentMessage": {
+    "placeholders": {
+      "document": {
+        "type": "String"
+      }
+    }
+  },
+  "talkToDoctorSubtitle": "Speak with a licensed doctor, without an appointment",
+  "talkToDoctorLicensed": "Licensed doctors",
+  "talkToDoctorNoAppointment": "No appointment needed",
+  "talkToDoctorPrivateSecure": "Private and secure",
+  "doctorSupportLine": "Doctor support {number}",
+  "@doctorSupportLine": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  }
 }

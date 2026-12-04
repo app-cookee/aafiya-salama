@@ -44,6 +44,10 @@ class BrandStrings {
       en: 'About SALAMA Care',
       ar: 'حول سلامة كير',
     ),
+    this.talkToDoctorHeroTitle = const LocalizedText(
+      en: 'Connect with a SALAMA Care doctor.',
+      ar: 'تواصل مع طبيب سلامة كير.',
+    ),
   });
 
   final LocalizedText appName;
@@ -56,6 +60,7 @@ class BrandStrings {
   final String supportPhoneOutsideUae;
   final LocalizedText careAcceptedTitle;
   final LocalizedText aboutCareTitle;
+  final LocalizedText talkToDoctorHeroTitle;
 
   BrandStrings copyWith({
     LocalizedText? appName,
@@ -68,6 +73,7 @@ class BrandStrings {
     String? supportPhoneOutsideUae,
     LocalizedText? careAcceptedTitle,
     LocalizedText? aboutCareTitle,
+    LocalizedText? talkToDoctorHeroTitle,
   }) {
     return BrandStrings(
       appName: appName ?? this.appName,
@@ -82,6 +88,8 @@ class BrandStrings {
           supportPhoneOutsideUae ?? this.supportPhoneOutsideUae,
       careAcceptedTitle: careAcceptedTitle ?? this.careAcceptedTitle,
       aboutCareTitle: aboutCareTitle ?? this.aboutCareTitle,
+      talkToDoctorHeroTitle:
+          talkToDoctorHeroTitle ?? this.talkToDoctorHeroTitle,
     );
   }
 }
