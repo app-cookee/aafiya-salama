@@ -1981,6 +1981,7 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Done'**
   String get doneAction;
+
   /// No description provided for @myPolicyHeaderTitle.
   ///
   /// In en, this message translates to:

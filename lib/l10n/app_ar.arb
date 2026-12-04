@@ -314,7 +314,7 @@
   "bankAccountRemovedMessage": "تم حذف الحساب البنكي",
   "bankAccountsEmptyTitle": "لا توجد حسابات بنكية بعد",
   "bankAccountsEmptySubtitle": "أضف حساباً بنكياً لاستلام مبالغ تعويض المطالبات.",
-  "doneAction": "تم"
+  "doneAction": "تم",
   "myPolicyHeaderTitle": "وثيقتي",
   "policyDetailsTitle": "تفاصيل الوثيقة",
   "policyNumberLabel": "رقم الوثيقة",

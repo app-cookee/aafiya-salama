@@ -991,6 +991,8 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get doneAction => 'تم';
+
+  @override
   String get myPolicyHeaderTitle => 'وثيقتي';
 
   @override

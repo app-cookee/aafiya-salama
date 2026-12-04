@@ -991,6 +991,8 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get doneAction => 'Done';
+
+  @override
   String get myPolicyHeaderTitle => 'My policy';
 
   @override
