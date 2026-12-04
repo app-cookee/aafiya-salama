@@ -321,5 +321,10 @@
   "coverageEmergencyServices": "خدمات الطوارئ",
   "downloadTableOfBenefitsAction": "تنزيل جدول المنافع",
   "downloadPolicyDocumentAction": "تنزيل وثيقة التأمين",
-  "downloadingDocumentMessage": "جاري تنزيل {document}..."
+  "downloadingDocumentMessage": "جاري تنزيل {document}...",
+  "talkToDoctorSubtitle": "تحدث مع طبيب مرخص، دون الحاجة إلى موعد",
+  "talkToDoctorLicensed": "أطباء مرخصون",
+  "talkToDoctorNoAppointment": "لا حاجة لموعد مسبق",
+  "talkToDoctorPrivateSecure": "خاص وآمن",
+  "doctorSupportLine": "دعم الأطباء {number}"
 }

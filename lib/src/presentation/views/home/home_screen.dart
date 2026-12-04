@@ -87,7 +87,7 @@ class HomeScreen extends StatelessWidget {
                   context.router.push(const SubmitClaimRoute()),
               onYourPolicyTap: () => context.router.push(const MyPolicyRoute()),
               onTalkToDoctorTap: () =>
-                  _showFeatureNotice(context, l10n.quickActionTalkToDoctor),
+                  context.router.push(const TalkToDoctorRoute()),
             ),
             ClaimsSection(
               claims: claims,
@@ -129,7 +129,7 @@ class HomeScreen extends StatelessWidget {
             ),
             TalkToDoctorBanner(
               onCallNowTap: () =>
-                  _showFeatureNotice(context, l10n.talkToADoctorTitle),
+                  context.router.push(const TalkToDoctorRoute()),
             ),
             Gap(110.dp + context.bottomSafeArea),
           ],

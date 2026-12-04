@@ -40,6 +40,8 @@ class AppImages {
       'assets/images/ic_claim_line_inactive.svg';
   static const String bannerTalkToDoctor =
       'assets/images/banner_talk_to_doctor.png';
+  static const String talkToDoctorHero =
+      'assets/images/talk_to_doctor_hero.png';
   static const String icUpload = 'assets/images/ic_upload.svg';
   static const String icCamera = 'assets/images/ic_camera.svg';
   static const String icFolder = 'assets/images/ic_folder.svg';

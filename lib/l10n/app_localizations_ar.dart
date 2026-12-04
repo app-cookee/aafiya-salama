@@ -1014,4 +1014,21 @@ class AppLocalizationsAr extends AppLocalizations {
   String downloadingDocumentMessage(String document) {
     return 'جاري تنزيل $document...';
   }
+
+  @override
+  String get talkToDoctorSubtitle => 'تحدث مع طبيب مرخص، دون الحاجة إلى موعد';
+
+  @override
+  String get talkToDoctorLicensed => 'أطباء مرخصون';
+
+  @override
+  String get talkToDoctorNoAppointment => 'لا حاجة لموعد مسبق';
+
+  @override
+  String get talkToDoctorPrivateSecure => 'خاص وآمن';
+
+  @override
+  String doctorSupportLine(String number) {
+    return 'دعم الأطباء $number';
+  }
 }

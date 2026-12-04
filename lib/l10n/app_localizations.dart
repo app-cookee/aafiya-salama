@@ -2023,6 +2023,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Downloading {document}...'**
   String downloadingDocumentMessage(String document);
+
+  /// No description provided for @talkToDoctorSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Speak with a licensed doctor, without an appointment'**
+  String get talkToDoctorSubtitle;
+
+  /// No description provided for @talkToDoctorLicensed.
+  ///
+  /// In en, this message translates to:
+  /// **'Licensed doctors'**
+  String get talkToDoctorLicensed;
+
+  /// No description provided for @talkToDoctorNoAppointment.
+  ///
+  /// In en, this message translates to:
+  /// **'No appointment needed'**
+  String get talkToDoctorNoAppointment;
+
+  /// No description provided for @talkToDoctorPrivateSecure.
+  ///
+  /// In en, this message translates to:
+  /// **'Private and secure'**
+  String get talkToDoctorPrivateSecure;
+
+  /// No description provided for @doctorSupportLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Doctor support {number}'**
+  String doctorSupportLine(String number);
 }
 
 class _AppLocalizationsDelegate

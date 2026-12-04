@@ -394,5 +394,17 @@
         "type": "String"
       }
     }
+  },
+  "talkToDoctorSubtitle": "Speak with a licensed doctor, without an appointment",
+  "talkToDoctorLicensed": "Licensed doctors",
+  "talkToDoctorNoAppointment": "No appointment needed",
+  "talkToDoctorPrivateSecure": "Private and secure",
+  "doctorSupportLine": "Doctor support {number}",
+  "@doctorSupportLine": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
   }
 }

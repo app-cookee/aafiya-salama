@@ -1014,4 +1014,22 @@ class AppLocalizationsEn extends AppLocalizations {
   String downloadingDocumentMessage(String document) {
     return 'Downloading $document...';
   }
+
+  @override
+  String get talkToDoctorSubtitle =>
+      'Speak with a licensed doctor, without an appointment';
+
+  @override
+  String get talkToDoctorLicensed => 'Licensed doctors';
+
+  @override
+  String get talkToDoctorNoAppointment => 'No appointment needed';
+
+  @override
+  String get talkToDoctorPrivateSecure => 'Private and secure';
+
+  @override
+  String doctorSupportLine(String number) {
+    return 'Doctor support $number';
+  }
 }
