@@ -37,6 +37,10 @@ android {
         }
     }
 
+    buildFeatures {
+        resValues = true
+    }
+
     flavorDimensions += "brand"
     productFlavors {
         create("salama") {
