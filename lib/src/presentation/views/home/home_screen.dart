@@ -85,7 +85,7 @@ class HomeScreen extends StatelessWidget {
               onFindCareTap: onFindCare,
               onSubmitClaimTap: () =>
                   context.router.push(const SubmitClaimRoute()),
-              onYourPolicyTap: () => context.router.push(const MyPolicyRoute()),
+              onYourPolicyTap: () => context.router.push(MyPolicyRoute()),
               onTalkToDoctorTap: () =>
                   context.router.push(const TalkToDoctorRoute()),
             ),

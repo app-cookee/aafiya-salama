@@ -1078,4 +1078,26 @@ class AppLocalizationsAr extends AppLocalizations {
   String doctorSupportLine(String number) {
     return 'دعم الأطباء $number';
   }
+
+  @override
+  String get myFamilyTitlePrefix => 'أفراد ';
+
+  @override
+  String get myFamilyTitleEmphasis => 'عائلتي';
+
+  @override
+  String get myPolicyTitlePrefix => 'وثيقتي';
+
+  @override
+  String get myPolicyTitleEmphasis => '';
+
+  @override
+  String memberPolicyTitlePrefix(String name) {
+    return 'وثيقة ';
+  }
+
+  @override
+  String memberPolicyTitleEmphasis(Object name) {
+    return '$name';
+  }
 }

@@ -2143,6 +2143,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Doctor support {number}'**
   String doctorSupportLine(String number);
+
+  /// No description provided for @myFamilyTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'My '**
+  String get myFamilyTitlePrefix;
+
+  /// No description provided for @myFamilyTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'family'**
+  String get myFamilyTitleEmphasis;
+
+  /// No description provided for @myPolicyTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'My '**
+  String get myPolicyTitlePrefix;
+
+  /// No description provided for @myPolicyTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'policy'**
+  String get myPolicyTitleEmphasis;
+
+  /// No description provided for @memberPolicyTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}\'s '**
+  String memberPolicyTitlePrefix(String name);
+
+  /// No description provided for @memberPolicyTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'policy'**
+  String memberPolicyTitleEmphasis(Object name);
 }
 
 class _AppLocalizationsDelegate

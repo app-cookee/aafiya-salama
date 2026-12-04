@@ -53,12 +53,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
       ProfileMenuItem(
         label: l10n.profileMyFamily,
         iconAsset: AppImages.icFamily,
-        onTap: () => _showComingSoon(context, l10n.profileMyFamily),
+        onTap: () => context.router.push(const MyFamilyRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileMyPolicy,
         iconAsset: AppImages.icHeart,
-        onTap: () => context.router.push(const MyPolicyRoute()),
+        onTap: () => context.router.push(MyPolicyRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileBankAccounts,

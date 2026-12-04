@@ -1079,4 +1079,26 @@ class AppLocalizationsEn extends AppLocalizations {
   String doctorSupportLine(String number) {
     return 'Doctor support $number';
   }
+
+  @override
+  String get myFamilyTitlePrefix => 'My ';
+
+  @override
+  String get myFamilyTitleEmphasis => 'family';
+
+  @override
+  String get myPolicyTitlePrefix => 'My ';
+
+  @override
+  String get myPolicyTitleEmphasis => 'policy';
+
+  @override
+  String memberPolicyTitlePrefix(String name) {
+    return '$name\'s ';
+  }
+
+  @override
+  String memberPolicyTitleEmphasis(Object name) {
+    return 'policy';
+  }
 }

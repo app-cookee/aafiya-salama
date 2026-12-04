@@ -10,8 +10,8 @@ import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/primary_button_widget.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/e_card_dialog.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/membership_card.dart';
-import 'package:aafiya_salama/src/presentation/views/my_policy/widgets/policy_details_card.dart';
-import 'package:aafiya_salama/src/presentation/views/my_policy/widgets/what_is_covered_card.dart';
+import 'package:aafiya_salama/src/presentation/views/profile/my_policy/widgets/policy_details_card.dart';
+import 'package:aafiya_salama/src/presentation/views/profile/my_policy/widgets/what_is_covered_card.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
@@ -21,7 +21,10 @@ import 'package:the_responsive_builder/the_responsive_builder.dart';
 /// benefits, and policy document downloads.
 @RoutePage()
 class MyPolicyScreen extends StatefulWidget {
-  const MyPolicyScreen({super.key});
+  const MyPolicyScreen({super.key, this.memberName, this.memberId});
+
+  final String? memberName;
+  final String? memberId;
 
   @override
   State<MyPolicyScreen> createState() => _MyPolicyScreenState();
@@ -57,6 +60,11 @@ class _MyPolicyScreenState extends State<MyPolicyScreen> {
 
     final buttonTextStyle = AppTypography.semiBold(context)
         .copyWith(fontSize: 14.sp, height: 20 / 14, color: colors.onPrimary);
+    final trimmedName = widget.memberName?.trim();
+    final hasMemberName = trimmedName != null && trimmedName.isNotEmpty;
+    final firstName = hasMemberName
+        ? trimmedName.split(RegExp(r'\s+')).first
+        : '';
 
     return Scaffold(
       backgroundColor: colors.canvasBg,
@@ -65,8 +73,12 @@ class _MyPolicyScreenState extends State<MyPolicyScreen> {
         children: [
           Gap(6.h),
           CustomPageHeader(
-            titlePrefix: l10n.myPolicyHeaderTitle,
-            titleEmphasis: '',
+            titlePrefix: hasMemberName
+                ? l10n.memberPolicyTitlePrefix(firstName)
+                : l10n.myPolicyTitlePrefix,
+            titleEmphasis: hasMemberName
+                ? l10n.memberPolicyTitleEmphasis(firstName)
+                : l10n.myPolicyTitleEmphasis,
           ),
           Expanded(
             child: SingleChildScrollView(
@@ -80,8 +92,10 @@ class _MyPolicyScreenState extends State<MyPolicyScreen> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   MembershipCard(
-                    memberName: l10n.homeSampleFullName,
-                    memberId: l10n.memberIdHint,
+                    memberName: hasMemberName
+                        ? trimmedName
+                        : l10n.homeSampleFullName,
+                    memberId: widget.memberId ?? l10n.memberIdHint,
                     validToDate: '31 Dec 2027',
                     tierLabel: l10n.privilegeBadge,
                     onECardTap: () => ECardDialog.show(context),
@@ -103,7 +117,7 @@ class _MyPolicyScreenState extends State<MyPolicyScreen> {
                             ),
                             (
                               label: l10n.memberIdLabel,
-                              value: 'SAL-784 784804',
+                              value: widget.memberId ?? 'SAL-784 784804',
                               valueWidget: null,
                             ),
                             (

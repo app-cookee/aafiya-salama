@@ -341,5 +341,11 @@
   "talkToDoctorLicensed": "أطباء مرخصون",
   "talkToDoctorNoAppointment": "لا حاجة لموعد مسبق",
   "talkToDoctorPrivateSecure": "خاص وآمن",
-  "doctorSupportLine": "دعم الأطباء {number}"
+  "doctorSupportLine": "دعم الأطباء {number}",
+  "myFamilyTitlePrefix": "أفراد ",
+  "myFamilyTitleEmphasis": "عائلتي",
+  "myPolicyTitlePrefix": "وثيقتي",
+  "myPolicyTitleEmphasis": "",
+  "memberPolicyTitlePrefix": "وثيقة ",
+  "memberPolicyTitleEmphasis": "{name}"
 }

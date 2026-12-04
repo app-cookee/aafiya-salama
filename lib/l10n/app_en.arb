@@ -421,5 +421,18 @@
         "type": "String"
       }
     }
-  }
+  },
+  "myFamilyTitlePrefix": "My ",
+  "myFamilyTitleEmphasis": "family",
+  "myPolicyTitlePrefix": "My ",
+  "myPolicyTitleEmphasis": "policy",
+  "memberPolicyTitlePrefix": "{name}'s ",
+  "@memberPolicyTitlePrefix": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "memberPolicyTitleEmphasis": "policy"
 }
