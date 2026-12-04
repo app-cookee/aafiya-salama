@@ -98,4 +98,10 @@ class AppImages {
   static const String icEdit = 'assets/images/ic_edit.svg';
   static const String icFile = 'assets/images/ic_file.svg';
   static const String icMedicinePill = 'assets/images/ic_medicine_pill.svg';
+  static const String icMessageChatCircle =
+      'assets/images/ic_message_chat_circle.svg';
+  static const String icNotificationUnread =
+      'assets/images/ic_notification_unread.svg';
+  static const String icNotificationRead =
+      'assets/images/ic_notification_read.svg';
 }

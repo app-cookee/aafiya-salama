@@ -1385,4 +1385,125 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get requestSubmittedSubtitle =>
       'لقد استلمنا طلب الدواء الخاص بك. سنبلغك فور شحن أدويتك.';
+
+  @override
+  String get enquiriesComplaintsTitlePrefix => 'الاستفسارات ';
+
+  @override
+  String get enquiriesComplaintsTitleEmphasis => 'والشكاوى';
+
+  @override
+  String get addEnquiryComplaintTitlePrefix => 'إضافة ';
+
+  @override
+  String get addEnquiryComplaintTitleEmphasis => 'استفسار أو شكوى';
+
+  @override
+  String get addEnquiryComplaintAction => 'إضافة استفسار/شكوى';
+
+  @override
+  String get submitEnquiryComplaintAction => 'إرسال الاستفسار/الشكوى';
+
+  @override
+  String get enquiryStatusInReview => 'قيد المراجعة';
+
+  @override
+  String get enquiryStatusResolved => 'تم الحل';
+
+  @override
+  String enquiryDocsCount(int count) {
+    return '$count مستندات';
+  }
+
+  @override
+  String get enquirySubjectLabel => 'الموضوع';
+
+  @override
+  String get enquirySubjectHint => 'أدخل الموضوع';
+
+  @override
+  String get enquiryMessageLabel => 'الرسالة';
+
+  @override
+  String get enquiryMessageHint => 'قدم تفاصيل شكواك أو استفسارك';
+
+  @override
+  String get supportingDocumentsLabel => 'المستندات الداعمة';
+
+  @override
+  String get attachSupportingDocsTitle => 'إرفاق مستندات داعمة';
+
+  @override
+  String get supportingDocsSubtitle => 'PDF أو JPG أو PNG · حتى 5 ميجابايت';
+
+  @override
+  String get enquirySubmittedTitlePrefix => 'تم إرسال ';
+
+  @override
+  String get enquirySubmittedTitleEmphasis => 'الاستفسار';
+
+  @override
+  String get enquirySubmittedSubtitle =>
+      'تم استلام استفسارك أو شكواك. سيقوم فريق الدعم بمراجعته والرد عليك قريباً.';
+
+  @override
+  String get noEnquiriesTitlePrefix => 'لا توجد ';
+
+  @override
+  String get noEnquiriesTitleEmphasis => 'استفسارات بعد';
+
+  @override
+  String get noEnquiriesSubtitle => 'لم تقم بإرسال أي استفسارات أو شكاوى بعد.';
+
+  @override
+  String get sampleEnquiryTitle => 'مشكلة في المطالبة';
+
+  @override
+  String get sampleEnquiryDescription =>
+      'قدمت مطالبة استرداد قبل بضعة أيام، لكن الحالة لا تزال قيد المراجعة. أود معرفة ما إذا كانت هناك حاجة لأي معلومات أو مستندات إضافية للمتابعة.';
+
+  @override
+  String get notificationsFilterAll => 'الكل';
+
+  @override
+  String notificationsFilterUnread(int count) {
+    return 'غير مقروءة ($count)';
+  }
+
+  @override
+  String get markAllAsRead => 'تحديد الكل كمقروء';
+
+  @override
+  String get notificationsToday => 'اليوم';
+
+  @override
+  String get notificationsPrevious => 'السابق';
+
+  @override
+  String notificationsNewCount(int count) {
+    return '$count جديد';
+  }
+
+  @override
+  String get notificationsEmptyTitlePrefix => 'لا توجد ';
+
+  @override
+  String get notificationsEmptyTitleEmphasis => 'إشعارات';
+
+  @override
+  String get notificationsEmptySubtitle =>
+      'لقد اطلعت على جميع الإشعارات! ستظهر التحديثات الجديدة هنا.';
+
+  @override
+  String get sampleNotificationTitle => 'تمت الموافقة على المطالبة';
+
+  @override
+  String get sampleNotificationBody =>
+      'تمت الموافقة على مطالبة الاسترداد الخاصة بك.';
+
+  @override
+  String get sampleNotificationStatus => 'الحالة';
+
+  @override
+  String get sampleNotificationType => 'النوع';
 }

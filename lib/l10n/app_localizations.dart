@@ -2731,6 +2731,228 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'We have received your medicine request. We will let you know as soon as your medicine is on its way.'**
   String get requestSubmittedSubtitle;
+
+  /// No description provided for @enquiriesComplaintsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Enquiries & '**
+  String get enquiriesComplaintsTitlePrefix;
+
+  /// No description provided for @enquiriesComplaintsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'complaints'**
+  String get enquiriesComplaintsTitleEmphasis;
+
+  /// No description provided for @addEnquiryComplaintTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Add '**
+  String get addEnquiryComplaintTitlePrefix;
+
+  /// No description provided for @addEnquiryComplaintTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Enquiries & complaints'**
+  String get addEnquiryComplaintTitleEmphasis;
+
+  /// No description provided for @addEnquiryComplaintAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Add enquiry/complaint'**
+  String get addEnquiryComplaintAction;
+
+  /// No description provided for @submitEnquiryComplaintAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit enquiry/complaint'**
+  String get submitEnquiryComplaintAction;
+
+  /// No description provided for @enquiryStatusInReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Inreview'**
+  String get enquiryStatusInReview;
+
+  /// No description provided for @enquiryStatusResolved.
+  ///
+  /// In en, this message translates to:
+  /// **'Resolved'**
+  String get enquiryStatusResolved;
+
+  /// No description provided for @enquiryDocsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} Docs'**
+  String enquiryDocsCount(int count);
+
+  /// No description provided for @enquirySubjectLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Subject'**
+  String get enquirySubjectLabel;
+
+  /// No description provided for @enquirySubjectHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a subject'**
+  String get enquirySubjectHint;
+
+  /// No description provided for @enquiryMessageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Message'**
+  String get enquiryMessageLabel;
+
+  /// No description provided for @enquiryMessageHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Provide details of your complaint or enquiry'**
+  String get enquiryMessageHint;
+
+  /// No description provided for @supportingDocumentsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Supporting Documents'**
+  String get supportingDocumentsLabel;
+
+  /// No description provided for @attachSupportingDocsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach supporting docs'**
+  String get attachSupportingDocsTitle;
+
+  /// No description provided for @supportingDocsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF, JPG or PNG · Up to 5 MB'**
+  String get supportingDocsSubtitle;
+
+  /// No description provided for @enquirySubmittedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Enquiry '**
+  String get enquirySubmittedTitlePrefix;
+
+  /// No description provided for @enquirySubmittedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted'**
+  String get enquirySubmittedTitleEmphasis;
+
+  /// No description provided for @enquirySubmittedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your enquiry or complaint has been received. Our support team will review it and get back to you shortly.'**
+  String get enquirySubmittedSubtitle;
+
+  /// No description provided for @noEnquiriesTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get noEnquiriesTitlePrefix;
+
+  /// No description provided for @noEnquiriesTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'enquiries yet'**
+  String get noEnquiriesTitleEmphasis;
+
+  /// No description provided for @noEnquiriesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You haven\'t submitted any enquiries or complaints yet.'**
+  String get noEnquiriesSubtitle;
+
+  /// No description provided for @sampleEnquiryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Issue with Claim'**
+  String get sampleEnquiryTitle;
+
+  /// No description provided for @sampleEnquiryDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'I submitted a reimbursement claim a few days ago, but the status is still showing as under review. I would like to know if any additional information or documents are required to proceed.'**
+  String get sampleEnquiryDescription;
+
+  /// No description provided for @notificationsFilterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get notificationsFilterAll;
+
+  /// No description provided for @notificationsFilterUnread.
+  ///
+  /// In en, this message translates to:
+  /// **'Unread({count})'**
+  String notificationsFilterUnread(int count);
+
+  /// No description provided for @markAllAsRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark all as read'**
+  String get markAllAsRead;
+
+  /// No description provided for @notificationsToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get notificationsToday;
+
+  /// No description provided for @notificationsPrevious.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous'**
+  String get notificationsPrevious;
+
+  /// No description provided for @notificationsNewCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} New'**
+  String notificationsNewCount(int count);
+
+  /// No description provided for @notificationsEmptyTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get notificationsEmptyTitlePrefix;
+
+  /// No description provided for @notificationsEmptyTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'notifications'**
+  String get notificationsEmptyTitleEmphasis;
+
+  /// No description provided for @notificationsEmptySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'re all caught up! New updates will appear here.'**
+  String get notificationsEmptySubtitle;
+
+  /// No description provided for @sampleNotificationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim Approved'**
+  String get sampleNotificationTitle;
+
+  /// No description provided for @sampleNotificationBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your reimbursement claim has been approved.'**
+  String get sampleNotificationBody;
+
+  /// No description provided for @sampleNotificationStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Status'**
+  String get sampleNotificationStatus;
+
+  /// No description provided for @sampleNotificationType.
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get sampleNotificationType;
 }
 
 class _AppLocalizationsDelegate

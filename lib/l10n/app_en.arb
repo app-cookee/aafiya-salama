@@ -535,5 +535,63 @@
   "validationUploadPrescriptionDocs": "Please attach your prescription and Emirates ID or insurance card.",
   "requestSubmittedTitlePrefix": "Request ",
   "requestSubmittedTitleEmphasis": "Submitted Successfully",
-  "requestSubmittedSubtitle": "We have received your medicine request. We will let you know as soon as your medicine is on its way."
+  "requestSubmittedSubtitle": "We have received your medicine request. We will let you know as soon as your medicine is on its way.",
+  "enquiriesComplaintsTitlePrefix": "Enquiries & ",
+  "enquiriesComplaintsTitleEmphasis": "complaints",
+  "addEnquiryComplaintTitlePrefix": "Add ",
+  "addEnquiryComplaintTitleEmphasis": "Enquiries & complaints",
+  "addEnquiryComplaintAction": "Add enquiry/complaint",
+  "submitEnquiryComplaintAction": "Submit enquiry/complaint",
+  "enquiryStatusInReview": "Inreview",
+  "enquiryStatusResolved": "Resolved",
+  "enquiryDocsCount": "{count} Docs",
+  "@enquiryDocsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "enquirySubjectLabel": "Subject",
+  "enquirySubjectHint": "Enter a subject",
+  "enquiryMessageLabel": "Message",
+  "enquiryMessageHint": "Provide details of your complaint or enquiry",
+  "supportingDocumentsLabel": "Supporting Documents",
+  "attachSupportingDocsTitle": "Attach supporting docs",
+  "supportingDocsSubtitle": "PDF, JPG or PNG · Up to 5 MB",
+  "enquirySubmittedTitlePrefix": "Enquiry ",
+  "enquirySubmittedTitleEmphasis": "Submitted",
+  "enquirySubmittedSubtitle": "Your enquiry or complaint has been received. Our support team will review it and get back to you shortly.",
+  "noEnquiriesTitlePrefix": "No ",
+  "noEnquiriesTitleEmphasis": "enquiries yet",
+  "noEnquiriesSubtitle": "You haven't submitted any enquiries or complaints yet.",
+  "sampleEnquiryTitle": "Issue with Claim",
+  "sampleEnquiryDescription": "I submitted a reimbursement claim a few days ago, but the status is still showing as under review. I would like to know if any additional information or documents are required to proceed.",
+  "notificationsFilterAll": "All",
+  "notificationsFilterUnread": "Unread({count})",
+  "@notificationsFilterUnread": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "markAllAsRead": "Mark all as read",
+  "notificationsToday": "Today",
+  "notificationsPrevious": "Previous",
+  "notificationsNewCount": "{count} New",
+  "@notificationsNewCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notificationsEmptyTitlePrefix": "No ",
+  "notificationsEmptyTitleEmphasis": "notifications",
+  "notificationsEmptySubtitle": "You're all caught up! New updates will appear here.",
+  "sampleNotificationTitle": "Claim Approved",
+  "sampleNotificationBody": "Your reimbursement claim has been approved.",
+  "sampleNotificationStatus": "Status",
+  "sampleNotificationType": "Type"
 }

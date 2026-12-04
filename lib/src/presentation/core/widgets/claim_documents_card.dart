@@ -3,6 +3,7 @@ import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/app_card_container.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/filter_pill_button.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
 import 'package:aafiya_salama/src/presentation/views/submit_claim/models/submit_claim_form_data.dart';
 import 'package:flutter/material.dart';
@@ -87,35 +88,14 @@ class ClaimDocumentsCard extends StatelessWidget {
                       padding: EdgeInsetsDirectional.only(
                         end: index < docCategories.length - 1 ? 7.dp : 0,
                       ),
-                      child: TapScale(
-                        onTap: () => selectedDocTab.value = item.category,
-                        child: AnimatedContainer(
-                          duration: const Duration(milliseconds: 160),
-                          constraints: BoxConstraints(minHeight: 36.dp),
-                          alignment: Alignment.center,
-                          padding: EdgeInsetsDirectional.symmetric(
-                            horizontal: 20.dp,
-                            vertical: 10.dp,
-                          ),
-                          decoration: BoxDecoration(
-                            color: isSelected ? colors.primary : colors.cardBg,
-                            borderRadius: BorderRadius.circular(999.dp),
-                            border: isSelected
-                                ? null
-                                : Border.all(color: colors.border, width: 1.dp),
-                          ),
-                          child: Text(
-                            item.label,
-                            style: AppTypography.semiBold(context).copyWith(
-                              fontSize: 12.sp,
-                              height: 16 / 12,
-                              letterSpacing: (-0.036).sp,
-                              color: isSelected
-                                  ? colors.onPrimary
-                                  : colors.textPrimary,
-                            ),
-                          ),
+                      child: FilterPillButton(
+                        label: item.label,
+                        isSelected: isSelected,
+                        padding: EdgeInsetsDirectional.symmetric(
+                          horizontal: 20.dp,
+                          vertical: 10.dp,
                         ),
+                        onTap: () => selectedDocTab.value = item.category,
                       ),
                     );
                   }),

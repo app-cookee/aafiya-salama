@@ -1,6 +1,7 @@
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/dashed_border_painter.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
 import 'package:aafiya_salama/src/presentation/views/submit_claim/models/submit_claim_form_data.dart';
@@ -154,10 +155,13 @@ class _DocumentUploadSection extends StatelessWidget {
         TapScale(
           onTap: onTapUpload,
           child: CustomPaint(
-            painter: _DashedRRectPainter(
+            painter: DashedBorderPainter(
               color: colors.border,
               radius: 16.dp,
               strokeWidth: 1.dp,
+              dashWidth: 4.0,
+              dashGap: 4.0,
+              insetStroke: false,
             ),
             child: Container(
               width: double.infinity,
@@ -385,49 +389,5 @@ class _UploadedFileCard extends StatelessWidget {
         ],
       ),
     );
-  }
-}
-
-class _DashedRRectPainter extends CustomPainter {
-  const _DashedRRectPainter({
-    required this.color,
-    required this.radius,
-    required this.strokeWidth,
-  });
-
-  final Color color;
-  final double radius;
-  final double strokeWidth;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final paint = Paint()
-      ..color = color
-      ..strokeWidth = strokeWidth
-      ..style = PaintingStyle.stroke;
-
-    final rrect = RRect.fromRectAndRadius(
-      Offset.zero & size,
-      Radius.circular(radius),
-    );
-    final path = Path()..addRRect(rrect);
-    const dashWidth = 4.0;
-    const dashSpace = 4.0;
-
-    for (final metric in path.computeMetrics()) {
-      double distance = 0;
-      while (distance < metric.length) {
-        final next = distance + dashWidth;
-        canvas.drawPath(metric.extractPath(distance, next), paint);
-        distance = next + dashSpace;
-      }
-    }
-  }
-
-  @override
-  bool shouldRepaint(covariant _DashedRRectPainter oldDelegate) {
-    return oldDelegate.color != color ||
-        oldDelegate.radius != radius ||
-        oldDelegate.strokeWidth != strokeWidth;
   }
 }

@@ -441,5 +441,63 @@
   "validationUploadPrescriptionDocs": "يرجى إرفاق الوصفة الطبية والهوية الإماراتية أو بطاقة التأمين.",
   "requestSubmittedTitlePrefix": "تم إرسال الطلب ",
   "requestSubmittedTitleEmphasis": "بنجاح",
-  "requestSubmittedSubtitle": "لقد استلمنا طلب الدواء الخاص بك. سنبلغك فور شحن أدويتك."
+  "requestSubmittedSubtitle": "لقد استلمنا طلب الدواء الخاص بك. سنبلغك فور شحن أدويتك.",
+  "enquiriesComplaintsTitlePrefix": "الاستفسارات ",
+  "enquiriesComplaintsTitleEmphasis": "والشكاوى",
+  "addEnquiryComplaintTitlePrefix": "إضافة ",
+  "addEnquiryComplaintTitleEmphasis": "استفسار أو شكوى",
+  "addEnquiryComplaintAction": "إضافة استفسار/شكوى",
+  "submitEnquiryComplaintAction": "إرسال الاستفسار/الشكوى",
+  "enquiryStatusInReview": "قيد المراجعة",
+  "enquiryStatusResolved": "تم الحل",
+  "enquiryDocsCount": "{count} مستندات",
+  "@enquiryDocsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "enquirySubjectLabel": "الموضوع",
+  "enquirySubjectHint": "أدخل الموضوع",
+  "enquiryMessageLabel": "الرسالة",
+  "enquiryMessageHint": "قدم تفاصيل شكواك أو استفسارك",
+  "supportingDocumentsLabel": "المستندات الداعمة",
+  "attachSupportingDocsTitle": "إرفاق مستندات داعمة",
+  "supportingDocsSubtitle": "PDF أو JPG أو PNG · حتى 5 ميجابايت",
+  "enquirySubmittedTitlePrefix": "تم إرسال ",
+  "enquirySubmittedTitleEmphasis": "الاستفسار",
+  "enquirySubmittedSubtitle": "تم استلام استفسارك أو شكواك. سيقوم فريق الدعم بمراجعته والرد عليك قريباً.",
+  "noEnquiriesTitlePrefix": "لا توجد ",
+  "noEnquiriesTitleEmphasis": "استفسارات بعد",
+  "noEnquiriesSubtitle": "لم تقم بإرسال أي استفسارات أو شكاوى بعد.",
+  "sampleEnquiryTitle": "مشكلة في المطالبة",
+  "sampleEnquiryDescription": "قدمت مطالبة استرداد قبل بضعة أيام، لكن الحالة لا تزال قيد المراجعة. أود معرفة ما إذا كانت هناك حاجة لأي معلومات أو مستندات إضافية للمتابعة.",
+  "notificationsFilterAll": "الكل",
+  "notificationsFilterUnread": "غير مقروءة ({count})",
+  "@notificationsFilterUnread": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "markAllAsRead": "تحديد الكل كمقروء",
+  "notificationsToday": "اليوم",
+  "notificationsPrevious": "السابق",
+  "notificationsNewCount": "{count} جديد",
+  "@notificationsNewCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notificationsEmptyTitlePrefix": "لا توجد ",
+  "notificationsEmptyTitleEmphasis": "إشعارات",
+  "notificationsEmptySubtitle": "لقد اطلعت على جميع الإشعارات! ستظهر التحديثات الجديدة هنا.",
+  "sampleNotificationTitle": "تمت الموافقة على المطالبة",
+  "sampleNotificationBody": "تمت الموافقة على مطالبة الاسترداد الخاصة بك.",
+  "sampleNotificationStatus": "الحالة",
+  "sampleNotificationType": "النوع"
 }

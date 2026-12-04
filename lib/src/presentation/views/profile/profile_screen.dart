@@ -77,7 +77,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       ProfileMenuItem(
         label: l10n.profileEnquiriesComplaints,
         iconAsset: AppImages.icEnquiries,
-        onTap: () => _showComingSoon(context, l10n.profileEnquiriesComplaints),
+        onTap: () => context.router.push(const EnquiriesComplaintsRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileContactUs,

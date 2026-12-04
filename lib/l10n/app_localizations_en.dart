@@ -1387,4 +1387,127 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get requestSubmittedSubtitle =>
       'We have received your medicine request. We will let you know as soon as your medicine is on its way.';
+
+  @override
+  String get enquiriesComplaintsTitlePrefix => 'Enquiries & ';
+
+  @override
+  String get enquiriesComplaintsTitleEmphasis => 'complaints';
+
+  @override
+  String get addEnquiryComplaintTitlePrefix => 'Add ';
+
+  @override
+  String get addEnquiryComplaintTitleEmphasis => 'Enquiries & complaints';
+
+  @override
+  String get addEnquiryComplaintAction => 'Add enquiry/complaint';
+
+  @override
+  String get submitEnquiryComplaintAction => 'Submit enquiry/complaint';
+
+  @override
+  String get enquiryStatusInReview => 'Inreview';
+
+  @override
+  String get enquiryStatusResolved => 'Resolved';
+
+  @override
+  String enquiryDocsCount(int count) {
+    return '$count Docs';
+  }
+
+  @override
+  String get enquirySubjectLabel => 'Subject';
+
+  @override
+  String get enquirySubjectHint => 'Enter a subject';
+
+  @override
+  String get enquiryMessageLabel => 'Message';
+
+  @override
+  String get enquiryMessageHint =>
+      'Provide details of your complaint or enquiry';
+
+  @override
+  String get supportingDocumentsLabel => 'Supporting Documents';
+
+  @override
+  String get attachSupportingDocsTitle => 'Attach supporting docs';
+
+  @override
+  String get supportingDocsSubtitle => 'PDF, JPG or PNG · Up to 5 MB';
+
+  @override
+  String get enquirySubmittedTitlePrefix => 'Enquiry ';
+
+  @override
+  String get enquirySubmittedTitleEmphasis => 'Submitted';
+
+  @override
+  String get enquirySubmittedSubtitle =>
+      'Your enquiry or complaint has been received. Our support team will review it and get back to you shortly.';
+
+  @override
+  String get noEnquiriesTitlePrefix => 'No ';
+
+  @override
+  String get noEnquiriesTitleEmphasis => 'enquiries yet';
+
+  @override
+  String get noEnquiriesSubtitle =>
+      'You haven\'t submitted any enquiries or complaints yet.';
+
+  @override
+  String get sampleEnquiryTitle => 'Issue with Claim';
+
+  @override
+  String get sampleEnquiryDescription =>
+      'I submitted a reimbursement claim a few days ago, but the status is still showing as under review. I would like to know if any additional information or documents are required to proceed.';
+
+  @override
+  String get notificationsFilterAll => 'All';
+
+  @override
+  String notificationsFilterUnread(int count) {
+    return 'Unread($count)';
+  }
+
+  @override
+  String get markAllAsRead => 'Mark all as read';
+
+  @override
+  String get notificationsToday => 'Today';
+
+  @override
+  String get notificationsPrevious => 'Previous';
+
+  @override
+  String notificationsNewCount(int count) {
+    return '$count New';
+  }
+
+  @override
+  String get notificationsEmptyTitlePrefix => 'No ';
+
+  @override
+  String get notificationsEmptyTitleEmphasis => 'notifications';
+
+  @override
+  String get notificationsEmptySubtitle =>
+      'You\'re all caught up! New updates will appear here.';
+
+  @override
+  String get sampleNotificationTitle => 'Claim Approved';
+
+  @override
+  String get sampleNotificationBody =>
+      'Your reimbursement claim has been approved.';
+
+  @override
+  String get sampleNotificationStatus => 'Status';
+
+  @override
+  String get sampleNotificationType => 'Type';
 }

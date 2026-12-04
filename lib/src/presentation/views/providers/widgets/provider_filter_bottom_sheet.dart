@@ -4,6 +4,7 @@ import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_bottomsheet_widget.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_dropdown_field.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/filter_pill_button.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/primary_button_widget.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
 import 'package:aafiya_salama/src/presentation/views/providers/models/provider_models.dart';
@@ -139,38 +140,11 @@ class _ProviderFilterSheetBodyState extends State<_ProviderFilterSheetBody> {
                 child: Row(
                   children: [
                     for (var i = 0; i < types.length; i++) ...[
-                      TapScale(
+                      FilterPillButton(
+                        label: _typeLabel(context, types[i]),
+                        isSelected: draft.type == types[i],
                         onTap: () =>
                             _draftFilter.value = draft.copyWith(type: types[i]),
-                        child: AnimatedContainer(
-                          duration: const Duration(milliseconds: 160),
-                          constraints: BoxConstraints(minHeight: 36.dp),
-                          alignment: Alignment.center,
-                          padding: EdgeInsetsDirectional.symmetric(
-                            horizontal: 12.dp,
-                            vertical: 8.dp,
-                          ),
-                          decoration: BoxDecoration(
-                            color: draft.type == types[i]
-                                ? colors.primary
-                                : colors.cardBg,
-                            borderRadius: BorderRadius.circular(999.dp),
-                            border: draft.type == types[i]
-                                ? null
-                                : Border.all(color: colors.border, width: 1.dp),
-                          ),
-                          child: Text(
-                            _typeLabel(context, types[i]),
-                            style: AppTypography.semiBold(context).copyWith(
-                              fontSize: 12.sp,
-                              height: 16 / 12,
-                              letterSpacing: (-0.036).sp,
-                              color: draft.type == types[i]
-                                  ? colors.onPrimary
-                                  : colors.textPrimary,
-                            ),
-                          ),
-                        ),
                       ),
                       if (i < types.length - 1) Gap(7.dp),
                     ],
