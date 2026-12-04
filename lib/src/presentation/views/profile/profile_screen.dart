@@ -113,7 +113,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 24.dp,
                 2.dp,
                 24.dp,
-                16.dp,
+                18.dp,
               ),
               trailing: TapScale(
                 key: const Key('profile_settings_button'),

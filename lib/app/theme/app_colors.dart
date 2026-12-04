@@ -7,4 +7,6 @@ class AppColors {
   static const Color black = Color(0xFF000000);
   static const Color red = Color(0xFF8E2432);
   static const Color transparent = Colors.transparent;
+  static const Color glassBorderStart = Color(0xFFDBDBDB);
+  static const Color glassBorderEnd = Color(0xFFEEEEEE);
 }

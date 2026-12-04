@@ -2,6 +2,7 @@ import 'dart:math' as math;
 import 'dart:ui';
 
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
+import 'package:aafiya_salama/app/theme/app_colors.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
 import 'package:flutter/material.dart';
@@ -94,18 +95,35 @@ class ECardDialog extends StatelessWidget {
                   child: ClipOval(
                     child: BackdropFilter(
                       filter: ImageFilter.blur(sigmaX: 3, sigmaY: 3),
-                      child: Container(
-                        width: 42.dp,
-                        height: 42.dp,
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          color: colors.onPrimary.withValues(alpha: 0.25),
-                          shape: BoxShape.circle,
+                      child: CustomPaint(
+                        foregroundPainter: _GradientCircleBorderPainter(
+                          strokeWidth: 1.dp,
+                          gradient: LinearGradient(
+                            begin: Alignment.centerLeft,
+                            end: Alignment.centerRight,
+                            colors: [
+                              AppColors.glassBorderStart,
+                              AppColors.glassBorderEnd.withValues(alpha: 0.28),
+                            ],
+                          ).withOpacity(.25),
                         ),
-                        child: SvgPicture.asset(
-                          AppImages.icClose,
-                          width: 24.dp,
-                          height: 24.dp,
+                        child: Container(
+                          width: 42.dp,
+                          height: 42.dp,
+                          alignment: Alignment.center,
+                          decoration: BoxDecoration(
+                            color: colors.onPrimary.withValues(alpha: 0.25),
+                            shape: BoxShape.circle,
+                          ),
+                          child: SvgPicture.asset(
+                            AppImages.icClose,
+                            width: 24.dp,
+                            height: 24.dp,
+                            colorFilter: ColorFilter.mode(
+                              colors.onPrimary,
+                              BlendMode.srcIn,
+                            ),
+                          ),
                         ),
                       ),
                     ),
@@ -131,5 +149,33 @@ class ECardDialog extends StatelessWidget {
         ),
       ),
     );
+  }
+}
+
+class _GradientCircleBorderPainter extends CustomPainter {
+  const _GradientCircleBorderPainter({
+    required this.strokeWidth,
+    required this.gradient,
+  });
+
+  final double strokeWidth;
+  final Gradient gradient;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final rect = Offset.zero & size;
+    final paint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = strokeWidth
+      ..shader = gradient.createShader(rect);
+
+    final radius = (size.shortestSide - strokeWidth) / 2;
+    canvas.drawCircle(size.center(Offset.zero), radius, paint);
+  }
+
+  @override
+  bool shouldRepaint(covariant _GradientCircleBorderPainter oldDelegate) {
+    return oldDelegate.strokeWidth != strokeWidth ||
+        oldDelegate.gradient != gradient;
   }
 }
