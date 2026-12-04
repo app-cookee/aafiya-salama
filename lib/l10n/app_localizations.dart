@@ -1891,6 +1891,96 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{feature} is coming soon'**
   String profileComingSoon(String feature);
+
+  /// No description provided for @bankAccountsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank '**
+  String get bankAccountsTitlePrefix;
+
+  /// No description provided for @bankAccountsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'accounts'**
+  String get bankAccountsTitleEmphasis;
+
+  /// No description provided for @bankAccountStatusActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get bankAccountStatusActive;
+
+  /// No description provided for @bankAccountStatusExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get bankAccountStatusExpired;
+
+  /// No description provided for @addBankAccountAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Add bank account'**
+  String get addBankAccountAction;
+
+  /// No description provided for @addBankAccountTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Add '**
+  String get addBankAccountTitlePrefix;
+
+  /// No description provided for @addBankAccountTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'bank account'**
+  String get addBankAccountTitleEmphasis;
+
+  /// No description provided for @saveBankAccountAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Save bank account'**
+  String get saveBankAccountAction;
+
+  /// No description provided for @bankAccountAddedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank Account Added '**
+  String get bankAccountAddedTitlePrefix;
+
+  /// No description provided for @bankAccountAddedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get bankAccountAddedTitleEmphasis;
+
+  /// No description provided for @bankAccountAddedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your bank details have been saved successfully. You can now use this account to receive your claim reimbursements.'**
+  String get bankAccountAddedSubtitle;
+
+  /// No description provided for @bankAccountRemovedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank account removed'**
+  String get bankAccountRemovedMessage;
+
+  /// No description provided for @bankAccountsEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No bank accounts yet'**
+  String get bankAccountsEmptyTitle;
+
+  /// No description provided for @bankAccountsEmptySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a bank account to receive your claim reimbursements.'**
+  String get bankAccountsEmptySubtitle;
+
+  /// No description provided for @doneAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get doneAction;
 }
 
 class _AppLocalizationsDelegate

@@ -944,4 +944,51 @@ class AppLocalizationsEn extends AppLocalizations {
   String profileComingSoon(String feature) {
     return '$feature is coming soon';
   }
+
+  @override
+  String get bankAccountsTitlePrefix => 'Bank ';
+
+  @override
+  String get bankAccountsTitleEmphasis => 'accounts';
+
+  @override
+  String get bankAccountStatusActive => 'Active';
+
+  @override
+  String get bankAccountStatusExpired => 'Expired';
+
+  @override
+  String get addBankAccountAction => 'Add bank account';
+
+  @override
+  String get addBankAccountTitlePrefix => 'Add ';
+
+  @override
+  String get addBankAccountTitleEmphasis => 'bank account';
+
+  @override
+  String get saveBankAccountAction => 'Save bank account';
+
+  @override
+  String get bankAccountAddedTitlePrefix => 'Bank Account Added ';
+
+  @override
+  String get bankAccountAddedTitleEmphasis => 'Successfully';
+
+  @override
+  String get bankAccountAddedSubtitle =>
+      'Your bank details have been saved successfully. You can now use this account to receive your claim reimbursements.';
+
+  @override
+  String get bankAccountRemovedMessage => 'Bank account removed';
+
+  @override
+  String get bankAccountsEmptyTitle => 'No bank accounts yet';
+
+  @override
+  String get bankAccountsEmptySubtitle =>
+      'Add a bank account to receive your claim reimbursements.';
+
+  @override
+  String get doneAction => 'Done';
 }

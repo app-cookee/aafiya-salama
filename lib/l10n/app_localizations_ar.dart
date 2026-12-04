@@ -944,4 +944,51 @@ class AppLocalizationsAr extends AppLocalizations {
   String profileComingSoon(String feature) {
     return '$feature قريباً';
   }
+
+  @override
+  String get bankAccountsTitlePrefix => 'الحسابات ';
+
+  @override
+  String get bankAccountsTitleEmphasis => 'البنكية';
+
+  @override
+  String get bankAccountStatusActive => 'نشط';
+
+  @override
+  String get bankAccountStatusExpired => 'منتهي الصلاحية';
+
+  @override
+  String get addBankAccountAction => 'إضافة حساب بنكي';
+
+  @override
+  String get addBankAccountTitlePrefix => 'إضافة ';
+
+  @override
+  String get addBankAccountTitleEmphasis => 'حساب بنكي';
+
+  @override
+  String get saveBankAccountAction => 'حفظ الحساب البنكي';
+
+  @override
+  String get bankAccountAddedTitlePrefix => 'تمت إضافة الحساب البنكي ';
+
+  @override
+  String get bankAccountAddedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get bankAccountAddedSubtitle =>
+      'تم حفظ تفاصيل حسابك البنكي بنجاح. يمكنك الآن استخدام هذا الحساب لاستلام مبالغ تعويض المطالبات.';
+
+  @override
+  String get bankAccountRemovedMessage => 'تم حذف الحساب البنكي';
+
+  @override
+  String get bankAccountsEmptyTitle => 'لا توجد حسابات بنكية بعد';
+
+  @override
+  String get bankAccountsEmptySubtitle =>
+      'أضف حساباً بنكياً لاستلام مبالغ تعويض المطالبات.';
+
+  @override
+  String get doneAction => 'تم';
 }

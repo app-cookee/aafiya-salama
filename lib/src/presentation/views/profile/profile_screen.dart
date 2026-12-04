@@ -63,7 +63,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       ProfileMenuItem(
         label: l10n.profileBankAccounts,
         iconAsset: AppImages.icBank,
-        onTap: () => _showComingSoon(context, l10n.profileBankAccounts),
+        onTap: () => context.router.push(const BankAccountsRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileDownloadCenter,

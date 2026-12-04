@@ -299,5 +299,20 @@
   "profileContactUs": "تواصل معنا",
   "profileLogOut": "تسجيل الخروج",
   "profileSettingsTitle": "الإعدادات",
-  "profileComingSoon": "{feature} قريباً"
+  "profileComingSoon": "{feature} قريباً",
+  "bankAccountsTitlePrefix": "الحسابات ",
+  "bankAccountsTitleEmphasis": "البنكية",
+  "bankAccountStatusActive": "نشط",
+  "bankAccountStatusExpired": "منتهي الصلاحية",
+  "addBankAccountAction": "إضافة حساب بنكي",
+  "addBankAccountTitlePrefix": "إضافة ",
+  "addBankAccountTitleEmphasis": "حساب بنكي",
+  "saveBankAccountAction": "حفظ الحساب البنكي",
+  "bankAccountAddedTitlePrefix": "تمت إضافة الحساب البنكي ",
+  "bankAccountAddedTitleEmphasis": "بنجاح",
+  "bankAccountAddedSubtitle": "تم حفظ تفاصيل حسابك البنكي بنجاح. يمكنك الآن استخدام هذا الحساب لاستلام مبالغ تعويض المطالبات.",
+  "bankAccountRemovedMessage": "تم حذف الحساب البنكي",
+  "bankAccountsEmptyTitle": "لا توجد حسابات بنكية بعد",
+  "bankAccountsEmptySubtitle": "أضف حساباً بنكياً لاستلام مبالغ تعويض المطالبات.",
+  "doneAction": "تم"
 }

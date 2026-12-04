@@ -358,5 +358,20 @@
         "type": "String"
       }
     }
-  }
+  },
+  "bankAccountsTitlePrefix": "Bank ",
+  "bankAccountsTitleEmphasis": "accounts",
+  "bankAccountStatusActive": "Active",
+  "bankAccountStatusExpired": "Expired",
+  "addBankAccountAction": "Add bank account",
+  "addBankAccountTitlePrefix": "Add ",
+  "addBankAccountTitleEmphasis": "bank account",
+  "saveBankAccountAction": "Save bank account",
+  "bankAccountAddedTitlePrefix": "Bank Account Added ",
+  "bankAccountAddedTitleEmphasis": "Successfully",
+  "bankAccountAddedSubtitle": "Your bank details have been saved successfully. You can now use this account to receive your claim reimbursements.",
+  "bankAccountRemovedMessage": "Bank account removed",
+  "bankAccountsEmptyTitle": "No bank accounts yet",
+  "bankAccountsEmptySubtitle": "Add a bank account to receive your claim reimbursements.",
+  "doneAction": "Done"
 }
