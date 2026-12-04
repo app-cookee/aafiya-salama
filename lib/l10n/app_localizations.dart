@@ -1891,6 +1891,138 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{feature} is coming soon'**
   String profileComingSoon(String feature);
+
+  /// No description provided for @myPolicyHeaderTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My policy'**
+  String get myPolicyHeaderTitle;
+
+  /// No description provided for @policyDetailsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Policy Details'**
+  String get policyDetailsTitle;
+
+  /// No description provided for @policyNumberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Policy Number'**
+  String get policyNumberLabel;
+
+  /// No description provided for @memberIdLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Member ID'**
+  String get memberIdLabel;
+
+  /// No description provided for @membershipStatusLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Membership Status'**
+  String get membershipStatusLabel;
+
+  /// No description provided for @statusAssigned.
+  ///
+  /// In en, this message translates to:
+  /// **'Assigned'**
+  String get statusAssigned;
+
+  /// No description provided for @coverStartedLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cover Started'**
+  String get coverStartedLabel;
+
+  /// No description provided for @validUntilLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Valid until'**
+  String get validUntilLabel;
+
+  /// No description provided for @tierLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Tier'**
+  String get tierLabel;
+
+  /// No description provided for @carePrivilegeTier.
+  ///
+  /// In en, this message translates to:
+  /// **'Care Privilege'**
+  String get carePrivilegeTier;
+
+  /// No description provided for @whereCoveredLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Where you are covered'**
+  String get whereCoveredLabel;
+
+  /// No description provided for @uaeAndGcc.
+  ///
+  /// In en, this message translates to:
+  /// **'UAE & GCC'**
+  String get uaeAndGcc;
+
+  /// No description provided for @insurerLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Insurer'**
+  String get insurerLabel;
+
+  /// No description provided for @yourFamilyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Your family'**
+  String get yourFamilyLabel;
+
+  /// No description provided for @linkedMembersCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} Linked members'**
+  String linkedMembersCount(int count);
+
+  /// No description provided for @whatIsCoveredTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What is covered'**
+  String get whatIsCoveredTitle;
+
+  /// No description provided for @coverageInpatient.
+  ///
+  /// In en, this message translates to:
+  /// **'Inpatient'**
+  String get coverageInpatient;
+
+  /// No description provided for @coverageOutpatient.
+  ///
+  /// In en, this message translates to:
+  /// **'Outpatient'**
+  String get coverageOutpatient;
+
+  /// No description provided for @coverageEmergencyServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Emergency services'**
+  String get coverageEmergencyServices;
+
+  /// No description provided for @downloadTableOfBenefitsAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Download Table of Benefits'**
+  String get downloadTableOfBenefitsAction;
+
+  /// No description provided for @downloadPolicyDocumentAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Download Policy Document'**
+  String get downloadPolicyDocumentAction;
+
+  /// No description provided for @downloadingDocumentMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading {document}...'**
+  String downloadingDocumentMessage(String document);
 }
 
 class _AppLocalizationsDelegate

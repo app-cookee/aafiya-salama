@@ -358,5 +358,41 @@
         "type": "String"
       }
     }
+  },
+  "myPolicyHeaderTitle": "My policy",
+  "policyDetailsTitle": "Policy Details",
+  "policyNumberLabel": "Policy Number",
+  "memberIdLabel": "Member ID",
+  "membershipStatusLabel": "Membership Status",
+  "statusAssigned": "Assigned",
+  "coverStartedLabel": "Cover Started",
+  "validUntilLabel": "Valid until",
+  "tierLabel": "Tier",
+  "carePrivilegeTier": "Care Privilege",
+  "whereCoveredLabel": "Where you are covered",
+  "uaeAndGcc": "UAE & GCC",
+  "insurerLabel": "Insurer",
+  "yourFamilyLabel": "Your family",
+  "linkedMembersCount": "{count} Linked members",
+  "@linkedMembersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "whatIsCoveredTitle": "What is covered",
+  "coverageInpatient": "Inpatient",
+  "coverageOutpatient": "Outpatient",
+  "coverageEmergencyServices": "Emergency services",
+  "downloadTableOfBenefitsAction": "Download Table of Benefits",
+  "downloadPolicyDocumentAction": "Download Policy Document",
+  "downloadingDocumentMessage": "Downloading {document}...",
+  "@downloadingDocumentMessage": {
+    "placeholders": {
+      "document": {
+        "type": "String"
+      }
+    }
   }
 }

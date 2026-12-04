@@ -944,4 +944,74 @@ class AppLocalizationsAr extends AppLocalizations {
   String profileComingSoon(String feature) {
     return '$feature قريباً';
   }
+
+  @override
+  String get myPolicyHeaderTitle => 'وثيقتي';
+
+  @override
+  String get policyDetailsTitle => 'تفاصيل الوثيقة';
+
+  @override
+  String get policyNumberLabel => 'رقم الوثيقة';
+
+  @override
+  String get memberIdLabel => 'رقم العضوية';
+
+  @override
+  String get membershipStatusLabel => 'حالة العضوية';
+
+  @override
+  String get statusAssigned => 'مُفعّلة';
+
+  @override
+  String get coverStartedLabel => 'تاريخ بدء التغطية';
+
+  @override
+  String get validUntilLabel => 'صالحة حتى';
+
+  @override
+  String get tierLabel => 'الفئة';
+
+  @override
+  String get carePrivilegeTier => 'كير بريفيليج';
+
+  @override
+  String get whereCoveredLabel => 'نطاق التغطية';
+
+  @override
+  String get uaeAndGcc => 'الإمارات ودول الخليج';
+
+  @override
+  String get insurerLabel => 'شركة التأمين';
+
+  @override
+  String get yourFamilyLabel => 'عائلتك';
+
+  @override
+  String linkedMembersCount(int count) {
+    return '$count أفراد مرتبطين';
+  }
+
+  @override
+  String get whatIsCoveredTitle => 'ما الذي تشمله التغطية';
+
+  @override
+  String get coverageInpatient => 'العلاج الداخلي';
+
+  @override
+  String get coverageOutpatient => 'العلاج الخارجي';
+
+  @override
+  String get coverageEmergencyServices => 'خدمات الطوارئ';
+
+  @override
+  String get downloadTableOfBenefitsAction => 'تنزيل جدول المنافع';
+
+  @override
+  String get downloadPolicyDocumentAction => 'تنزيل وثيقة التأمين';
+
+  @override
+  String downloadingDocumentMessage(String document) {
+    return 'جاري تنزيل $document...';
+  }
 }
