@@ -2,7 +2,6 @@ import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
-import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/views/claims/models/claim_models.dart';
 import 'package:aafiya_salama/src/presentation/views/home/widgets/claim_status_card.dart';
 import 'package:aafiya_salama/src/presentation/views/submit_claim/models/submit_claim_form_data.dart';
@@ -29,14 +28,6 @@ class HomeScreen extends StatelessWidget {
   final VoidCallback onViewAllClaims;
   final VoidCallback onFindCare;
   final VoidCallback onProfileTap;
-
-  void _showFeatureNotice(BuildContext context, String label) {
-    final cleanLabel = label.replaceAll('\n', ' ');
-    CustomToast.show(
-      context,
-      message: context.l10n.comingSoonMessage(cleanLabel),
-    );
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -71,7 +62,7 @@ class HomeScreen extends StatelessWidget {
               unreadCount: 2,
               onAvatarTap: onProfileTap,
               onNotificationsTap: () =>
-                  _showFeatureNotice(context, l10n.notificationsTitle),
+                  context.router.push(const NotificationsRoute()),
             ),
             Gap(16.dp),
             MembershipCard(
@@ -85,7 +76,7 @@ class HomeScreen extends StatelessWidget {
               onFindCareTap: onFindCare,
               onSubmitClaimTap: () =>
                   context.router.push(const SubmitClaimRoute()),
-              onYourPolicyTap: () => context.router.push(const MyPolicyRoute()),
+              onYourPolicyTap: () => context.router.push(MyPolicyRoute()),
               onTalkToDoctorTap: () =>
                   context.router.push(const TalkToDoctorRoute()),
             ),

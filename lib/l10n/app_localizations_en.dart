@@ -946,6 +946,53 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get bankAccountsTitlePrefix => 'Bank ';
+
+  @override
+  String get bankAccountsTitleEmphasis => 'accounts';
+
+  @override
+  String get bankAccountStatusActive => 'Active';
+
+  @override
+  String get bankAccountStatusExpired => 'Expired';
+
+  @override
+  String get addBankAccountAction => 'Add bank account';
+
+  @override
+  String get addBankAccountTitlePrefix => 'Add ';
+
+  @override
+  String get addBankAccountTitleEmphasis => 'bank account';
+
+  @override
+  String get saveBankAccountAction => 'Save bank account';
+
+  @override
+  String get bankAccountAddedTitlePrefix => 'Bank Account Added ';
+
+  @override
+  String get bankAccountAddedTitleEmphasis => 'Successfully';
+
+  @override
+  String get bankAccountAddedSubtitle =>
+      'Your bank details have been saved successfully. You can now use this account to receive your claim reimbursements.';
+
+  @override
+  String get bankAccountRemovedMessage => 'Bank account removed';
+
+  @override
+  String get bankAccountsEmptyTitle => 'No bank accounts yet';
+
+  @override
+  String get bankAccountsEmptySubtitle =>
+      'Add a bank account to receive your claim reimbursements.';
+
+  @override
+  String get doneAction => 'Done';
+
+  @override
   String get myPolicyHeaderTitle => 'My policy';
 
   @override
@@ -1032,4 +1079,486 @@ class AppLocalizationsEn extends AppLocalizations {
   String doctorSupportLine(String number) {
     return 'Doctor support $number';
   }
+
+  @override
+  String get myFamilyTitlePrefix => 'My ';
+
+  @override
+  String get myFamilyTitleEmphasis => 'family';
+
+  @override
+  String get myPolicyTitlePrefix => 'My ';
+
+  @override
+  String get myPolicyTitleEmphasis => 'policy';
+
+  @override
+  String memberPolicyTitlePrefix(String name) {
+    return '$name\'s ';
+  }
+
+  @override
+  String memberPolicyTitleEmphasis(Object name) {
+    return 'policy';
+  }
+
+  @override
+  String get appSettingsTitlePrefix => 'App ';
+
+  @override
+  String get appSettingsTitleEmphasis => 'settings';
+
+  @override
+  String get generalSettingsSectionTitle => 'General Settings';
+
+  @override
+  String get appLanguageLabel => 'App Language';
+
+  @override
+  String get englishLanguageName => 'English';
+
+  @override
+  String get arabicLanguageName => 'عَرَبِيّ';
+
+  @override
+  String get changeMobileNoItem => 'Change Mobile No';
+
+  @override
+  String get changeEmailIdItem => 'Change Email ID';
+
+  @override
+  String get securitySettingsSectionTitle => 'Security Settings';
+
+  @override
+  String get changePasswordItem => 'Change Password';
+
+  @override
+  String get setChangeAppPinItem => 'Set/Change App PIN';
+
+  @override
+  String get useBiometricsLabel => 'Use Face ID or fingerprint';
+
+  @override
+  String get myAddressLabel => 'My address';
+
+  @override
+  String get editAction => 'Edit';
+
+  @override
+  String get saveAction => 'Save';
+
+  @override
+  String get sampleAddress =>
+      'Al Olaya Street, Building 2456, King Fahd District, Riyadh 12271, Saudi Arabia.';
+
+  @override
+  String get addressSavedMessage => 'Address updated';
+
+  @override
+  String get selectPreferredLanguagePrefix => 'Select ';
+
+  @override
+  String get selectPreferredLanguageEmphasis => 'preferred language';
+
+  @override
+  String get changeLanguageAction => 'Change language';
+
+  @override
+  String get changeMobileTitlePrefix => 'Change ';
+
+  @override
+  String get changeMobileTitleEmphasis => 'mobile No';
+
+  @override
+  String get newMobileNumberLabel => 'New Mobile number';
+
+  @override
+  String get sendOtpAction => 'Send OTP';
+
+  @override
+  String get otpSentToDestination => 'We have sent a 6 digit code to';
+
+  @override
+  String get verifyAndChangeNumberAction => 'Verify & Change Number';
+
+  @override
+  String get mobileUpdatedTitlePrefix => 'Mobile Number Updated ';
+
+  @override
+  String get mobileUpdatedTitleEmphasis => 'Successfully';
+
+  @override
+  String get mobileUpdatedSubtitle =>
+      'Your new mobile number has been saved and will be used for contact and OTP verification.';
+
+  @override
+  String get changeEmailTitlePrefix => 'Change ';
+
+  @override
+  String get changeEmailTitleEmphasis => 'email ID';
+
+  @override
+  String get newEmailAddressLabel => 'New email address';
+
+  @override
+  String get newEmailAddressHint => 'Enter your new email address';
+
+  @override
+  String get verifyAndChangeEmailAction => 'Verify & Change Email';
+
+  @override
+  String get emailUpdatedTitlePrefix => 'Email Address Updated ';
+
+  @override
+  String get emailUpdatedTitleEmphasis => 'Successfully';
+
+  @override
+  String get emailUpdatedSubtitle =>
+      'Your new email address has been saved and will be used for communication and OTP verification.';
+
+  @override
+  String get changePinTitlePrefix => 'Change app ';
+
+  @override
+  String get changePinTitleEmphasis => 'PIN';
+
+  @override
+  String get currentPinLabel => 'Current PIN';
+
+  @override
+  String get newPinLabel => 'New PIN';
+
+  @override
+  String get confirmNewPinLabel => 'Confirm new PIN';
+
+  @override
+  String get changePinAction => 'Change PIN';
+
+  @override
+  String get validationCompletePin => 'Please enter the 4-digit PIN.';
+
+  @override
+  String get validationPinsDoNotMatch => 'PINs do not match.';
+
+  @override
+  String get pinChangedTitlePrefix => 'App PIN Changed ';
+
+  @override
+  String get pinChangedTitleEmphasis => 'Successfully';
+
+  @override
+  String get pinChangedSubtitle =>
+      'Your App PIN has been updated. Use your new PIN the next time you log in.';
+
+  @override
+  String get changePasswordTitlePrefix => 'Change ';
+
+  @override
+  String get changePasswordTitleEmphasis => 'password';
+
+  @override
+  String get currentPasswordLabel => 'Current password';
+
+  @override
+  String get currentPasswordHint => 'Enter current password';
+
+  @override
+  String get enterNewPasswordHint => 'Enter new password';
+
+  @override
+  String get changePasswordAction => 'Change password';
+
+  @override
+  String get passwordUpdatedTitlePrefix => 'Password updated ';
+
+  @override
+  String get passwordUpdatedTitleEmphasis => 'Successfully';
+
+  @override
+  String get passwordUpdatedSubtitle =>
+      'Your password has been changed successfully.';
+
+  @override
+  String get downloadCenterTitlePrefix => 'Download ';
+
+  @override
+  String get downloadCenterTitleEmphasis => 'center';
+
+  @override
+  String get downloadDocumentAction => 'Download';
+
+  @override
+  String downloadingFileMessage(String title) {
+    return 'Downloading $title...';
+  }
+
+  @override
+  String get myEPrescriptionsTitlePrefix => 'My ';
+
+  @override
+  String get myEPrescriptionsTitleEmphasis => 'ePrescriptions';
+
+  @override
+  String get prescriptionsTab => 'Prescriptions';
+
+  @override
+  String get referralsTab => 'Referrals';
+
+  @override
+  String get prescriptionDrugsAction => 'Drugs';
+
+  @override
+  String get prescriptionStatusInReview => 'In review';
+
+  @override
+  String get prescriptionStatusApproved => 'Approved';
+
+  @override
+  String get requestNewMedicineAction => 'Request new medicine';
+
+  @override
+  String get noReferralsTitlePrefix => 'No ';
+
+  @override
+  String get noReferralsTitleEmphasis => 'referrals yet';
+
+  @override
+  String get noReferralsSubtitle =>
+      'Check back later for updates on your referrals.';
+
+  @override
+  String get drugDetailsTitlePrefix => 'Drug ';
+
+  @override
+  String get drugDetailsTitleEmphasis => 'details';
+
+  @override
+  String get closeAction => 'Close';
+
+  @override
+  String get newEPrescriptionTitlePrefix => 'New ';
+
+  @override
+  String get newEPrescriptionTitleEmphasis => 'ePrescription';
+
+  @override
+  String get prescriptionMemberLabel => 'Member';
+
+  @override
+  String get prescriptionMemberHint => 'Select member';
+
+  @override
+  String get attachPrescriptionTitle => 'Attach prescription here';
+
+  @override
+  String get uploadIdOrInsuranceLabel => 'Upload emirates ID or insurance card';
+
+  @override
+  String get idOrInsuranceTitle => 'Emirates ID or insurance';
+
+  @override
+  String get idOrInsuranceSubtitle => 'A clear photo or scan';
+
+  @override
+  String get deliveryAddressLabel => 'Delivery address';
+
+  @override
+  String get deliveryAddressHint => 'Building, street, area, city';
+
+  @override
+  String get notesLabel => 'Notes';
+
+  @override
+  String get notesHint => 'Add delivery instructions';
+
+  @override
+  String get submitRequestAction => 'Submit request';
+
+  @override
+  String get validationUploadPrescriptionDocs =>
+      'Please attach your prescription and Emirates ID or insurance card.';
+
+  @override
+  String get requestSubmittedTitlePrefix => 'Request ';
+
+  @override
+  String get requestSubmittedTitleEmphasis => 'Submitted Successfully';
+
+  @override
+  String get requestSubmittedSubtitle =>
+      'We have received your medicine request. We will let you know as soon as your medicine is on its way.';
+
+  @override
+  String get enquiriesComplaintsTitlePrefix => 'Enquiries & ';
+
+  @override
+  String get enquiriesComplaintsTitleEmphasis => 'complaints';
+
+  @override
+  String get addEnquiryComplaintTitlePrefix => 'Add ';
+
+  @override
+  String get addEnquiryComplaintTitleEmphasis => 'Enquiries & complaints';
+
+  @override
+  String get addEnquiryComplaintAction => 'Add enquiry/complaint';
+
+  @override
+  String get submitEnquiryComplaintAction => 'Submit enquiry/complaint';
+
+  @override
+  String get enquiryStatusInReview => 'Inreview';
+
+  @override
+  String get enquiryStatusResolved => 'Resolved';
+
+  @override
+  String enquiryDocsCount(int count) {
+    return '$count Docs';
+  }
+
+  @override
+  String get enquirySubjectLabel => 'Subject';
+
+  @override
+  String get enquirySubjectHint => 'Enter a subject';
+
+  @override
+  String get enquiryMessageLabel => 'Message';
+
+  @override
+  String get enquiryMessageHint =>
+      'Provide details of your complaint or enquiry';
+
+  @override
+  String get supportingDocumentsLabel => 'Supporting Documents';
+
+  @override
+  String get attachSupportingDocsTitle => 'Attach supporting docs';
+
+  @override
+  String get supportingDocsSubtitle => 'PDF, JPG or PNG · Up to 5 MB';
+
+  @override
+  String get enquirySubmittedTitlePrefix => 'Enquiry ';
+
+  @override
+  String get enquirySubmittedTitleEmphasis => 'Submitted';
+
+  @override
+  String get enquirySubmittedSubtitle =>
+      'Your enquiry or complaint has been received. Our support team will review it and get back to you shortly.';
+
+  @override
+  String get noEnquiriesTitlePrefix => 'No ';
+
+  @override
+  String get noEnquiriesTitleEmphasis => 'enquiries yet';
+
+  @override
+  String get noEnquiriesSubtitle =>
+      'You haven\'t submitted any enquiries or complaints yet.';
+
+  @override
+  String get sampleEnquiryTitle => 'Issue with Claim';
+
+  @override
+  String get sampleEnquiryDescription =>
+      'I submitted a reimbursement claim a few days ago, but the status is still showing as under review. I would like to know if any additional information or documents are required to proceed.';
+
+  @override
+  String get notificationsFilterAll => 'All';
+
+  @override
+  String notificationsFilterUnread(int count) {
+    return 'Unread($count)';
+  }
+
+  @override
+  String get markAllAsRead => 'Mark all as read';
+
+  @override
+  String get notificationsToday => 'Today';
+
+  @override
+  String get notificationsPrevious => 'Previous';
+
+  @override
+  String notificationsNewCount(int count) {
+    return '$count New';
+  }
+
+  @override
+  String get notificationsEmptyTitlePrefix => 'No ';
+
+  @override
+  String get notificationsEmptyTitleEmphasis => 'notifications';
+
+  @override
+  String get notificationsEmptySubtitle =>
+      'You\'re all caught up! New updates will appear here.';
+
+  @override
+  String get sampleNotificationTitle => 'Claim Approved';
+
+  @override
+  String get sampleNotificationBody =>
+      'Your reimbursement claim has been approved.';
+
+  @override
+  String get sampleNotificationStatus => 'Status';
+
+  @override
+  String get sampleNotificationType => 'Type';
+
+  @override
+  String get noConnectionTitlePrefix => 'No ';
+
+  @override
+  String get noConnectionTitleEmphasis => 'connection';
+
+  @override
+  String get noConnectionSubtitle =>
+      'check your internet connection and try again';
+
+  @override
+  String get tryAgainAction => 'Try again';
+
+  @override
+  String get logoutDialogTitle => 'Logout ?';
+
+  @override
+  String get logoutDialogMessage =>
+      'You will need to sign in again to continue';
+
+  @override
+  String get logoutAction => 'Logout';
+
+  @override
+  String get emptyStateDefaultTitlePrefix => 'No ';
+
+  @override
+  String get emptyStateDefaultTitleEmphasis => 'data yet';
+
+  @override
+  String get emptyStateDefaultSubtitle => 'Nothing to show here right now.';
+
+  @override
+  String get noClaimsTitlePrefix => 'No ';
+
+  @override
+  String get noClaimsTitleEmphasis => 'claims yet';
+
+  @override
+  String get noClaimsSubtitle => 'Your submitted claims will appear here.';
+
+  @override
+  String get noProvidersTitlePrefix => 'No ';
+
+  @override
+  String get noProvidersTitleEmphasis => 'providers found';
+
+  @override
+  String get noProvidersSubtitle =>
+      'Try adjusting your search or filter criteria.';
 }

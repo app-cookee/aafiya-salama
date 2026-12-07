@@ -1,11 +1,11 @@
 import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
-import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_segmented_tabs.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/empty_state_widget.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/primary_button_widget.dart';
 import 'package:aafiya_salama/src/presentation/views/claims/models/claim_models.dart';
 import 'package:aafiya_salama/src/presentation/views/claims/widgets/claim_filter_chips.dart';
@@ -229,20 +229,10 @@ class _ClaimsScreenState extends State<ClaimsScreen> {
                             horizontal: 24.dp,
                           ),
                           child: visibleRecords.isEmpty
-                              ? Padding(
-                                  padding: EdgeInsets.symmetric(
-                                    vertical: 32.dp,
-                                  ),
-                                  child: Text(
-                                    l10n.claimsEmptyMessage,
-                                    textAlign: TextAlign.center,
-                                    style: AppTypography.regular(context)
-                                        .copyWith(
-                                          fontSize: 14.sp,
-                                          height: 20 / 14,
-                                          color: colors.textSecondary,
-                                        ),
-                                  ),
+                              ? EmptyStateWidget(
+                                  titlePrefix: l10n.noClaimsTitlePrefix,
+                                  titleEmphasis: l10n.noClaimsTitleEmphasis,
+                                  subtitle: l10n.noClaimsSubtitle,
                                 )
                               : Column(
                                   crossAxisAlignment:

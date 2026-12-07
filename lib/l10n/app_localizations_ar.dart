@@ -487,7 +487,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get uploadReceiptAction => 'إرفاق إثبات الدفع';
 
   @override
-  String get uploadPrescriptionLabel => 'تحميل الوصفة الطبية';
+  String get uploadPrescriptionLabel => 'إرفاق الوصفة الطبية';
 
   @override
   String get uploadPrescriptionAction => 'إرفاق الوصفة الطبية هنا';
@@ -946,6 +946,53 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get bankAccountsTitlePrefix => 'الحسابات ';
+
+  @override
+  String get bankAccountsTitleEmphasis => 'البنكية';
+
+  @override
+  String get bankAccountStatusActive => 'نشط';
+
+  @override
+  String get bankAccountStatusExpired => 'منتهي الصلاحية';
+
+  @override
+  String get addBankAccountAction => 'إضافة حساب بنكي';
+
+  @override
+  String get addBankAccountTitlePrefix => 'إضافة ';
+
+  @override
+  String get addBankAccountTitleEmphasis => 'حساب بنكي';
+
+  @override
+  String get saveBankAccountAction => 'حفظ الحساب البنكي';
+
+  @override
+  String get bankAccountAddedTitlePrefix => 'تمت إضافة الحساب البنكي ';
+
+  @override
+  String get bankAccountAddedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get bankAccountAddedSubtitle =>
+      'تم حفظ تفاصيل حسابك البنكي بنجاح. يمكنك الآن استخدام هذا الحساب لاستلام مبالغ تعويض المطالبات.';
+
+  @override
+  String get bankAccountRemovedMessage => 'تم حذف الحساب البنكي';
+
+  @override
+  String get bankAccountsEmptyTitle => 'لا توجد حسابات بنكية بعد';
+
+  @override
+  String get bankAccountsEmptySubtitle =>
+      'أضف حساباً بنكياً لاستلام مبالغ تعويض المطالبات.';
+
+  @override
+  String get doneAction => 'تم';
+
+  @override
   String get myPolicyHeaderTitle => 'وثيقتي';
 
   @override
@@ -1031,4 +1078,480 @@ class AppLocalizationsAr extends AppLocalizations {
   String doctorSupportLine(String number) {
     return 'دعم الأطباء $number';
   }
+
+  @override
+  String get myFamilyTitlePrefix => 'أفراد ';
+
+  @override
+  String get myFamilyTitleEmphasis => 'عائلتي';
+
+  @override
+  String get myPolicyTitlePrefix => 'وثيقتي';
+
+  @override
+  String get myPolicyTitleEmphasis => '';
+
+  @override
+  String memberPolicyTitlePrefix(String name) {
+    return 'وثيقة ';
+  }
+
+  @override
+  String memberPolicyTitleEmphasis(Object name) {
+    return '$name';
+  }
+
+  @override
+  String get appSettingsTitlePrefix => 'إعدادات ';
+
+  @override
+  String get appSettingsTitleEmphasis => 'التطبيق';
+
+  @override
+  String get generalSettingsSectionTitle => 'الإعدادات العامة';
+
+  @override
+  String get appLanguageLabel => 'لغة التطبيق';
+
+  @override
+  String get englishLanguageName => 'English';
+
+  @override
+  String get arabicLanguageName => 'عَرَبِيّ';
+
+  @override
+  String get changeMobileNoItem => 'تغيير رقم الجوال';
+
+  @override
+  String get changeEmailIdItem => 'تغيير البريد الإلكتروني';
+
+  @override
+  String get securitySettingsSectionTitle => 'إعدادات الأمان';
+
+  @override
+  String get changePasswordItem => 'تغيير كلمة المرور';
+
+  @override
+  String get setChangeAppPinItem => 'تعيين/تغيير رمز التطبيق';
+
+  @override
+  String get useBiometricsLabel => 'استخدام بصمة الوجه أو الإصبع';
+
+  @override
+  String get myAddressLabel => 'عنواني';
+
+  @override
+  String get editAction => 'تعديل';
+
+  @override
+  String get saveAction => 'حفظ';
+
+  @override
+  String get sampleAddress =>
+      'شارع العليا، مبنى 2456، حي الملك فهد، الرياض 12271، المملكة العربية السعودية.';
+
+  @override
+  String get addressSavedMessage => 'تم تحديث العنوان';
+
+  @override
+  String get selectPreferredLanguagePrefix => 'اختر ';
+
+  @override
+  String get selectPreferredLanguageEmphasis => 'اللغة المفضلة';
+
+  @override
+  String get changeLanguageAction => 'تغيير اللغة';
+
+  @override
+  String get changeMobileTitlePrefix => 'تغيير ';
+
+  @override
+  String get changeMobileTitleEmphasis => 'رقم الجوال';
+
+  @override
+  String get newMobileNumberLabel => 'رقم الجوال الجديد';
+
+  @override
+  String get sendOtpAction => 'إرسال رمز التحقق';
+
+  @override
+  String get otpSentToDestination => 'لقد أرسلنا رمزاً مكوناً من 6 أرقام إلى';
+
+  @override
+  String get verifyAndChangeNumberAction => 'تحقق وتغيير الرقم';
+
+  @override
+  String get mobileUpdatedTitlePrefix => 'تم تحديث رقم الجوال ';
+
+  @override
+  String get mobileUpdatedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get mobileUpdatedSubtitle =>
+      'تم حفظ رقم جوالك الجديد وسيُستخدم للتواصل والتحقق عبر رمز OTP.';
+
+  @override
+  String get changeEmailTitlePrefix => 'تغيير ';
+
+  @override
+  String get changeEmailTitleEmphasis => 'البريد الإلكتروني';
+
+  @override
+  String get newEmailAddressLabel => 'البريد الإلكتروني الجديد';
+
+  @override
+  String get newEmailAddressHint => 'أدخل بريدك الإلكتروني الجديد';
+
+  @override
+  String get verifyAndChangeEmailAction => 'تحقق وتغيير البريد';
+
+  @override
+  String get emailUpdatedTitlePrefix => 'تم تحديث البريد الإلكتروني ';
+
+  @override
+  String get emailUpdatedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get emailUpdatedSubtitle =>
+      'تم حفظ بريدك الإلكتروني الجديد وسيُستخدم للتواصل والتحقق عبر رمز OTP.';
+
+  @override
+  String get changePinTitlePrefix => 'تغيير رمز ';
+
+  @override
+  String get changePinTitleEmphasis => 'التطبيق';
+
+  @override
+  String get currentPinLabel => 'الرمز الحالي';
+
+  @override
+  String get newPinLabel => 'الرمز الجديد';
+
+  @override
+  String get confirmNewPinLabel => 'تأكيد الرمز الجديد';
+
+  @override
+  String get changePinAction => 'تغيير الرمز';
+
+  @override
+  String get validationCompletePin => 'يرجى إدخال الرمز المكون من 4 أرقام.';
+
+  @override
+  String get validationPinsDoNotMatch => 'الرمزان غير متطابقين.';
+
+  @override
+  String get pinChangedTitlePrefix => 'تم تغيير رمز التطبيق ';
+
+  @override
+  String get pinChangedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get pinChangedSubtitle =>
+      'تم تحديث رمز التطبيق الخاص بك. استخدم رمزك الجديد في المرة القادمة لتسجيل الدخول.';
+
+  @override
+  String get changePasswordTitlePrefix => 'تغيير ';
+
+  @override
+  String get changePasswordTitleEmphasis => 'كلمة المرور';
+
+  @override
+  String get currentPasswordLabel => 'كلمة المرور الحالية';
+
+  @override
+  String get currentPasswordHint => 'أدخل كلمة المرور الحالية';
+
+  @override
+  String get enterNewPasswordHint => 'أدخل كلمة المرور الجديدة';
+
+  @override
+  String get changePasswordAction => 'تغيير كلمة المرور';
+
+  @override
+  String get passwordUpdatedTitlePrefix => 'تم تحديث كلمة المرور ';
+
+  @override
+  String get passwordUpdatedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get passwordUpdatedSubtitle => 'تم تغيير كلمة المرور الخاصة بك بنجاح.';
+
+  @override
+  String get downloadCenterTitlePrefix => 'مركز ';
+
+  @override
+  String get downloadCenterTitleEmphasis => 'التنزيلات';
+
+  @override
+  String get downloadDocumentAction => 'تنزيل';
+
+  @override
+  String downloadingFileMessage(String title) {
+    return 'جاري تنزيل $title...';
+  }
+
+  @override
+  String get myEPrescriptionsTitlePrefix => 'وصفاتي ';
+
+  @override
+  String get myEPrescriptionsTitleEmphasis => 'الإلكترونية';
+
+  @override
+  String get prescriptionsTab => 'الوصفات';
+
+  @override
+  String get referralsTab => 'الإحالات';
+
+  @override
+  String get prescriptionDrugsAction => 'الأدوية';
+
+  @override
+  String get prescriptionStatusInReview => 'قيد المراجعة';
+
+  @override
+  String get prescriptionStatusApproved => 'موافق عليها';
+
+  @override
+  String get requestNewMedicineAction => 'طلب دواء جديد';
+
+  @override
+  String get noReferralsTitlePrefix => 'لا توجد ';
+
+  @override
+  String get noReferralsTitleEmphasis => 'إحالات بعد';
+
+  @override
+  String get noReferralsSubtitle => 'تحقق لاحقاً لمتابعة تحديثات إحالاتك.';
+
+  @override
+  String get drugDetailsTitlePrefix => 'تفاصيل ';
+
+  @override
+  String get drugDetailsTitleEmphasis => 'الأدوية';
+
+  @override
+  String get closeAction => 'إغلاق';
+
+  @override
+  String get newEPrescriptionTitlePrefix => 'وصفة إلكترونية ';
+
+  @override
+  String get newEPrescriptionTitleEmphasis => 'جديدة';
+
+  @override
+  String get prescriptionMemberLabel => 'العضو';
+
+  @override
+  String get prescriptionMemberHint => 'اختر العضو';
+
+  @override
+  String get attachPrescriptionTitle => 'أرفق الوصفة الطبية هنا';
+
+  @override
+  String get uploadIdOrInsuranceLabel =>
+      'إرفاق الهوية الإماراتية أو بطاقة التأمين';
+
+  @override
+  String get idOrInsuranceTitle => 'الهوية الإماراتية أو بطاقة التأمين';
+
+  @override
+  String get idOrInsuranceSubtitle => 'صورة واضحة أو مسح ضوئي';
+
+  @override
+  String get deliveryAddressLabel => 'عنوان التوصيل';
+
+  @override
+  String get deliveryAddressHint => 'المبنى، الشارع، المنطقة، المدينة';
+
+  @override
+  String get notesLabel => 'ملاحظات';
+
+  @override
+  String get notesHint => 'أضف تعليمات التوصيل';
+
+  @override
+  String get submitRequestAction => 'إرسال الطلب';
+
+  @override
+  String get validationUploadPrescriptionDocs =>
+      'يرجى إرفاق الوصفة الطبية والهوية الإماراتية أو بطاقة التأمين.';
+
+  @override
+  String get requestSubmittedTitlePrefix => 'تم إرسال الطلب ';
+
+  @override
+  String get requestSubmittedTitleEmphasis => 'بنجاح';
+
+  @override
+  String get requestSubmittedSubtitle =>
+      'لقد استلمنا طلب الدواء الخاص بك. سنبلغك فور شحن أدويتك.';
+
+  @override
+  String get enquiriesComplaintsTitlePrefix => 'الاستفسارات ';
+
+  @override
+  String get enquiriesComplaintsTitleEmphasis => 'والشكاوى';
+
+  @override
+  String get addEnquiryComplaintTitlePrefix => 'إضافة ';
+
+  @override
+  String get addEnquiryComplaintTitleEmphasis => 'استفسار أو شكوى';
+
+  @override
+  String get addEnquiryComplaintAction => 'إضافة استفسار/شكوى';
+
+  @override
+  String get submitEnquiryComplaintAction => 'إرسال الاستفسار/الشكوى';
+
+  @override
+  String get enquiryStatusInReview => 'قيد المراجعة';
+
+  @override
+  String get enquiryStatusResolved => 'تم الحل';
+
+  @override
+  String enquiryDocsCount(int count) {
+    return '$count مستندات';
+  }
+
+  @override
+  String get enquirySubjectLabel => 'الموضوع';
+
+  @override
+  String get enquirySubjectHint => 'أدخل الموضوع';
+
+  @override
+  String get enquiryMessageLabel => 'الرسالة';
+
+  @override
+  String get enquiryMessageHint => 'قدم تفاصيل شكواك أو استفسارك';
+
+  @override
+  String get supportingDocumentsLabel => 'المستندات الداعمة';
+
+  @override
+  String get attachSupportingDocsTitle => 'إرفاق مستندات داعمة';
+
+  @override
+  String get supportingDocsSubtitle => 'PDF أو JPG أو PNG · حتى 5 ميجابايت';
+
+  @override
+  String get enquirySubmittedTitlePrefix => 'تم إرسال ';
+
+  @override
+  String get enquirySubmittedTitleEmphasis => 'الاستفسار';
+
+  @override
+  String get enquirySubmittedSubtitle =>
+      'تم استلام استفسارك أو شكواك. سيقوم فريق الدعم بمراجعته والرد عليك قريباً.';
+
+  @override
+  String get noEnquiriesTitlePrefix => 'لا توجد ';
+
+  @override
+  String get noEnquiriesTitleEmphasis => 'استفسارات بعد';
+
+  @override
+  String get noEnquiriesSubtitle => 'لم تقم بإرسال أي استفسارات أو شكاوى بعد.';
+
+  @override
+  String get sampleEnquiryTitle => 'مشكلة في المطالبة';
+
+  @override
+  String get sampleEnquiryDescription =>
+      'قدمت مطالبة استرداد قبل بضعة أيام، لكن الحالة لا تزال قيد المراجعة. أود معرفة ما إذا كانت هناك حاجة لأي معلومات أو مستندات إضافية للمتابعة.';
+
+  @override
+  String get notificationsFilterAll => 'الكل';
+
+  @override
+  String notificationsFilterUnread(int count) {
+    return 'غير مقروءة ($count)';
+  }
+
+  @override
+  String get markAllAsRead => 'تحديد الكل كمقروء';
+
+  @override
+  String get notificationsToday => 'اليوم';
+
+  @override
+  String get notificationsPrevious => 'السابق';
+
+  @override
+  String notificationsNewCount(int count) {
+    return '$count جديد';
+  }
+
+  @override
+  String get notificationsEmptyTitlePrefix => 'لا توجد ';
+
+  @override
+  String get notificationsEmptyTitleEmphasis => 'إشعارات';
+
+  @override
+  String get notificationsEmptySubtitle =>
+      'لقد اطلعت على جميع الإشعارات! ستظهر التحديثات الجديدة هنا.';
+
+  @override
+  String get sampleNotificationTitle => 'تمت الموافقة على المطالبة';
+
+  @override
+  String get sampleNotificationBody =>
+      'تمت الموافقة على مطالبة الاسترداد الخاصة بك.';
+
+  @override
+  String get sampleNotificationStatus => 'الحالة';
+
+  @override
+  String get sampleNotificationType => 'النوع';
+
+  @override
+  String get noConnectionTitlePrefix => 'لا يوجد ';
+
+  @override
+  String get noConnectionTitleEmphasis => 'اتصال';
+
+  @override
+  String get noConnectionSubtitle => 'تحقق من اتصالك بالإنترنت وحاول مرة أخرى';
+
+  @override
+  String get tryAgainAction => 'حاول مرة أخرى';
+
+  @override
+  String get logoutDialogTitle => 'تسجيل الخروج؟';
+
+  @override
+  String get logoutDialogMessage => 'ستحتاج إلى تسجيل الدخول مرة أخرى للمتابعة';
+
+  @override
+  String get logoutAction => 'تسجيل الخروج';
+
+  @override
+  String get emptyStateDefaultTitlePrefix => 'لا توجد ';
+
+  @override
+  String get emptyStateDefaultTitleEmphasis => 'بيانات بعد';
+
+  @override
+  String get emptyStateDefaultSubtitle => 'لا يوجد شيء لعرضه هنا حالياً.';
+
+  @override
+  String get noClaimsTitlePrefix => 'لا توجد ';
+
+  @override
+  String get noClaimsTitleEmphasis => 'مطالبات بعد';
+
+  @override
+  String get noClaimsSubtitle => 'ستظهر مطالباتك المقدمة هنا.';
+
+  @override
+  String get noProvidersTitlePrefix => 'لا يوجد ';
+
+  @override
+  String get noProvidersTitleEmphasis => 'مقدمو خدمات';
+
+  @override
+  String get noProvidersSubtitle => 'حاول تعديل معايير البحث أو التصفية.';
 }

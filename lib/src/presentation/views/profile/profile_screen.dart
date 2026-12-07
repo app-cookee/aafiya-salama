@@ -8,10 +8,10 @@ import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
+import 'package:aafiya_salama/src/presentation/views/profile/widgets/logout_confirmation_dialog.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_details_card.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_identity_header.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_menu_card.dart';
-import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_settings_sheet.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -41,6 +41,13 @@ class _ProfileScreenState extends State<ProfileScreen> {
     CustomToast.show(context, message: context.l10n.profileComingSoon(feature));
   }
 
+  Future<void> _onLogoutPressed() async {
+    final confirmed = await LogoutConfirmationDialog.show(context);
+    if (confirmed == true && mounted) {
+      widget.onSignOut();
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final colors = context.brandColors;
@@ -53,32 +60,32 @@ class _ProfileScreenState extends State<ProfileScreen> {
       ProfileMenuItem(
         label: l10n.profileMyFamily,
         iconAsset: AppImages.icFamily,
-        onTap: () => _showComingSoon(context, l10n.profileMyFamily),
+        onTap: () => context.router.push(const MyFamilyRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileMyPolicy,
         iconAsset: AppImages.icHeart,
-        onTap: () => context.router.push(const MyPolicyRoute()),
+        onTap: () => context.router.push(MyPolicyRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileBankAccounts,
         iconAsset: AppImages.icBank,
-        onTap: () => _showComingSoon(context, l10n.profileBankAccounts),
+        onTap: () => context.router.push(const BankAccountsRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileDownloadCenter,
         iconAsset: AppImages.icDownloadCenter,
-        onTap: () => _showComingSoon(context, l10n.profileDownloadCenter),
+        onTap: () => context.router.push(const DownloadCenterRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileMyEPrescriptions,
         iconAsset: AppImages.icEPrescription,
-        onTap: () => _showComingSoon(context, l10n.profileMyEPrescriptions),
+        onTap: () => context.router.push(const MyEPrescriptionsRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileEnquiriesComplaints,
         iconAsset: AppImages.icEnquiries,
-        onTap: () => _showComingSoon(context, l10n.profileEnquiriesComplaints),
+        onTap: () => context.router.push(const EnquiriesComplaintsRoute()),
       ),
       ProfileMenuItem(
         label: l10n.profileContactUs,
@@ -94,7 +101,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
         label: l10n.profileLogOut,
         iconAsset: AppImages.icLogout,
         isDestructive: true,
-        onTap: widget.onSignOut,
+        onTap: _onLogoutPressed,
       ),
     ];
 
@@ -117,7 +124,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
               trailing: TapScale(
                 key: const Key('profile_settings_button'),
-                onTap: () => showProfileSettingsSheet(context),
+                onTap: () => context.router.push(const AppSettingsRoute()),
                 child: Container(
                   width: 42.dp,
                   height: 42.dp,
@@ -172,7 +179,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 ],
               ),
             ),
-            Gap(110.dp + context.bottomSafeArea),
+            Gap(context.bottomNavClearance),
           ],
         ),
       ),

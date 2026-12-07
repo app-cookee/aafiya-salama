@@ -5,6 +5,8 @@ import 'package:aafiya_salama/app/router/app_router.dart';
 import 'package:aafiya_salama/app/services/locale_service.dart';
 import 'package:aafiya_salama/app/theme/app_themes.dart';
 import 'package:aafiya_salama/l10n/app_localizations.dart';
+import 'package:aafiya_salama/src/application/network_bloc/network_bloc.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/no_network_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -61,7 +63,25 @@ class MyApp extends StatelessWidget {
                         systemNavigationBarColor: Colors.transparent,
                         systemNavigationBarIconBrightness: Brightness.dark,
                       ),
-                      child: child ?? const SizedBox.shrink(),
+                      child: BlocBuilder<NetworkBloc, NetworkState>(
+                        builder: (context, networkState) {
+                          return Stack(
+                            children: [
+                              child ?? const SizedBox.shrink(),
+                              if (networkState is NetworkFailure)
+                                Positioned.fill(
+                                  child: Overlay(
+                                    initialEntries: [
+                                      OverlayEntry(
+                                        builder: (_) => const NoNetworkWidget(),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                            ],
+                          );
+                        },
+                      ),
                     );
                   },
                 ),

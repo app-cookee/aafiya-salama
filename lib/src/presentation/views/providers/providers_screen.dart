@@ -1,10 +1,10 @@
 import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
-import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/empty_state_widget.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_text_field.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
 import 'package:aafiya_salama/src/presentation/views/providers/models/provider_models.dart';
@@ -282,20 +282,11 @@ class _ProvidersScreenState extends State<ProvidersScreen> {
                             horizontal: 24.dp,
                           ),
                           child: visibleProviders.isEmpty
-                              ? Padding(
-                                  padding: EdgeInsets.symmetric(
-                                    vertical: 32.dp,
-                                  ),
-                                  child: Text(
-                                    l10n.providersEmptyMessage,
-                                    textAlign: TextAlign.center,
-                                    style: AppTypography.regular(context)
-                                        .copyWith(
-                                          fontSize: 14.sp,
-                                          height: 20 / 14,
-                                          color: colors.textSecondary,
-                                        ),
-                                  ),
+                              ? EmptyStateWidget(
+                                  titlePrefix: l10n.noProvidersTitlePrefix,
+                                  titleEmphasis: l10n.noProvidersTitleEmphasis,
+                                  subtitle: l10n.noProvidersSubtitle,
+                                  iconAsset: AppImages.icLocationPin,
                                 )
                               : Column(
                                   crossAxisAlignment:

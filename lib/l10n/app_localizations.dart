@@ -1892,6 +1892,96 @@ abstract class AppLocalizations {
   /// **'{feature} is coming soon'**
   String profileComingSoon(String feature);
 
+  /// No description provided for @bankAccountsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank '**
+  String get bankAccountsTitlePrefix;
+
+  /// No description provided for @bankAccountsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'accounts'**
+  String get bankAccountsTitleEmphasis;
+
+  /// No description provided for @bankAccountStatusActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get bankAccountStatusActive;
+
+  /// No description provided for @bankAccountStatusExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get bankAccountStatusExpired;
+
+  /// No description provided for @addBankAccountAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Add bank account'**
+  String get addBankAccountAction;
+
+  /// No description provided for @addBankAccountTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Add '**
+  String get addBankAccountTitlePrefix;
+
+  /// No description provided for @addBankAccountTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'bank account'**
+  String get addBankAccountTitleEmphasis;
+
+  /// No description provided for @saveBankAccountAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Save bank account'**
+  String get saveBankAccountAction;
+
+  /// No description provided for @bankAccountAddedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank Account Added '**
+  String get bankAccountAddedTitlePrefix;
+
+  /// No description provided for @bankAccountAddedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get bankAccountAddedTitleEmphasis;
+
+  /// No description provided for @bankAccountAddedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your bank details have been saved successfully. You can now use this account to receive your claim reimbursements.'**
+  String get bankAccountAddedSubtitle;
+
+  /// No description provided for @bankAccountRemovedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank account removed'**
+  String get bankAccountRemovedMessage;
+
+  /// No description provided for @bankAccountsEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No bank accounts yet'**
+  String get bankAccountsEmptyTitle;
+
+  /// No description provided for @bankAccountsEmptySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a bank account to receive your claim reimbursements.'**
+  String get bankAccountsEmptySubtitle;
+
+  /// No description provided for @doneAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get doneAction;
+
   /// No description provided for @myPolicyHeaderTitle.
   ///
   /// In en, this message translates to:
@@ -2053,6 +2143,912 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Doctor support {number}'**
   String doctorSupportLine(String number);
+
+  /// No description provided for @myFamilyTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'My '**
+  String get myFamilyTitlePrefix;
+
+  /// No description provided for @myFamilyTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'family'**
+  String get myFamilyTitleEmphasis;
+
+  /// No description provided for @myPolicyTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'My '**
+  String get myPolicyTitlePrefix;
+
+  /// No description provided for @myPolicyTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'policy'**
+  String get myPolicyTitleEmphasis;
+
+  /// No description provided for @memberPolicyTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}\'s '**
+  String memberPolicyTitlePrefix(String name);
+
+  /// No description provided for @memberPolicyTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'policy'**
+  String memberPolicyTitleEmphasis(Object name);
+
+  /// No description provided for @appSettingsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'App '**
+  String get appSettingsTitlePrefix;
+
+  /// No description provided for @appSettingsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'settings'**
+  String get appSettingsTitleEmphasis;
+
+  /// No description provided for @generalSettingsSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'General Settings'**
+  String get generalSettingsSectionTitle;
+
+  /// No description provided for @appLanguageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'App Language'**
+  String get appLanguageLabel;
+
+  /// No description provided for @englishLanguageName.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get englishLanguageName;
+
+  /// No description provided for @arabicLanguageName.
+  ///
+  /// In en, this message translates to:
+  /// **'عَرَبِيّ'**
+  String get arabicLanguageName;
+
+  /// No description provided for @changeMobileNoItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Change Mobile No'**
+  String get changeMobileNoItem;
+
+  /// No description provided for @changeEmailIdItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Change Email ID'**
+  String get changeEmailIdItem;
+
+  /// No description provided for @securitySettingsSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Security Settings'**
+  String get securitySettingsSectionTitle;
+
+  /// No description provided for @changePasswordItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Change Password'**
+  String get changePasswordItem;
+
+  /// No description provided for @setChangeAppPinItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Set/Change App PIN'**
+  String get setChangeAppPinItem;
+
+  /// No description provided for @useBiometricsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Use Face ID or fingerprint'**
+  String get useBiometricsLabel;
+
+  /// No description provided for @myAddressLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'My address'**
+  String get myAddressLabel;
+
+  /// No description provided for @editAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get editAction;
+
+  /// No description provided for @saveAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get saveAction;
+
+  /// No description provided for @sampleAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'Al Olaya Street, Building 2456, King Fahd District, Riyadh 12271, Saudi Arabia.'**
+  String get sampleAddress;
+
+  /// No description provided for @addressSavedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Address updated'**
+  String get addressSavedMessage;
+
+  /// No description provided for @selectPreferredLanguagePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Select '**
+  String get selectPreferredLanguagePrefix;
+
+  /// No description provided for @selectPreferredLanguageEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'preferred language'**
+  String get selectPreferredLanguageEmphasis;
+
+  /// No description provided for @changeLanguageAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Change language'**
+  String get changeLanguageAction;
+
+  /// No description provided for @changeMobileTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Change '**
+  String get changeMobileTitlePrefix;
+
+  /// No description provided for @changeMobileTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'mobile No'**
+  String get changeMobileTitleEmphasis;
+
+  /// No description provided for @newMobileNumberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'New Mobile number'**
+  String get newMobileNumberLabel;
+
+  /// No description provided for @sendOtpAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Send OTP'**
+  String get sendOtpAction;
+
+  /// No description provided for @otpSentToDestination.
+  ///
+  /// In en, this message translates to:
+  /// **'We have sent a 6 digit code to'**
+  String get otpSentToDestination;
+
+  /// No description provided for @verifyAndChangeNumberAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify & Change Number'**
+  String get verifyAndChangeNumberAction;
+
+  /// No description provided for @mobileUpdatedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile Number Updated '**
+  String get mobileUpdatedTitlePrefix;
+
+  /// No description provided for @mobileUpdatedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get mobileUpdatedTitleEmphasis;
+
+  /// No description provided for @mobileUpdatedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your new mobile number has been saved and will be used for contact and OTP verification.'**
+  String get mobileUpdatedSubtitle;
+
+  /// No description provided for @changeEmailTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Change '**
+  String get changeEmailTitlePrefix;
+
+  /// No description provided for @changeEmailTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'email ID'**
+  String get changeEmailTitleEmphasis;
+
+  /// No description provided for @newEmailAddressLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'New email address'**
+  String get newEmailAddressLabel;
+
+  /// No description provided for @newEmailAddressHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your new email address'**
+  String get newEmailAddressHint;
+
+  /// No description provided for @verifyAndChangeEmailAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify & Change Email'**
+  String get verifyAndChangeEmailAction;
+
+  /// No description provided for @emailUpdatedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Email Address Updated '**
+  String get emailUpdatedTitlePrefix;
+
+  /// No description provided for @emailUpdatedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get emailUpdatedTitleEmphasis;
+
+  /// No description provided for @emailUpdatedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your new email address has been saved and will be used for communication and OTP verification.'**
+  String get emailUpdatedSubtitle;
+
+  /// No description provided for @changePinTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Change app '**
+  String get changePinTitlePrefix;
+
+  /// No description provided for @changePinTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'PIN'**
+  String get changePinTitleEmphasis;
+
+  /// No description provided for @currentPinLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Current PIN'**
+  String get currentPinLabel;
+
+  /// No description provided for @newPinLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'New PIN'**
+  String get newPinLabel;
+
+  /// No description provided for @confirmNewPinLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm new PIN'**
+  String get confirmNewPinLabel;
+
+  /// No description provided for @changePinAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Change PIN'**
+  String get changePinAction;
+
+  /// No description provided for @validationCompletePin.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter the 4-digit PIN.'**
+  String get validationCompletePin;
+
+  /// No description provided for @validationPinsDoNotMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'PINs do not match.'**
+  String get validationPinsDoNotMatch;
+
+  /// No description provided for @pinChangedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'App PIN Changed '**
+  String get pinChangedTitlePrefix;
+
+  /// No description provided for @pinChangedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get pinChangedTitleEmphasis;
+
+  /// No description provided for @pinChangedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your App PIN has been updated. Use your new PIN the next time you log in.'**
+  String get pinChangedSubtitle;
+
+  /// No description provided for @changePasswordTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Change '**
+  String get changePasswordTitlePrefix;
+
+  /// No description provided for @changePasswordTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'password'**
+  String get changePasswordTitleEmphasis;
+
+  /// No description provided for @currentPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Current password'**
+  String get currentPasswordLabel;
+
+  /// No description provided for @currentPasswordHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter current password'**
+  String get currentPasswordHint;
+
+  /// No description provided for @enterNewPasswordHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter new password'**
+  String get enterNewPasswordHint;
+
+  /// No description provided for @changePasswordAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Change password'**
+  String get changePasswordAction;
+
+  /// No description provided for @passwordUpdatedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Password updated '**
+  String get passwordUpdatedTitlePrefix;
+
+  /// No description provided for @passwordUpdatedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Successfully'**
+  String get passwordUpdatedTitleEmphasis;
+
+  /// No description provided for @passwordUpdatedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your password has been changed successfully.'**
+  String get passwordUpdatedSubtitle;
+
+  /// No description provided for @downloadCenterTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Download '**
+  String get downloadCenterTitlePrefix;
+
+  /// No description provided for @downloadCenterTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'center'**
+  String get downloadCenterTitleEmphasis;
+
+  /// No description provided for @downloadDocumentAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Download'**
+  String get downloadDocumentAction;
+
+  /// No description provided for @downloadingFileMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading {title}...'**
+  String downloadingFileMessage(String title);
+
+  /// No description provided for @myEPrescriptionsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'My '**
+  String get myEPrescriptionsTitlePrefix;
+
+  /// No description provided for @myEPrescriptionsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'ePrescriptions'**
+  String get myEPrescriptionsTitleEmphasis;
+
+  /// No description provided for @prescriptionsTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Prescriptions'**
+  String get prescriptionsTab;
+
+  /// No description provided for @referralsTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals'**
+  String get referralsTab;
+
+  /// No description provided for @prescriptionDrugsAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Drugs'**
+  String get prescriptionDrugsAction;
+
+  /// No description provided for @prescriptionStatusInReview.
+  ///
+  /// In en, this message translates to:
+  /// **'In review'**
+  String get prescriptionStatusInReview;
+
+  /// No description provided for @prescriptionStatusApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved'**
+  String get prescriptionStatusApproved;
+
+  /// No description provided for @requestNewMedicineAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Request new medicine'**
+  String get requestNewMedicineAction;
+
+  /// No description provided for @noReferralsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get noReferralsTitlePrefix;
+
+  /// No description provided for @noReferralsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'referrals yet'**
+  String get noReferralsTitleEmphasis;
+
+  /// No description provided for @noReferralsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Check back later for updates on your referrals.'**
+  String get noReferralsSubtitle;
+
+  /// No description provided for @drugDetailsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Drug '**
+  String get drugDetailsTitlePrefix;
+
+  /// No description provided for @drugDetailsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'details'**
+  String get drugDetailsTitleEmphasis;
+
+  /// No description provided for @closeAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get closeAction;
+
+  /// No description provided for @newEPrescriptionTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'New '**
+  String get newEPrescriptionTitlePrefix;
+
+  /// No description provided for @newEPrescriptionTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'ePrescription'**
+  String get newEPrescriptionTitleEmphasis;
+
+  /// No description provided for @prescriptionMemberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Member'**
+  String get prescriptionMemberLabel;
+
+  /// No description provided for @prescriptionMemberHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select member'**
+  String get prescriptionMemberHint;
+
+  /// No description provided for @attachPrescriptionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach prescription here'**
+  String get attachPrescriptionTitle;
+
+  /// No description provided for @uploadIdOrInsuranceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload emirates ID or insurance card'**
+  String get uploadIdOrInsuranceLabel;
+
+  /// No description provided for @idOrInsuranceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Emirates ID or insurance'**
+  String get idOrInsuranceTitle;
+
+  /// No description provided for @idOrInsuranceSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A clear photo or scan'**
+  String get idOrInsuranceSubtitle;
+
+  /// No description provided for @deliveryAddressLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery address'**
+  String get deliveryAddressLabel;
+
+  /// No description provided for @deliveryAddressHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Building, street, area, city'**
+  String get deliveryAddressHint;
+
+  /// No description provided for @notesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes'**
+  String get notesLabel;
+
+  /// No description provided for @notesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Add delivery instructions'**
+  String get notesHint;
+
+  /// No description provided for @submitRequestAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit request'**
+  String get submitRequestAction;
+
+  /// No description provided for @validationUploadPrescriptionDocs.
+  ///
+  /// In en, this message translates to:
+  /// **'Please attach your prescription and Emirates ID or insurance card.'**
+  String get validationUploadPrescriptionDocs;
+
+  /// No description provided for @requestSubmittedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Request '**
+  String get requestSubmittedTitlePrefix;
+
+  /// No description provided for @requestSubmittedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted Successfully'**
+  String get requestSubmittedTitleEmphasis;
+
+  /// No description provided for @requestSubmittedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'We have received your medicine request. We will let you know as soon as your medicine is on its way.'**
+  String get requestSubmittedSubtitle;
+
+  /// No description provided for @enquiriesComplaintsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Enquiries & '**
+  String get enquiriesComplaintsTitlePrefix;
+
+  /// No description provided for @enquiriesComplaintsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'complaints'**
+  String get enquiriesComplaintsTitleEmphasis;
+
+  /// No description provided for @addEnquiryComplaintTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Add '**
+  String get addEnquiryComplaintTitlePrefix;
+
+  /// No description provided for @addEnquiryComplaintTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Enquiries & complaints'**
+  String get addEnquiryComplaintTitleEmphasis;
+
+  /// No description provided for @addEnquiryComplaintAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Add enquiry/complaint'**
+  String get addEnquiryComplaintAction;
+
+  /// No description provided for @submitEnquiryComplaintAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit enquiry/complaint'**
+  String get submitEnquiryComplaintAction;
+
+  /// No description provided for @enquiryStatusInReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Inreview'**
+  String get enquiryStatusInReview;
+
+  /// No description provided for @enquiryStatusResolved.
+  ///
+  /// In en, this message translates to:
+  /// **'Resolved'**
+  String get enquiryStatusResolved;
+
+  /// No description provided for @enquiryDocsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} Docs'**
+  String enquiryDocsCount(int count);
+
+  /// No description provided for @enquirySubjectLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Subject'**
+  String get enquirySubjectLabel;
+
+  /// No description provided for @enquirySubjectHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a subject'**
+  String get enquirySubjectHint;
+
+  /// No description provided for @enquiryMessageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Message'**
+  String get enquiryMessageLabel;
+
+  /// No description provided for @enquiryMessageHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Provide details of your complaint or enquiry'**
+  String get enquiryMessageHint;
+
+  /// No description provided for @supportingDocumentsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Supporting Documents'**
+  String get supportingDocumentsLabel;
+
+  /// No description provided for @attachSupportingDocsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach supporting docs'**
+  String get attachSupportingDocsTitle;
+
+  /// No description provided for @supportingDocsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF, JPG or PNG · Up to 5 MB'**
+  String get supportingDocsSubtitle;
+
+  /// No description provided for @enquirySubmittedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Enquiry '**
+  String get enquirySubmittedTitlePrefix;
+
+  /// No description provided for @enquirySubmittedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted'**
+  String get enquirySubmittedTitleEmphasis;
+
+  /// No description provided for @enquirySubmittedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your enquiry or complaint has been received. Our support team will review it and get back to you shortly.'**
+  String get enquirySubmittedSubtitle;
+
+  /// No description provided for @noEnquiriesTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get noEnquiriesTitlePrefix;
+
+  /// No description provided for @noEnquiriesTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'enquiries yet'**
+  String get noEnquiriesTitleEmphasis;
+
+  /// No description provided for @noEnquiriesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You haven\'t submitted any enquiries or complaints yet.'**
+  String get noEnquiriesSubtitle;
+
+  /// No description provided for @sampleEnquiryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Issue with Claim'**
+  String get sampleEnquiryTitle;
+
+  /// No description provided for @sampleEnquiryDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'I submitted a reimbursement claim a few days ago, but the status is still showing as under review. I would like to know if any additional information or documents are required to proceed.'**
+  String get sampleEnquiryDescription;
+
+  /// No description provided for @notificationsFilterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get notificationsFilterAll;
+
+  /// No description provided for @notificationsFilterUnread.
+  ///
+  /// In en, this message translates to:
+  /// **'Unread({count})'**
+  String notificationsFilterUnread(int count);
+
+  /// No description provided for @markAllAsRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark all as read'**
+  String get markAllAsRead;
+
+  /// No description provided for @notificationsToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get notificationsToday;
+
+  /// No description provided for @notificationsPrevious.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous'**
+  String get notificationsPrevious;
+
+  /// No description provided for @notificationsNewCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} New'**
+  String notificationsNewCount(int count);
+
+  /// No description provided for @notificationsEmptyTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get notificationsEmptyTitlePrefix;
+
+  /// No description provided for @notificationsEmptyTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'notifications'**
+  String get notificationsEmptyTitleEmphasis;
+
+  /// No description provided for @notificationsEmptySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'re all caught up! New updates will appear here.'**
+  String get notificationsEmptySubtitle;
+
+  /// No description provided for @sampleNotificationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim Approved'**
+  String get sampleNotificationTitle;
+
+  /// No description provided for @sampleNotificationBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your reimbursement claim has been approved.'**
+  String get sampleNotificationBody;
+
+  /// No description provided for @sampleNotificationStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Status'**
+  String get sampleNotificationStatus;
+
+  /// No description provided for @sampleNotificationType.
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get sampleNotificationType;
+
+  /// No description provided for @noConnectionTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get noConnectionTitlePrefix;
+
+  /// No description provided for @noConnectionTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'connection'**
+  String get noConnectionTitleEmphasis;
+
+  /// No description provided for @noConnectionSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'check your internet connection and try again'**
+  String get noConnectionSubtitle;
+
+  /// No description provided for @tryAgainAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get tryAgainAction;
+
+  /// No description provided for @logoutDialogTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Logout ?'**
+  String get logoutDialogTitle;
+
+  /// No description provided for @logoutDialogMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'You will need to sign in again to continue'**
+  String get logoutDialogMessage;
+
+  /// No description provided for @logoutAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Logout'**
+  String get logoutAction;
+
+  /// No description provided for @emptyStateDefaultTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get emptyStateDefaultTitlePrefix;
+
+  /// No description provided for @emptyStateDefaultTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'data yet'**
+  String get emptyStateDefaultTitleEmphasis;
+
+  /// No description provided for @emptyStateDefaultSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to show here right now.'**
+  String get emptyStateDefaultSubtitle;
+
+  /// No description provided for @noClaimsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get noClaimsTitlePrefix;
+
+  /// No description provided for @noClaimsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'claims yet'**
+  String get noClaimsTitleEmphasis;
+
+  /// No description provided for @noClaimsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your submitted claims will appear here.'**
+  String get noClaimsSubtitle;
+
+  /// No description provided for @noProvidersTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get noProvidersTitlePrefix;
+
+  /// No description provided for @noProvidersTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'providers found'**
+  String get noProvidersTitleEmphasis;
+
+  /// No description provided for @noProvidersSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Try adjusting your search or filter criteria.'**
+  String get noProvidersSubtitle;
 }
 
 class _AppLocalizationsDelegate

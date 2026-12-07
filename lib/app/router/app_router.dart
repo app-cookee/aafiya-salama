@@ -25,7 +25,27 @@ class AppRouter extends RootStackRouter {
     AutoRoute(page: ClaimDetailsRoute.page, path: '/claim-details'),
     AutoRoute(page: ApprovalDetailsRoute.page, path: '/approval-details'),
     AutoRoute(page: ProviderDetailsRoute.page, path: '/provider-details'),
+    AutoRoute(page: BankAccountsRoute.page, path: '/bank-accounts'),
+    AutoRoute(page: AddBankAccountRoute.page, path: '/add-bank-account'),
     AutoRoute(page: MyPolicyRoute.page, path: '/my-policy'),
+    AutoRoute(page: MyFamilyRoute.page, path: '/my-family'),
+    AutoRoute(page: AppSettingsRoute.page, path: '/app-settings'),
+    AutoRoute(page: ChangeMobileRoute.page, path: '/change-mobile'),
+    AutoRoute(page: ChangeEmailRoute.page, path: '/change-email'),
+    AutoRoute(page: ChangePinRoute.page, path: '/change-pin'),
+    AutoRoute(page: ChangePasswordRoute.page, path: '/change-password'),
+    AutoRoute(page: DownloadCenterRoute.page, path: '/download-center'),
+    AutoRoute(page: MyEPrescriptionsRoute.page, path: '/my-eprescriptions'),
+    AutoRoute(page: NewEPrescriptionRoute.page, path: '/new-eprescription'),
+    AutoRoute(
+      page: EnquiriesComplaintsRoute.page,
+      path: '/enquiries-complaints',
+    ),
+    AutoRoute(
+      page: AddEnquiryComplaintRoute.page,
+      path: '/add-enquiry-complaint',
+    ),
+    AutoRoute(page: NotificationsRoute.page, path: '/notifications'),
     AutoRoute(page: TalkToDoctorRoute.page, path: '/talk-to-doctor'),
   ];
 }
