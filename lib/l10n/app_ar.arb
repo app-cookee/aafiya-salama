@@ -503,5 +503,8 @@
   "noConnectionTitlePrefix": "لا يوجد ",
   "noConnectionTitleEmphasis": "اتصال",
   "noConnectionSubtitle": "تحقق من اتصالك بالإنترنت وحاول مرة أخرى",
-  "tryAgainAction": "حاول مرة أخرى"
+  "tryAgainAction": "حاول مرة أخرى",
+  "logoutDialogTitle": "تسجيل الخروج؟",
+  "logoutDialogMessage": "ستحتاج إلى تسجيل الدخول مرة أخرى للمتابعة",
+  "logoutAction": "تسجيل الخروج"
 }

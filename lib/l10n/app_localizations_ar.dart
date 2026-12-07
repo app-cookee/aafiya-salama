@@ -1518,4 +1518,13 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get tryAgainAction => 'حاول مرة أخرى';
+
+  @override
+  String get logoutDialogTitle => 'تسجيل الخروج؟';
+
+  @override
+  String get logoutDialogMessage => 'ستحتاج إلى تسجيل الدخول مرة أخرى للمتابعة';
+
+  @override
+  String get logoutAction => 'تسجيل الخروج';
 }

@@ -72,6 +72,21 @@ void main() {
       await tester.ensureVisible(find.text('Log out'));
       await tester.tap(find.text('Log out'));
       await tester.pumpAndSettle();
+
+      expect(find.text('Logout ?'), findsOneWidget);
+      expect(
+        find.text('You will need to sign in again to continue'),
+        findsOneWidget,
+      );
+
+      await tester.tap(find.text('Cancel'));
+      await tester.pumpAndSettle();
+      expect(signedOut, isFalse);
+
+      await tester.tap(find.text('Log out'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Logout'));
+      await tester.pumpAndSettle();
       expect(signedOut, isTrue);
     },
   );

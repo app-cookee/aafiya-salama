@@ -8,6 +8,7 @@ import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
+import 'package:aafiya_salama/src/presentation/views/profile/widgets/logout_confirmation_dialog.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_details_card.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_identity_header.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_menu_card.dart';
@@ -38,6 +39,13 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
   void _showComingSoon(BuildContext context, String feature) {
     CustomToast.show(context, message: context.l10n.profileComingSoon(feature));
+  }
+
+  Future<void> _onLogoutPressed() async {
+    final confirmed = await LogoutConfirmationDialog.show(context);
+    if (confirmed == true && mounted) {
+      widget.onSignOut();
+    }
   }
 
   @override
@@ -93,7 +101,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
         label: l10n.profileLogOut,
         iconAsset: AppImages.icLogout,
         isDestructive: true,
-        onTap: widget.onSignOut,
+        onTap: _onLogoutPressed,
       ),
     ];
 
@@ -171,7 +179,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 ],
               ),
             ),
-            Gap(110.dp + context.bottomSafeArea),
+            Gap(context.bottomNavClearance),
           ],
         ),
       ),

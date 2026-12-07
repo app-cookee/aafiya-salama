@@ -1523,4 +1523,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tryAgainAction => 'Try again';
+
+  @override
+  String get logoutDialogTitle => 'Logout ?';
+
+  @override
+  String get logoutDialogMessage =>
+      'You will need to sign in again to continue';
+
+  @override
+  String get logoutAction => 'Logout';
 }

@@ -597,5 +597,8 @@
   "noConnectionTitlePrefix": "No ",
   "noConnectionTitleEmphasis": "connection",
   "noConnectionSubtitle": "check your internet connection and try again",
-  "tryAgainAction": "Try again"
+  "tryAgainAction": "Try again",
+  "logoutDialogTitle": "Logout ?",
+  "logoutDialogMessage": "You will need to sign in again to continue",
+  "logoutAction": "Logout"
 }
