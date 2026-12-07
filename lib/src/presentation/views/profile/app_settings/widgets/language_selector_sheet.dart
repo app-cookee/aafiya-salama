@@ -15,7 +15,6 @@ Future<void> showLanguageSelectorSheet(BuildContext context) {
   final localeService = getIt<LocaleService>();
   return showCustomBottomSheet<void>(
     context: context,
-    padding: EdgeInsetsDirectional.fromSTEB(24.dp, 0, 24.dp, 24.dp),
     child: _LanguageSelectorBody(
       initialLocale: localeService.localeNotifier.value,
     ),

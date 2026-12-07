@@ -44,6 +44,7 @@ dev_dependencies:
   freezed: ^3.2.3
   injectable_generator: ^2.9.0
   json_serializable: ^6.11.1
+  flutter_launcher_icons: ^0.14.4
 
 flutter:
   generate: true
