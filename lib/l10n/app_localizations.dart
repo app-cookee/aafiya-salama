@@ -2953,6 +2953,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Type'**
   String get sampleNotificationType;
+
+  /// No description provided for @noConnectionTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get noConnectionTitlePrefix;
+
+  /// No description provided for @noConnectionTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'connection'**
+  String get noConnectionTitleEmphasis;
+
+  /// No description provided for @noConnectionSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'check your internet connection and try again'**
+  String get noConnectionSubtitle;
+
+  /// No description provided for @tryAgainAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get tryAgainAction;
 }
 
 class _AppLocalizationsDelegate

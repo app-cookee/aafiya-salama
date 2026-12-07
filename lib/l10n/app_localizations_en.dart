@@ -1510,4 +1510,17 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sampleNotificationType => 'Type';
+
+  @override
+  String get noConnectionTitlePrefix => 'No ';
+
+  @override
+  String get noConnectionTitleEmphasis => 'connection';
+
+  @override
+  String get noConnectionSubtitle =>
+      'check your internet connection and try again';
+
+  @override
+  String get tryAgainAction => 'Try again';
 }

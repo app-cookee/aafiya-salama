@@ -593,5 +593,9 @@
   "sampleNotificationTitle": "Claim Approved",
   "sampleNotificationBody": "Your reimbursement claim has been approved.",
   "sampleNotificationStatus": "Status",
-  "sampleNotificationType": "Type"
+  "sampleNotificationType": "Type",
+  "noConnectionTitlePrefix": "No ",
+  "noConnectionTitleEmphasis": "connection",
+  "noConnectionSubtitle": "check your internet connection and try again",
+  "tryAgainAction": "Try again"
 }

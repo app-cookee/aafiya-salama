@@ -104,4 +104,6 @@ class AppImages {
       'assets/images/ic_notification_unread.svg';
   static const String icNotificationRead =
       'assets/images/ic_notification_read.svg';
+  static const String icWifiOff = 'assets/images/ic_wifi_off.svg';
+  static const String icRefreshCcw = 'assets/images/ic_refresh_ccw.svg';
 }

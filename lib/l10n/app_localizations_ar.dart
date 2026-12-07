@@ -1506,4 +1506,16 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get sampleNotificationType => 'النوع';
+
+  @override
+  String get noConnectionTitlePrefix => 'لا يوجد ';
+
+  @override
+  String get noConnectionTitleEmphasis => 'اتصال';
+
+  @override
+  String get noConnectionSubtitle => 'تحقق من اتصالك بالإنترنت وحاول مرة أخرى';
+
+  @override
+  String get tryAgainAction => 'حاول مرة أخرى';
 }

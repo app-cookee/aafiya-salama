@@ -499,5 +499,9 @@
   "sampleNotificationTitle": "تمت الموافقة على المطالبة",
   "sampleNotificationBody": "تمت الموافقة على مطالبة الاسترداد الخاصة بك.",
   "sampleNotificationStatus": "الحالة",
-  "sampleNotificationType": "النوع"
+  "sampleNotificationType": "النوع",
+  "noConnectionTitlePrefix": "لا يوجد ",
+  "noConnectionTitleEmphasis": "اتصال",
+  "noConnectionSubtitle": "تحقق من اتصالك بالإنترنت وحاول مرة أخرى",
+  "tryAgainAction": "حاول مرة أخرى"
 }
