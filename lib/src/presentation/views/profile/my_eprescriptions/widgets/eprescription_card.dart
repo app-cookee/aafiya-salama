@@ -34,7 +34,7 @@ class EPrescriptionCard extends StatelessWidget {
       width: double.infinity,
       padding: EdgeInsets.all(16.dp),
       borderRadius: 24.dp,
-      borderColor: colors.cardBorder,
+      borderColor: colors.canvasBg,
       borderWidth: 1.dp,
       elevation: CardElevation.low,
       child: Row(
@@ -90,6 +90,8 @@ class EPrescriptionCard extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
               Container(
+                constraints: BoxConstraints(minWidth: 80.dp),
+                alignment: Alignment.center,
                 padding: EdgeInsetsDirectional.symmetric(
                   horizontal: 10.dp,
                   vertical: 4.dp,
