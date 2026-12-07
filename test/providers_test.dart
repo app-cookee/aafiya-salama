@@ -7,6 +7,7 @@ import 'package:aafiya_salama/src/presentation/views/providers/models/provider_m
 import 'package:aafiya_salama/src/presentation/views/providers/provider_details_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/providers/providers_screen.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
 
@@ -119,5 +120,33 @@ void main() {
     expect(find.text('Dental & Orthodontics'), findsOneWidget);
     expect(find.text('Salama Care Accepted'), findsOneWidget);
     expect(find.text('Call Now'), findsOneWidget);
+
+    String? launchedUrl;
+    TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+        .setMockMethodCallHandler(
+          const MethodChannel('plugins.flutter.io/url_launcher'),
+          (call) async {
+            if (call.method == 'launchUrl' || call.method == 'launch') {
+              launchedUrl = (call.arguments as Map)['url'] as String?;
+              return true;
+            }
+            return true;
+          },
+        );
+    addTearDown(() {
+      TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+          .setMockMethodCallHandler(
+            const MethodChannel('plugins.flutter.io/url_launcher'),
+            null,
+          );
+    });
+
+    await tester.tap(find.byKey(const Key('provider_location_pin_button')));
+    await tester.pumpAndSettle();
+
+    expect(
+      launchedUrl,
+      'https://www.google.com/maps/search/?api=1&query=25.2048,55.2708',
+    );
   });
 }

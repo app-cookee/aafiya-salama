@@ -5,6 +5,7 @@ import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/app_card_container.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
 import 'package:aafiya_salama/src/presentation/views/providers/models/provider_models.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -13,9 +14,14 @@ import 'package:the_responsive_builder/the_responsive_builder.dart';
 
 /// Address card with building icon, multi-line address, and map pin indicator.
 class ProviderAddressCard extends StatelessWidget {
-  const ProviderAddressCard({super.key, required this.address});
+  const ProviderAddressCard({
+    super.key,
+    required this.address,
+    this.onLocationTap,
+  });
 
   final String address;
+  final VoidCallback? onLocationTap;
 
   @override
   Widget build(BuildContext context) {
@@ -61,11 +67,18 @@ class ProviderAddressCard extends StatelessWidget {
             ),
           ),
           Gap(8.dp),
-          SvgPicture.asset(
-            AppImages.icLocationPin,
-            width: 20.dp,
-            height: 20.dp,
-            colorFilter: ColorFilter.mode(colors.primary, BlendMode.srcIn),
+          TapScale(
+            key: const Key('provider_location_pin_button'),
+            onTap: onLocationTap,
+            child: Padding(
+              padding: EdgeInsets.all(4.dp),
+              child: SvgPicture.asset(
+                AppImages.icLocationPin,
+                width: 20.dp,
+                height: 20.dp,
+                colorFilter: ColorFilter.mode(colors.primary, BlendMode.srcIn),
+              ),
+            ),
           ),
         ],
       ),

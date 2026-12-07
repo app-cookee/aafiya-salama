@@ -12,6 +12,7 @@ import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 /// Detailed view for a healthcare provider.
 @RoutePage()
@@ -19,6 +20,19 @@ class ProviderDetailsScreen extends StatelessWidget {
   const ProviderDetailsScreen({super.key, required this.provider});
 
   final HealthcareProvider provider;
+
+  static const double _dummyLatitude = 25.2048;
+  static const double _dummyLongitude = 55.2708;
+
+  Future<void> _openGoogleMaps(BuildContext context) async {
+    final uri = Uri.parse(
+      'https://www.google.com/maps/search/?api=1&query=$_dummyLatitude,$_dummyLongitude',
+    );
+    final launched = await launchUrl(uri, mode: LaunchMode.externalApplication);
+    if (!launched && context.mounted) {
+      CustomToast.show(context, message: provider.address, isError: true);
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -49,7 +63,10 @@ class ProviderDetailsScreen extends StatelessWidget {
                 children: [
                   ProviderHeroCard(provider: provider),
                   Gap(12.dp),
-                  ProviderAddressCard(address: provider.address),
+                  ProviderAddressCard(
+                    address: provider.address,
+                    onLocationTap: () => _openGoogleMaps(context),
+                  ),
                   Gap(12.dp),
                   ProviderContactHoursCard(provider: provider),
                   Gap(12.dp),

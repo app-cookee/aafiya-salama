@@ -1,7 +1,9 @@
+import 'dart:ui';
+
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
-import 'package:aafiya_salama/src/presentation/core/widgets/custom_bottomsheet_widget.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/app_card_container.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_text_field.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -9,7 +11,7 @@ import 'package:gap/gap.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
 
 /// Reusable selector field styled like [CustomTextField] that opens a modal
-/// bottom sheet list of options.
+/// dialog list of options.
 class CustomDropdownField<T> extends StatefulWidget {
   const CustomDropdownField({
     super.key,
@@ -80,7 +82,7 @@ class _CustomDropdownFieldState<T> extends State<CustomDropdownField<T>> {
       readOnly: true,
       backgroundColor: widget.backgroundColor,
       borderColor: widget.borderColor,
-      onTap: () => _openSelectorSheet(context),
+      onTap: () => _openSelectorDialog(context),
       suffixWidget: SvgPicture.asset(
         AppImages.icChevronDown,
         width: 24.dp,
@@ -90,71 +92,91 @@ class _CustomDropdownFieldState<T> extends State<CustomDropdownField<T>> {
     );
   }
 
-  Future<void> _openSelectorSheet(BuildContext context) async {
+  Future<void> _openSelectorDialog(BuildContext context) async {
     final colors = context.brandColors;
-    final selected = await showCustomBottomSheet<T>(
+    final selected = await showDialog<T>(
       context: context,
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          if (widget.sheetTitle != null) ...[
-            Text(
-              widget.sheetTitle!,
-              style: AppTypography.semiBold(context).copyWith(
-                fontSize: 18.sp,
-                height: 26 / 18,
-                color: colors.textPrimary,
-              ),
-            ),
-            Gap(12.dp),
-          ],
-          ConstrainedBox(
-            constraints: BoxConstraints(maxHeight: 320.dp),
-            child: ListView.separated(
-              shrinkWrap: true,
-              itemCount: widget.options.length,
-              separatorBuilder: (_, _) => Divider(
-                height: 1.dp,
-                thickness: 1.dp,
-                color: colors.paleTeal.withValues(alpha: 0.45),
-              ),
-              itemBuilder: (itemContext, index) {
-                final option = widget.options[index];
-                final isSelected = option == widget.selectedValue;
-                return InkWell(
-                  onTap: () => Navigator.of(itemContext).pop(option),
-                  child: Padding(
-                    padding: EdgeInsetsDirectional.symmetric(vertical: 14.dp),
-                    child: Row(
-                      children: [
-                        Expanded(
-                          child: Text(
-                            widget.labelBuilder(option),
-                            style:
-                                (isSelected
-                                        ? AppTypography.semiBold(context)
-                                        : AppTypography.regular(context))
-                                    .copyWith(
-                                      fontSize: 15.sp,
-                                      color: colors.textPrimary,
-                                    ),
-                          ),
-                        ),
-                        if (isSelected)
-                          Icon(
-                            Icons.check_circle,
-                            size: 20.dp,
-                            color: colors.primary,
-                          ),
-                      ],
+      barrierDismissible: true,
+      barrierColor: colors.primary.withValues(alpha: 0.45),
+      builder: (dialogContext) => BackdropFilter(
+        filter: ImageFilter.blur(sigmaX: 5, sigmaY: 5),
+        child: Dialog(
+          backgroundColor: Colors.transparent,
+          elevation: 0,
+          insetPadding: EdgeInsets.symmetric(horizontal: 24.dp),
+          child: AppCardContainer(
+            width: double.infinity,
+            padding: EdgeInsets.all(16.dp),
+            borderRadius: 20.dp,
+            borderColor: colors.cardBorder,
+            elevation: CardElevation.medium,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (widget.sheetTitle != null) ...[
+                  Text(
+                    widget.sheetTitle!,
+                    style: AppTypography.semiBold(context).copyWith(
+                      fontSize: 15.sp,
+                      height: 22 / 15,
+                      color: colors.textPrimary,
                     ),
                   ),
-                );
-              },
+                  Gap(8.dp),
+                ],
+                ConstrainedBox(
+                  constraints: BoxConstraints(maxHeight: 380.dp),
+                  child: ListView.separated(
+                    shrinkWrap: true,
+                    itemCount: widget.options.length,
+                    separatorBuilder: (_, _) => Divider(
+                      height: 1.dp,
+                      thickness: 1.dp,
+                      color: colors.paleTeal.withValues(alpha: 0.45),
+                    ),
+                    itemBuilder: (itemContext, index) {
+                      final option = widget.options[index];
+                      final isSelected = option == widget.selectedValue;
+                      return InkWell(
+                        onTap: () => Navigator.of(itemContext).pop(option),
+                        child: Padding(
+                          padding: EdgeInsetsDirectional.symmetric(
+                            vertical: 10.dp,
+                          ),
+                          child: Row(
+                            children: [
+                              Expanded(
+                                child: Text(
+                                  widget.labelBuilder(option),
+                                  style:
+                                      (isSelected
+                                              ? AppTypography.semiBold(context)
+                                              : AppTypography.regular(context))
+                                          .copyWith(
+                                            fontSize: 13.sp,
+                                            height: 18 / 13,
+                                            color: colors.textPrimary,
+                                          ),
+                                ),
+                              ),
+                              if (isSelected)
+                                Icon(
+                                  Icons.check_circle,
+                                  size: 18.dp,
+                                  color: colors.primary,
+                                ),
+                            ],
+                          ),
+                        ),
+                      );
+                    },
+                  ),
+                ),
+              ],
             ),
           ),
-        ],
+        ),
       ),
     );
 
