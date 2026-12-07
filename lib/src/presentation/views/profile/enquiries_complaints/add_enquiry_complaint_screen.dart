@@ -2,13 +2,13 @@ import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
+import 'package:aafiya_salama/src/presentation/core/utils/document_picker_helper.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_text_field.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/document_upload_card.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/primary_button_widget.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/success_bottom_sheet.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/enquiries_complaints/models/enquiry_complaint_item.dart';
-import 'package:aafiya_salama/src/presentation/views/submit_claim/widgets/upload_option_bottom_sheet.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
@@ -39,11 +39,9 @@ class _AddEnquiryComplaintScreenState extends State<AddEnquiryComplaintScreen> {
   }
 
   Future<void> _pickSupportingDoc() async {
-    final option = await UploadOptionBottomSheet.show(context);
-    if (option == null || !mounted) return;
-    _supportingDoc.value = option == UploadSourceOption.camera
-        ? 'Supporting_Photo.jpg'
-        : 'Supporting_Document.pdf';
+    final picked = await DocumentPickerHelper.pickDocument(context);
+    if (picked == null || !mounted) return;
+    _supportingDoc.value = picked.name;
   }
 
   Future<void> _onSubmit() async {

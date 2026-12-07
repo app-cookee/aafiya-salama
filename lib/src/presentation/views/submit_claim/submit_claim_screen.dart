@@ -1,9 +1,9 @@
 import 'dart:async';
-import 'dart:io';
 
 import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
+import 'package:aafiya_salama/src/presentation/core/utils/document_picker_helper.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/views/submit_claim/models/submit_claim_form_data.dart';
@@ -14,9 +14,7 @@ import 'package:aafiya_salama/src/presentation/views/submit_claim/widgets/claim_
 import 'package:aafiya_salama/src/presentation/views/submit_claim/widgets/claim_success_bottom_sheet.dart';
 import 'package:aafiya_salama/src/presentation/views/submit_claim/widgets/review_submit_step.dart';
 import 'package:aafiya_salama/src/presentation/views/submit_claim/widgets/supporting_docs_step.dart';
-import 'package:aafiya_salama/src/presentation/views/submit_claim/widgets/upload_option_bottom_sheet.dart';
 import 'package:auto_route/auto_route.dart';
-import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:image_picker/image_picker.dart';
@@ -32,8 +30,6 @@ class SubmitClaimScreen extends StatefulWidget {
 }
 
 class _SubmitClaimScreenState extends State<SubmitClaimScreen> {
-  static const int _maxFileBytes = 5 * 1024 * 1024;
-
   final ValueNotifier<int> _currentStep = ValueNotifier<int>(0);
   final ScrollController _scrollController = ScrollController();
 
@@ -159,79 +155,35 @@ class _SubmitClaimScreenState extends State<SubmitClaimScreen> {
   }
 
   Future<void> _onPickDocument(ClaimDocumentCategory category) async {
-    final source = await UploadOptionBottomSheet.show(context);
-    if (source == null || !mounted) return;
+    final picked = await DocumentPickerHelper.pickDocument(
+      context,
+      imagePicker: _imagePicker,
+    );
+    if (picked == null || !mounted) return;
 
-    try {
-      final String fileName;
-      final String? filePath;
-      final int fileSize;
+    final id = '${DateTime.now().microsecondsSinceEpoch}_${picked.name}';
+    final newFile = UploadedClaimFile(
+      id: id,
+      category: category,
+      name: picked.name,
+      extensionLabel: picked.extensionLabel,
+      sizeBytes: picked.sizeBytes,
+      status: ClaimUploadStatus.uploading,
+      progress: 0.35,
+      path: picked.path,
+    );
 
-      if (source == UploadSourceOption.camera) {
-        final photo = await _imagePicker.pickImage(
-          source: ImageSource.camera,
-          imageQuality: 85,
-        );
-        if (photo == null) return;
-        fileName = photo.name;
-        filePath = photo.path;
-        fileSize = await File(photo.path).length();
-      } else {
-        final files = await FilePicker.pickFiles(
-          type: FileType.custom,
-          allowedExtensions: const ['pdf', 'jpg', 'jpeg', 'png'],
-        );
-        if (files.isEmpty) return;
-        final picked = files.first;
-        fileName = picked.name;
-        filePath = picked.path;
-        fileSize = filePath != null ? await File(filePath).length() : 0;
-      }
+    _uploadedFiles.value = [..._uploadedFiles.value, newFile];
 
-      if (!mounted) return;
-      if (fileSize > _maxFileBytes) {
-        CustomToast.show(
-          context,
-          message: context.l10n.validationFileTooLarge,
-          isError: true,
-        );
-        return;
-      }
-
-      final ext = fileName.contains('.')
-          ? fileName.split('.').last.toUpperCase()
-          : 'FILE';
-      final id = '${DateTime.now().microsecondsSinceEpoch}_$fileName';
-      final newFile = UploadedClaimFile(
-        id: id,
-        category: category,
-        name: fileName,
-        extensionLabel: ext,
-        sizeBytes: fileSize,
-        status: ClaimUploadStatus.uploading,
-        progress: 0.35,
-        path: filePath,
-      );
-
-      _uploadedFiles.value = [..._uploadedFiles.value, newFile];
-
-      await Future<void>.delayed(const Duration(milliseconds: 350));
-      if (!mounted) return;
-      _uploadedFiles.value = _uploadedFiles.value
-          .map(
-            (f) => f.id == id
-                ? f.copyWith(status: ClaimUploadStatus.complete, progress: 1.0)
-                : f,
-          )
-          .toList();
-    } catch (_) {
-      if (!mounted) return;
-      CustomToast.show(
-        context,
-        message: context.l10n.validationFileTooLarge,
-        isError: true,
-      );
-    }
+    await Future<void>.delayed(const Duration(milliseconds: 350));
+    if (!mounted) return;
+    _uploadedFiles.value = _uploadedFiles.value
+        .map(
+          (f) => f.id == id
+              ? f.copyWith(status: ClaimUploadStatus.complete, progress: 1.0)
+              : f,
+        )
+        .toList();
   }
 
   void _onRemoveFile(String id) {

@@ -5,6 +5,7 @@ import 'package:aafiya_salama/app/locator/locator.dart';
 import 'package:aafiya_salama/app/services/local_storage_service.dart';
 import 'package:aafiya_salama/app/services/locale_service.dart';
 import 'package:aafiya_salama/l10n/app_localizations.dart';
+import 'package:aafiya_salama/src/presentation/core/utils/document_picker_helper.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/download_center/download_center_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/my_eprescriptions/my_eprescriptions_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/my_eprescriptions/new_eprescription_screen.dart';
@@ -23,6 +24,15 @@ void main() {
     if (!getIt.isRegistered<LocaleService>()) {
       getIt.registerSingleton<LocaleService>(LocaleService());
     }
+    DocumentPickerHelper.debugOverride = (source) async => const PickedDocument(
+      name: 'mock_document.pdf',
+      extensionLabel: 'PDF',
+      sizeBytes: 204800,
+    );
+  });
+
+  tearDownAll(() {
+    DocumentPickerHelper.debugOverride = null;
   });
 
   Widget wrapWithApp(Widget child, {Locale locale = const Locale('en')}) {

@@ -2,6 +2,7 @@ import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
+import 'package:aafiya_salama/src/presentation/core/utils/document_picker_helper.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_dropdown_field.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_text_field.dart';
@@ -11,7 +12,6 @@ import 'package:aafiya_salama/src/presentation/core/widgets/primary_button_widge
 import 'package:aafiya_salama/src/presentation/core/widgets/success_bottom_sheet.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/my_eprescriptions/models/eprescription_models.dart';
 import 'package:aafiya_salama/src/presentation/views/submit_claim/models/submit_claim_form_data.dart';
-import 'package:aafiya_salama/src/presentation/views/submit_claim/widgets/upload_option_bottom_sheet.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
@@ -47,15 +47,10 @@ class _NewEPrescriptionScreenState extends State<NewEPrescriptionScreen> {
     super.dispose();
   }
 
-  Future<void> _pickFile(
-    ValueNotifier<String?> target,
-    String defaultName,
-  ) async {
-    final option = await UploadOptionBottomSheet.show(context);
-    if (option == null || !mounted) return;
-    target.value = option == UploadSourceOption.camera
-        ? '${defaultName}_scan.jpg'
-        : '${defaultName}_document.pdf';
+  Future<void> _pickFile(ValueNotifier<String?> target) async {
+    final picked = await DocumentPickerHelper.pickDocument(context);
+    if (picked == null || !mounted) return;
+    target.value = picked.name;
   }
 
   Future<void> _onSubmit() async {
@@ -166,8 +161,7 @@ class _NewEPrescriptionScreenState extends State<NewEPrescriptionScreen> {
                         iconAsset: AppImages.icDocPrescription,
                         hasFile: fileName != null,
                         isRequired: true,
-                        onTap: () =>
-                            _pickFile(_prescriptionFile, 'prescription'),
+                        onTap: () => _pickFile(_prescriptionFile),
                         onRemove: () => _prescriptionFile.value = null,
                       );
                     },
@@ -183,8 +177,7 @@ class _NewEPrescriptionScreenState extends State<NewEPrescriptionScreen> {
                         iconAsset: AppImages.icDocOther,
                         hasFile: fileName != null,
                         isRequired: true,
-                        onTap: () =>
-                            _pickFile(_idOrInsuranceFile, 'emirates_id'),
+                        onTap: () => _pickFile(_idOrInsuranceFile),
                         onRemove: () => _idOrInsuranceFile.value = null,
                       );
                     },
