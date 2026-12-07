@@ -181,6 +181,7 @@ class ReviewSubmitStep extends StatelessWidget {
           onBack: onBack,
           primaryLabel: l10n.submitClaimAction,
           primaryLeadingIconAsset: AppImages.icCheck,
+          matchPrimaryIconDirection: false,
           onPrimaryTap: onSubmit,
         ),
       ],

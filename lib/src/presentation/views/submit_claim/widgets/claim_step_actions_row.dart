@@ -16,6 +16,7 @@ class ClaimStepActionsRow extends StatelessWidget {
     required this.onPrimaryTap,
     this.primaryLeadingIconAsset,
     this.primaryTrailingIconAsset,
+    this.matchPrimaryIconDirection = true,
   });
 
   final VoidCallback onBack;
@@ -23,6 +24,7 @@ class ClaimStepActionsRow extends StatelessWidget {
   final VoidCallback onPrimaryTap;
   final String? primaryLeadingIconAsset;
   final String? primaryTrailingIconAsset;
+  final bool matchPrimaryIconDirection;
 
   @override
   Widget build(BuildContext context) {
@@ -56,6 +58,7 @@ class ClaimStepActionsRow extends StatelessWidget {
             label: primaryLabel,
             leadingIconAsset: primaryLeadingIconAsset,
             trailingIconAsset: primaryTrailingIconAsset,
+            matchIconDirection: matchPrimaryIconDirection,
             onTap: onPrimaryTap,
           ),
         ),

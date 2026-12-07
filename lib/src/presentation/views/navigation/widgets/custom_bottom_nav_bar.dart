@@ -34,16 +34,13 @@ class CustomBottomNavBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final colors = context.brandColors;
     final bottomInset = context.bottomSafeArea;
-    final bottomMargin = bottomInset > 0 ? bottomInset : 16.dp;
+    final bottomMargin = bottomInset > 0 ? (bottomInset + 8) : 16.dp;
 
     return Padding(
       padding: EdgeInsetsDirectional.fromSTEB(12.dp, 0, 12.dp, bottomMargin),
       child: Container(
         width: double.infinity,
-        padding: EdgeInsetsDirectional.symmetric(
-          //  horizontal: 0.dp,
-          vertical: 8.dp,
-        ),
+        padding: EdgeInsetsDirectional.symmetric(vertical: 8.dp),
         decoration: BoxDecoration(
           color: colors.cardBg,
           borderRadius: BorderRadius.circular(99.dp),
@@ -96,7 +93,7 @@ class CustomBottomNavBar extends StatelessWidget {
                         ),
                         Gap(4.dp),
                         Padding(
-                          padding: EdgeInsets.symmetric(horizontal: 4.dp),
+                          padding: EdgeInsets.symmetric(horizontal: 10.dp),
                           child: Text(
                             item.label,
                             maxLines: 1,

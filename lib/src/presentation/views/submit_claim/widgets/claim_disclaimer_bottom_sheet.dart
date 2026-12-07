@@ -68,6 +68,7 @@ class ClaimDisclaimerBottomSheet extends StatelessWidget {
         PrimaryButtonWidget(
           label: l10n.okayAction,
           leadingIconAsset: AppImages.icCheck,
+          matchIconDirection: false,
           padding: EdgeInsetsDirectional.symmetric(
             horizontal: 16.dp,
             vertical: 8.dp,
