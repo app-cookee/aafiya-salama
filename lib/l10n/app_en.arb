@@ -609,5 +609,26 @@
   "noClaimsSubtitle": "Your submitted claims will appear here.",
   "noProvidersTitlePrefix": "No ",
   "noProvidersTitleEmphasis": "providers found",
-  "noProvidersSubtitle": "Try adjusting your search or filter criteria."
+  "noProvidersSubtitle": "Try adjusting your search or filter criteria.",
+  "createPinTitlePrefix": "Create your ",
+  "createPinTitleEmphasis": "PIN",
+  "createPinSubtitle": "Use this 4-digit PIN for quick and secure access.",
+  "confirmYourPinLabel": "Confirm your PIN",
+  "confirmPinAction": "Confirm PIN",
+  "pinCreatedTitlePrefix": "PIN ",
+  "pinCreatedTitleEmphasis": "Created",
+  "pinCreatedSubtitle": "Your 4-digit app PIN has been set successfully.",
+  "validationCurrentPinIncorrect": "Current PIN is incorrect.",
+  "welcomeBackPrefix": "Welcome back, ",
+  "enterPinToContinue": "Enter your PIN to continue.",
+  "forgotPin": "Forgot PIN?",
+  "notUserSignInAgain": "Not {name}? Sign in again",
+  "@notUserSignInAgain": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "validationIncorrectPin": "Incorrect PIN. Please try again."
 }

@@ -515,5 +515,26 @@
   "noClaimsSubtitle": "ستظهر مطالباتك المقدمة هنا.",
   "noProvidersTitlePrefix": "لا يوجد ",
   "noProvidersTitleEmphasis": "مقدمو خدمات",
-  "noProvidersSubtitle": "حاول تعديل معايير البحث أو التصفية."
+  "noProvidersSubtitle": "حاول تعديل معايير البحث أو التصفية.",
+  "createPinTitlePrefix": "أنشئ ",
+  "createPinTitleEmphasis": "رمز PIN",
+  "createPinSubtitle": "استخدم رمز PIN المكون من 4 أرقام للوصول السريع والآمن.",
+  "confirmYourPinLabel": "تأكيد رمز PIN",
+  "confirmPinAction": "تأكيد رمز PIN",
+  "pinCreatedTitlePrefix": "تم إنشاء ",
+  "pinCreatedTitleEmphasis": "رمز PIN",
+  "pinCreatedSubtitle": "تم تعيين رمز PIN المكون من 4 أرقام بنجاح.",
+  "validationCurrentPinIncorrect": "رمز PIN الحالي غير صحيح.",
+  "welcomeBackPrefix": "مرحباً بعودتك، ",
+  "enterPinToContinue": "أدخل رمز PIN للمتابعة.",
+  "forgotPin": "نسيت رمز PIN؟",
+  "notUserSignInAgain": "لست {name}؟ سجّل الدخول مجدداً",
+  "@notUserSignInAgain": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "validationIncorrectPin": "رمز PIN غير صحيح. يرجى المحاولة مرة أخرى."
 }

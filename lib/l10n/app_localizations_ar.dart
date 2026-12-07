@@ -1554,4 +1554,50 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get noProvidersSubtitle => 'حاول تعديل معايير البحث أو التصفية.';
+
+  @override
+  String get createPinTitlePrefix => 'أنشئ ';
+
+  @override
+  String get createPinTitleEmphasis => 'رمز PIN';
+
+  @override
+  String get createPinSubtitle =>
+      'استخدم رمز PIN المكون من 4 أرقام للوصول السريع والآمن.';
+
+  @override
+  String get confirmYourPinLabel => 'تأكيد رمز PIN';
+
+  @override
+  String get confirmPinAction => 'تأكيد رمز PIN';
+
+  @override
+  String get pinCreatedTitlePrefix => 'تم إنشاء ';
+
+  @override
+  String get pinCreatedTitleEmphasis => 'رمز PIN';
+
+  @override
+  String get pinCreatedSubtitle => 'تم تعيين رمز PIN المكون من 4 أرقام بنجاح.';
+
+  @override
+  String get validationCurrentPinIncorrect => 'رمز PIN الحالي غير صحيح.';
+
+  @override
+  String get welcomeBackPrefix => 'مرحباً بعودتك، ';
+
+  @override
+  String get enterPinToContinue => 'أدخل رمز PIN للمتابعة.';
+
+  @override
+  String get forgotPin => 'نسيت رمز PIN؟';
+
+  @override
+  String notUserSignInAgain(String name) {
+    return 'لست $name؟ سجّل الدخول مجدداً';
+  }
+
+  @override
+  String get validationIncorrectPin =>
+      'رمز PIN غير صحيح. يرجى المحاولة مرة أخرى.';
 }

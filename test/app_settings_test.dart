@@ -1,3 +1,4 @@
+import 'package:aafiya_salama/app/constants/storage_constants.dart';
 import 'package:aafiya_salama/app/flavors/brand_config.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/flavors/brands/salama_brand.dart';
@@ -5,6 +6,7 @@ import 'package:aafiya_salama/app/locator/locator.dart';
 import 'package:aafiya_salama/app/services/local_storage_service.dart';
 import 'package:aafiya_salama/app/services/locale_service.dart';
 import 'package:aafiya_salama/l10n/app_localizations.dart';
+import 'package:aafiya_salama/src/presentation/views/auth/pin_lock/pin_lock_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/app_settings/app_settings_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/app_settings/change_email_screen.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/app_settings/change_mobile_screen.dart';
@@ -127,7 +129,27 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('ChangePinScreen validates 4-digit PINs', (tester) async {
+  testWidgets('ChangePinScreen shows Create PIN first, then Change PIN', (
+    tester,
+  ) async {
+    await LocalStorage.remove(StorageKey.appPin);
+    await tester.pumpWidget(wrapWithApp(const ChangePinScreen()));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Create your PIN'), findsOneWidget);
+    expect(
+      find.text('Use this 4-digit PIN for quick and secure access.'),
+      findsOneWidget,
+    );
+    expect(find.text('New PIN'), findsOneWidget);
+    expect(find.text('Confirm your PIN'), findsOneWidget);
+    expect(find.text('Current PIN'), findsNothing);
+
+    await tester.tap(find.text('Confirm PIN'));
+    await tester.pump();
+    expect(find.text('Please enter the 4-digit PIN.'), findsOneWidget);
+
+    await LocalStorage.setString(StorageKey.appPin, '1234');
     await tester.pumpWidget(wrapWithApp(const ChangePinScreen()));
     await tester.pumpAndSettle();
 
@@ -155,6 +177,32 @@ void main() {
 
     expect(find.text('New password'), findsOneWidget);
     expect(find.text('Confirm password *'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('PinLockScreen renders welcome header and verifies PIN', (
+    tester,
+  ) async {
+    await LocalStorage.setString(StorageKey.appPin, '2468');
+    await tester.pumpWidget(wrapWithApp(const PinLockScreen()));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Welcome back, Fatima'), findsOneWidget);
+    expect(find.text('Enter your PIN to continue.'), findsOneWidget);
+    expect(find.text('Use Face ID or fingerprint'), findsOneWidget);
+    expect(find.text('Forgot PIN?'), findsOneWidget);
+    expect(find.text('Not Fatima? Sign in again'), findsOneWidget);
+
+    // Enter wrong 4-digit PIN -> error toast.
+    final boxes = find.byType(TextField);
+    expect(boxes, findsNWidgets(4));
+    await tester.enterText(boxes.at(0), '1');
+    await tester.enterText(boxes.at(1), '1');
+    await tester.enterText(boxes.at(2), '1');
+    await tester.enterText(boxes.at(3), '1');
+    await tester.pump();
+
+    expect(find.text('Incorrect PIN. Please try again.'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

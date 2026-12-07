@@ -1,9 +1,11 @@
 import 'dart:async';
 
+import 'package:aafiya_salama/app/constants/storage_constants.dart';
 import 'package:aafiya_salama/app/flavors/brand_config.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/locator/locator.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
+import 'package:aafiya_salama/app/services/local_storage_service.dart';
 import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/application/network_bloc/network_bloc.dart';
 import 'package:aafiya_salama/src/presentation/views/splash/widgets/medical_pulse_line.dart';
@@ -74,9 +76,17 @@ class _SplashScreenState extends State<SplashScreen>
 
   void _navigateToSignIn() {
     if (!mounted) return;
-    // TODO(dev): Restore SignInRoute after development.
-    // context.router.replace(const SignInRoute());
-    context.router.replace(BottomNavigationRoute());
+    final isLoggedIn = LocalStorage.getBool(StorageKey.isLoggedIn) ?? false;
+    final savedPin = LocalStorage.getString(StorageKey.appPin);
+    final hasPin = savedPin != null && savedPin.length == 4;
+
+    if (!isLoggedIn) {
+      context.router.replace(const SignInRoute());
+    } else if (hasPin) {
+      context.router.replace(const PinLockRoute());
+    } else {
+      context.router.replace(BottomNavigationRoute());
+    }
   }
 
   Future<void> _startEntrance() async {

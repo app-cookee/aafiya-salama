@@ -1,5 +1,7 @@
+import 'package:aafiya_salama/app/constants/storage_constants.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
+import 'package:aafiya_salama/app/services/local_storage_service.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/views/claims/claims_screen.dart';
@@ -84,7 +86,7 @@ class BottomNavigationScreenState extends State<BottomNavigationScreen> {
         }
       },
       child: Scaffold(
-        backgroundColor: Colors.amber, //colors.canvasBg,
+        backgroundColor: colors.canvasBg,
         extendBody: true,
         body: ValueListenableBuilder<int>(
           valueListenable: _selectedIndex,
@@ -102,8 +104,13 @@ class BottomNavigationScreenState extends State<BottomNavigationScreen> {
                 Offstage(
                   offstage: index != 3,
                   child: ProfileScreen(
-                    onSignOut: () =>
-                        context.router.replaceAll([const SignInRoute()]),
+                    onSignOut: () async {
+                      await LocalStorage.setBool(StorageKey.isLoggedIn, false);
+                      await LocalStorage.remove(StorageKey.appPin);
+                      if (context.mounted) {
+                        context.router.replaceAll([const SignInRoute()]);
+                      }
+                    },
                   ),
                 ),
                 if (index == 1) const ClaimsScreen(),

@@ -1,8 +1,10 @@
 import 'dart:async';
 
 import 'package:aafiya_salama/app/constants/app_sizes.dart';
+import 'package:aafiya_salama/app/constants/storage_constants.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
+import 'package:aafiya_salama/app/services/local_storage_service.dart';
 import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
@@ -103,7 +105,7 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
       widget.flow == OtpFlow.signInEmail ||
       widget.flow == OtpFlow.forgotPasswordEmail;
 
-  void _onVerify() {
+  Future<void> _onVerify() async {
     final l10n = context.l10n;
     if (_otpCode.value.length < 6) {
       CustomToast.show(
@@ -118,7 +120,10 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
       case OtpFlow.signInEmail:
       case OtpFlow.signInPhone:
       case OtpFlow.registerPhone:
-        context.router.replaceAll([BottomNavigationRoute()]);
+        await LocalStorage.setBool(StorageKey.isLoggedIn, true);
+        if (mounted) {
+          context.router.replaceAll([BottomNavigationRoute()]);
+        }
       case OtpFlow.registerEmail:
         context.router.push(
           OtpVerificationRoute(

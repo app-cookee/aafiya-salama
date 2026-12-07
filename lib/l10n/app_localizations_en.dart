@@ -1561,4 +1561,50 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get noProvidersSubtitle =>
       'Try adjusting your search or filter criteria.';
+
+  @override
+  String get createPinTitlePrefix => 'Create your ';
+
+  @override
+  String get createPinTitleEmphasis => 'PIN';
+
+  @override
+  String get createPinSubtitle =>
+      'Use this 4-digit PIN for quick and secure access.';
+
+  @override
+  String get confirmYourPinLabel => 'Confirm your PIN';
+
+  @override
+  String get confirmPinAction => 'Confirm PIN';
+
+  @override
+  String get pinCreatedTitlePrefix => 'PIN ';
+
+  @override
+  String get pinCreatedTitleEmphasis => 'Created';
+
+  @override
+  String get pinCreatedSubtitle =>
+      'Your 4-digit app PIN has been set successfully.';
+
+  @override
+  String get validationCurrentPinIncorrect => 'Current PIN is incorrect.';
+
+  @override
+  String get welcomeBackPrefix => 'Welcome back, ';
+
+  @override
+  String get enterPinToContinue => 'Enter your PIN to continue.';
+
+  @override
+  String get forgotPin => 'Forgot PIN?';
+
+  @override
+  String notUserSignInAgain(String name) {
+    return 'Not $name? Sign in again';
+  }
+
+  @override
+  String get validationIncorrectPin => 'Incorrect PIN. Please try again.';
 }

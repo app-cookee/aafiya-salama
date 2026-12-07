@@ -16,6 +16,7 @@ class AppRouter extends RootStackRouter {
   List<AutoRoute> get routes => [
     AutoRoute(page: SplashRoute.page, path: '/', initial: true),
     AutoRoute(page: SignInRoute.page, path: '/sign-in'),
+    AutoRoute(page: PinLockRoute.page, path: '/pin-lock'),
     AutoRoute(page: CreateAccountRoute.page, path: '/create-account'),
     AutoRoute(page: OtpVerificationRoute.page, path: '/otp-verification'),
     AutoRoute(page: CreateNewPasswordRoute.page, path: '/create-new-password'),

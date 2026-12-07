@@ -3049,6 +3049,90 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Try adjusting your search or filter criteria.'**
   String get noProvidersSubtitle;
+
+  /// No description provided for @createPinTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Create your '**
+  String get createPinTitlePrefix;
+
+  /// No description provided for @createPinTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'PIN'**
+  String get createPinTitleEmphasis;
+
+  /// No description provided for @createPinSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Use this 4-digit PIN for quick and secure access.'**
+  String get createPinSubtitle;
+
+  /// No description provided for @confirmYourPinLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm your PIN'**
+  String get confirmYourPinLabel;
+
+  /// No description provided for @confirmPinAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm PIN'**
+  String get confirmPinAction;
+
+  /// No description provided for @pinCreatedTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'PIN '**
+  String get pinCreatedTitlePrefix;
+
+  /// No description provided for @pinCreatedTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'Created'**
+  String get pinCreatedTitleEmphasis;
+
+  /// No description provided for @pinCreatedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your 4-digit app PIN has been set successfully.'**
+  String get pinCreatedSubtitle;
+
+  /// No description provided for @validationCurrentPinIncorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'Current PIN is incorrect.'**
+  String get validationCurrentPinIncorrect;
+
+  /// No description provided for @welcomeBackPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome back, '**
+  String get welcomeBackPrefix;
+
+  /// No description provided for @enterPinToContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your PIN to continue.'**
+  String get enterPinToContinue;
+
+  /// No description provided for @forgotPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot PIN?'**
+  String get forgotPin;
+
+  /// No description provided for @notUserSignInAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Not {name}? Sign in again'**
+  String notUserSignInAgain(String name);
+
+  /// No description provided for @validationIncorrectPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Incorrect PIN. Please try again.'**
+  String get validationIncorrectPin;
 }
 
 class _AppLocalizationsDelegate
