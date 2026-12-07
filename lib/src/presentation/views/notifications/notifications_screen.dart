@@ -4,13 +4,13 @@ import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/empty_state_widget.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/filter_pill_button.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
 import 'package:aafiya_salama/src/presentation/views/notifications/models/notification_item.dart';
 import 'package:aafiya_salama/src/presentation/views/notifications/widgets/notification_card.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:gap/gap.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
 
@@ -209,69 +209,11 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
                         : items.where((item) => item.isUnread).toList();
 
                     if (visible.isEmpty) {
-                      return Center(
-                        child: Padding(
-                          padding: EdgeInsetsDirectional.symmetric(
-                            horizontal: 32.dp,
-                          ),
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Container(
-                                width: 72.dp,
-                                height: 72.dp,
-                                decoration: BoxDecoration(
-                                  color: colors.subtleSurface,
-                                  shape: BoxShape.circle,
-                                ),
-                                alignment: Alignment.center,
-                                child: SvgPicture.asset(
-                                  AppImages.icBell,
-                                  width: 30.dp,
-                                  height: 30.dp,
-                                  colorFilter: ColorFilter.mode(
-                                    colors.primary,
-                                    BlendMode.srcIn,
-                                  ),
-                                ),
-                              ),
-                              Gap(16.dp),
-                              Text.rich(
-                                TextSpan(
-                                  children: [
-                                    TextSpan(
-                                      text: l10n.notificationsEmptyTitlePrefix,
-                                      style: AppTypography.light(context)
-                                          .copyWith(
-                                            fontSize: 18.sp,
-                                            color: colors.textPrimary,
-                                          ),
-                                    ),
-                                    TextSpan(
-                                      text:
-                                          l10n.notificationsEmptyTitleEmphasis,
-                                      style: AppTypography.semiBold(context)
-                                          .copyWith(
-                                            fontSize: 18.sp,
-                                            color: colors.textPrimary,
-                                          ),
-                                    ),
-                                  ],
-                                ),
-                                textAlign: TextAlign.center,
-                              ),
-                              Gap(6.dp),
-                              Text(
-                                l10n.notificationsEmptySubtitle,
-                                textAlign: TextAlign.center,
-                                style: AppTypography.regular(context).copyWith(
-                                  fontSize: 13.sp,
-                                  color: colors.textSecondary,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
+                      return EmptyStateWidget(
+                        titlePrefix: l10n.notificationsEmptyTitlePrefix,
+                        titleEmphasis: l10n.notificationsEmptyTitleEmphasis,
+                        subtitle: l10n.notificationsEmptySubtitle,
+                        iconAsset: AppImages.icBell,
                       );
                     }
 

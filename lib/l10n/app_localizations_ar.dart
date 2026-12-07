@@ -1527,4 +1527,31 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get logoutAction => 'تسجيل الخروج';
+
+  @override
+  String get emptyStateDefaultTitlePrefix => 'لا توجد ';
+
+  @override
+  String get emptyStateDefaultTitleEmphasis => 'بيانات بعد';
+
+  @override
+  String get emptyStateDefaultSubtitle => 'لا يوجد شيء لعرضه هنا حالياً.';
+
+  @override
+  String get noClaimsTitlePrefix => 'لا توجد ';
+
+  @override
+  String get noClaimsTitleEmphasis => 'مطالبات بعد';
+
+  @override
+  String get noClaimsSubtitle => 'ستظهر مطالباتك المقدمة هنا.';
+
+  @override
+  String get noProvidersTitlePrefix => 'لا يوجد ';
+
+  @override
+  String get noProvidersTitleEmphasis => 'مقدمو خدمات';
+
+  @override
+  String get noProvidersSubtitle => 'حاول تعديل معايير البحث أو التصفية.';
 }

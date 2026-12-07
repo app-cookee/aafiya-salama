@@ -600,5 +600,14 @@
   "tryAgainAction": "Try again",
   "logoutDialogTitle": "Logout ?",
   "logoutDialogMessage": "You will need to sign in again to continue",
-  "logoutAction": "Logout"
+  "logoutAction": "Logout",
+  "emptyStateDefaultTitlePrefix": "No ",
+  "emptyStateDefaultTitleEmphasis": "data yet",
+  "emptyStateDefaultSubtitle": "Nothing to show here right now.",
+  "noClaimsTitlePrefix": "No ",
+  "noClaimsTitleEmphasis": "claims yet",
+  "noClaimsSubtitle": "Your submitted claims will appear here.",
+  "noProvidersTitlePrefix": "No ",
+  "noProvidersTitleEmphasis": "providers found",
+  "noProvidersSubtitle": "Try adjusting your search or filter criteria."
 }

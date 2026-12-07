@@ -1,18 +1,17 @@
 import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
-import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_segmented_tabs.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/empty_state_widget.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/primary_button_widget.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/my_eprescriptions/models/eprescription_models.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/my_eprescriptions/widgets/drug_details_bottom_sheet.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/my_eprescriptions/widgets/eprescription_card.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:gap/gap.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
 
@@ -121,82 +120,11 @@ class _MyEPrescriptionsScreenState extends State<MyEPrescriptionsScreen> {
                             );
                           },
                         ),
-                        Center(
-                          child: Padding(
-                            padding: EdgeInsetsDirectional.symmetric(
-                              horizontal: 24.dp,
-                            ),
-                            child: Column(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Container(
-                                  width: 86.dp,
-                                  height: 86.dp,
-                                  alignment: Alignment.center,
-                                  decoration: BoxDecoration(
-                                    color: colors.cardBg,
-                                    shape: BoxShape.circle,
-                                    boxShadow: [
-                                      BoxShadow(
-                                        color: colors.shadowColor.withValues(
-                                          alpha: 0.12,
-                                        ),
-                                        offset: Offset(0, 8.dp),
-                                        blurRadius: 24.dp,
-                                      ),
-                                    ],
-                                  ),
-                                  child: SvgPicture.asset(
-                                    AppImages.icFile,
-                                    width: 34.dp,
-                                    height: 34.dp,
-                                    colorFilter: ColorFilter.mode(
-                                      colors.primary,
-                                      BlendMode.srcIn,
-                                    ),
-                                  ),
-                                ),
-                                Gap(18.dp),
-                                Text.rich(
-                                  TextSpan(
-                                    children: [
-                                      TextSpan(
-                                        text: l10n.noReferralsTitlePrefix,
-                                        style: AppTypography.light(context)
-                                            .copyWith(
-                                              fontSize: 22.sp,
-                                              height: 1.31,
-                                              color: colors.textPrimary,
-                                            ),
-                                      ),
-                                      TextSpan(
-                                        text: l10n.noReferralsTitleEmphasis,
-                                        style: AppTypography.semiBold(context)
-                                            .copyWith(
-                                              fontSize: 22.sp,
-                                              height: 1.31,
-                                              color: colors.textPrimary,
-                                            ),
-                                      ),
-                                    ],
-                                  ),
-                                  textAlign: TextAlign.center,
-                                ),
-                                Gap(4.dp),
-                                Text(
-                                  l10n.noReferralsSubtitle,
-                                  textAlign: TextAlign.center,
-                                  style: AppTypography.regular(context)
-                                      .copyWith(
-                                        fontSize: 12.sp,
-                                        height: 18 / 12,
-                                        letterSpacing: (-0.036).sp,
-                                        color: colors.textSecondary,
-                                      ),
-                                ),
-                              ],
-                            ),
-                          ),
+                        EmptyStateWidget(
+                          titlePrefix: l10n.noReferralsTitlePrefix,
+                          titleEmphasis: l10n.noReferralsTitleEmphasis,
+                          subtitle: l10n.noReferralsSubtitle,
+                          iconAsset: AppImages.icFile,
                         ),
                       ],
                     );

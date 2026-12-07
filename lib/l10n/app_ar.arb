@@ -506,5 +506,14 @@
   "tryAgainAction": "حاول مرة أخرى",
   "logoutDialogTitle": "تسجيل الخروج؟",
   "logoutDialogMessage": "ستحتاج إلى تسجيل الدخول مرة أخرى للمتابعة",
-  "logoutAction": "تسجيل الخروج"
+  "logoutAction": "تسجيل الخروج",
+  "emptyStateDefaultTitlePrefix": "لا توجد ",
+  "emptyStateDefaultTitleEmphasis": "بيانات بعد",
+  "emptyStateDefaultSubtitle": "لا يوجد شيء لعرضه هنا حالياً.",
+  "noClaimsTitlePrefix": "لا توجد ",
+  "noClaimsTitleEmphasis": "مطالبات بعد",
+  "noClaimsSubtitle": "ستظهر مطالباتك المقدمة هنا.",
+  "noProvidersTitlePrefix": "لا يوجد ",
+  "noProvidersTitleEmphasis": "مقدمو خدمات",
+  "noProvidersSubtitle": "حاول تعديل معايير البحث أو التصفية."
 }

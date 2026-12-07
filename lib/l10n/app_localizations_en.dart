@@ -1533,4 +1533,32 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get logoutAction => 'Logout';
+
+  @override
+  String get emptyStateDefaultTitlePrefix => 'No ';
+
+  @override
+  String get emptyStateDefaultTitleEmphasis => 'data yet';
+
+  @override
+  String get emptyStateDefaultSubtitle => 'Nothing to show here right now.';
+
+  @override
+  String get noClaimsTitlePrefix => 'No ';
+
+  @override
+  String get noClaimsTitleEmphasis => 'claims yet';
+
+  @override
+  String get noClaimsSubtitle => 'Your submitted claims will appear here.';
+
+  @override
+  String get noProvidersTitlePrefix => 'No ';
+
+  @override
+  String get noProvidersTitleEmphasis => 'providers found';
+
+  @override
+  String get noProvidersSubtitle =>
+      'Try adjusting your search or filter criteria.';
 }

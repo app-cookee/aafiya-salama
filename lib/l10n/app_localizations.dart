@@ -2995,6 +2995,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Logout'**
   String get logoutAction;
+
+  /// No description provided for @emptyStateDefaultTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get emptyStateDefaultTitlePrefix;
+
+  /// No description provided for @emptyStateDefaultTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'data yet'**
+  String get emptyStateDefaultTitleEmphasis;
+
+  /// No description provided for @emptyStateDefaultSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to show here right now.'**
+  String get emptyStateDefaultSubtitle;
+
+  /// No description provided for @noClaimsTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get noClaimsTitlePrefix;
+
+  /// No description provided for @noClaimsTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'claims yet'**
+  String get noClaimsTitleEmphasis;
+
+  /// No description provided for @noClaimsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your submitted claims will appear here.'**
+  String get noClaimsSubtitle;
+
+  /// No description provided for @noProvidersTitlePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'No '**
+  String get noProvidersTitlePrefix;
+
+  /// No description provided for @noProvidersTitleEmphasis.
+  ///
+  /// In en, this message translates to:
+  /// **'providers found'**
+  String get noProvidersTitleEmphasis;
+
+  /// No description provided for @noProvidersSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Try adjusting your search or filter criteria.'**
+  String get noProvidersSubtitle;
 }
 
 class _AppLocalizationsDelegate

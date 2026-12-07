@@ -1,16 +1,15 @@
 import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
-import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/empty_state_widget.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/primary_button_widget.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/enquiries_complaints/models/enquiry_complaint_item.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/enquiries_complaints/widgets/enquiry_complaint_card.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:gap/gap.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
 
@@ -98,67 +97,11 @@ class _EnquiriesComplaintsScreenState extends State<EnquiriesComplaintsScreen> {
               valueListenable: _items,
               builder: (context, items, _) {
                 if (items.isEmpty) {
-                  return Center(
-                    child: Padding(
-                      padding: EdgeInsetsDirectional.symmetric(
-                        horizontal: 32.dp,
-                      ),
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Container(
-                            width: 72.dp,
-                            height: 72.dp,
-                            decoration: BoxDecoration(
-                              color: colors.subtleSurface,
-                              shape: BoxShape.circle,
-                            ),
-                            alignment: Alignment.center,
-                            child: SvgPicture.asset(
-                              AppImages.icMessageChatCircle,
-                              width: 32.dp,
-                              height: 32.dp,
-                              colorFilter: ColorFilter.mode(
-                                colors.primary,
-                                BlendMode.srcIn,
-                              ),
-                            ),
-                          ),
-                          Gap(16.dp),
-                          Text.rich(
-                            TextSpan(
-                              children: [
-                                TextSpan(
-                                  text: l10n.noEnquiriesTitlePrefix,
-                                  style: AppTypography.light(context).copyWith(
-                                    fontSize: 18.sp,
-                                    color: colors.textPrimary,
-                                  ),
-                                ),
-                                TextSpan(
-                                  text: l10n.noEnquiriesTitleEmphasis,
-                                  style: AppTypography.semiBold(context)
-                                      .copyWith(
-                                        fontSize: 18.sp,
-                                        color: colors.textPrimary,
-                                      ),
-                                ),
-                              ],
-                            ),
-                            textAlign: TextAlign.center,
-                          ),
-                          Gap(6.dp),
-                          Text(
-                            l10n.noEnquiriesSubtitle,
-                            textAlign: TextAlign.center,
-                            style: AppTypography.regular(context).copyWith(
-                              fontSize: 13.sp,
-                              color: colors.textSecondary,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
+                  return EmptyStateWidget(
+                    titlePrefix: l10n.noEnquiriesTitlePrefix,
+                    titleEmphasis: l10n.noEnquiriesTitleEmphasis,
+                    subtitle: l10n.noEnquiriesSubtitle,
+                    iconAsset: AppImages.icMessageChatCircle,
                   );
                 }
 

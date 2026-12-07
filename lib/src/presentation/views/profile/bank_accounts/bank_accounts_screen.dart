@@ -1,17 +1,16 @@
 import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
-import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/empty_state_widget.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/primary_button_widget.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/bank_accounts/models/bank_account_item.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/bank_accounts/widgets/bank_account_card.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:gap/gap.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
 
@@ -71,55 +70,11 @@ class _BankAccountsScreenState extends State<BankAccountsScreen> {
               valueListenable: _accounts,
               builder: (context, accounts, _) {
                 if (accounts.isEmpty) {
-                  return Center(
-                    child: Padding(
-                      padding: EdgeInsetsDirectional.symmetric(
-                        horizontal: 32.dp,
-                      ),
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Container(
-                            width: 64.dp,
-                            height: 64.dp,
-                            alignment: Alignment.center,
-                            decoration: BoxDecoration(
-                              color: colors.subtleSurface,
-                              shape: BoxShape.circle,
-                            ),
-                            child: SvgPicture.asset(
-                              AppImages.icBank,
-                              width: 28.dp,
-                              height: 28.dp,
-                              colorFilter: ColorFilter.mode(
-                                colors.primary,
-                                BlendMode.srcIn,
-                              ),
-                            ),
-                          ),
-                          Gap(16.dp),
-                          Text(
-                            l10n.bankAccountsEmptyTitle,
-                            textAlign: TextAlign.center,
-                            style: AppTypography.semiBold(context).copyWith(
-                              fontSize: 16.sp,
-                              height: 24 / 16,
-                              color: colors.textPrimary,
-                            ),
-                          ),
-                          Gap(4.dp),
-                          Text(
-                            l10n.bankAccountsEmptySubtitle,
-                            textAlign: TextAlign.center,
-                            style: AppTypography.regular(context).copyWith(
-                              fontSize: 13.sp,
-                              height: 18 / 13,
-                              color: colors.textSecondary,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
+                  return EmptyStateWidget(
+                    titlePrefix: '',
+                    titleEmphasis: l10n.bankAccountsEmptyTitle,
+                    subtitle: l10n.bankAccountsEmptySubtitle,
+                    iconAsset: AppImages.icBank,
                   );
                 }
 
