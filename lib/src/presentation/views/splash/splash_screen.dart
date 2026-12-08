@@ -26,7 +26,7 @@ class SplashScreen extends StatefulWidget {
 class _SplashScreenState extends State<SplashScreen>
     with SingleTickerProviderStateMixin {
   static const Duration _entranceDuration = Duration(milliseconds: 1400);
-  static const Duration _autoNavigateDelay = Duration(seconds: 5);
+  static const Duration _autoNavigateDelay = Duration(milliseconds: 5500);
 
   late final AnimationController _entranceController;
   late final Animation<double> _logoOpacity;
