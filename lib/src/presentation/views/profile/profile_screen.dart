@@ -5,8 +5,8 @@ import 'package:aafiya_salama/app/locator/locator.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
+import 'package:aafiya_salama/src/presentation/core/utils/contact_launcher_helper.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
-import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/tap_scale.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/logout_confirmation_dialog.dart';
 import 'package:aafiya_salama/src/presentation/views/profile/widgets/profile_details_card.dart';
@@ -37,10 +37,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
     super.dispose();
   }
 
-  void _showComingSoon(BuildContext context, String feature) {
-    CustomToast.show(context, message: context.l10n.profileComingSoon(feature));
-  }
-
   Future<void> _onLogoutPressed() async {
     final confirmed = await LogoutConfirmationDialog.show(context);
     if (confirmed == true && mounted) {
@@ -52,9 +48,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
   Widget build(BuildContext context) {
     final colors = context.brandColors;
     final l10n = context.l10n;
-    final aboutCareTitle = getIt<BrandConfig>().strings.aboutCareTitle.resolve(
-      context,
-    );
+    final brandStrings = getIt<BrandConfig>().strings;
+    final aboutCareTitle = brandStrings.aboutCareTitle.resolve(context);
 
     final menuItems = [
       ProfileMenuItem(
@@ -95,7 +90,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
       ProfileMenuItem(
         label: aboutCareTitle,
         iconAsset: AppImages.icAboutCare,
-        onTap: () => _showComingSoon(context, aboutCareTitle),
+        onTap: () => ContactLauncherHelper.launchWebUrl(
+          context,
+          brandStrings.aboutCareUrl,
+        ),
       ),
       ProfileMenuItem(
         label: l10n.profileLogOut,

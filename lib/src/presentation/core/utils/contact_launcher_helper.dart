@@ -23,6 +23,11 @@ class ContactLauncherHelper {
     await _launchOrCopy(context, uri: uri, fallbackValue: email);
   }
 
+  static Future<void> launchWebUrl(BuildContext context, String url) async {
+    final uri = Uri.parse(url);
+    await _launchOrCopy(context, uri: uri, fallbackValue: url);
+  }
+
   static Future<void> _launchOrCopy(
     BuildContext context, {
     required Uri uri,
