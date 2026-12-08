@@ -8,7 +8,14 @@ import 'package:the_responsive_builder/the_responsive_builder.dart';
 
 /// Hospital cardiac-monitor ECG sweep animation over the exact Figma pulse SVG.
 class MedicalPulseLine extends StatefulWidget {
-  const MedicalPulseLine({super.key});
+  const MedicalPulseLine({this.repeatCount, this.onCompleted, super.key});
+
+  /// Number of full sweep cycles to play before invoking [onCompleted].
+  /// When null, the animation repeats indefinitely.
+  final int? repeatCount;
+
+  /// Called once [repeatCount] full sweep cycles finish.
+  final VoidCallback? onCompleted;
 
   @override
   State<MedicalPulseLine> createState() => _MedicalPulseLineState();
@@ -19,16 +26,37 @@ class _MedicalPulseLineState extends State<MedicalPulseLine>
   static const Duration _sweepDuration = Duration(milliseconds: 2400);
 
   late final AnimationController _controller;
+  int _completedCycles = 0;
+  bool _completionNotified = false;
 
   @override
   void initState() {
     super.initState();
-    _controller = AnimationController(vsync: this, duration: _sweepDuration)
-      ..repeat();
+    _controller = AnimationController(vsync: this, duration: _sweepDuration);
+    if (widget.repeatCount == null) {
+      _controller.repeat();
+    } else {
+      _controller.addStatusListener(_handleStatusChanged);
+      _controller.forward();
+    }
+  }
+
+  void _handleStatusChanged(AnimationStatus status) {
+    if (status != AnimationStatus.completed) return;
+    _completedCycles += 1;
+    if (_completedCycles >= (widget.repeatCount ?? 0)) {
+      if (!_completionNotified) {
+        _completionNotified = true;
+        widget.onCompleted?.call();
+      }
+      return;
+    }
+    _controller.forward(from: 0);
   }
 
   @override
   void dispose() {
+    _controller.removeStatusListener(_handleStatusChanged);
     _controller.dispose();
     super.dispose();
   }

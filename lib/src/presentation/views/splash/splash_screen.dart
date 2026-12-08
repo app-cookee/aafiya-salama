@@ -1,5 +1,3 @@
-import 'dart:async';
-
 import 'package:aafiya_salama/app/constants/storage_constants.dart';
 import 'package:aafiya_salama/app/flavors/brand_config.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
@@ -26,14 +24,13 @@ class SplashScreen extends StatefulWidget {
 class _SplashScreenState extends State<SplashScreen>
     with SingleTickerProviderStateMixin {
   static const Duration _entranceDuration = Duration(milliseconds: 1400);
-  static const Duration _autoNavigateDelay = Duration(milliseconds: 5500);
+  static const int _pulseCycleCount = 2;
 
   late final AnimationController _entranceController;
   late final Animation<double> _logoOpacity;
   late final Animation<double> _logoScale;
   late final Animation<double> _taglineOpacity;
   late final Animation<Offset> _taglineSlide;
-  Timer? _navigationTimer;
 
   @override
   void initState() {
@@ -70,7 +67,6 @@ class _SplashScreenState extends State<SplashScreen>
           ),
         );
 
-    _navigationTimer = Timer(_autoNavigateDelay, _navigateToSignIn);
     WidgetsBinding.instance.addPostFrameCallback((_) => _startEntrance());
   }
 
@@ -108,7 +104,6 @@ class _SplashScreenState extends State<SplashScreen>
 
   @override
   void dispose() {
-    _navigationTimer?.cancel();
     _entranceController.dispose();
     super.dispose();
   }
@@ -155,7 +150,10 @@ class _SplashScreenState extends State<SplashScreen>
               ),
             ),
             const Spacer(flex: 246),
-            const MedicalPulseLine(),
+            MedicalPulseLine(
+              repeatCount: _pulseCycleCount,
+              onCompleted: _navigateToSignIn,
+            ),
             Gap(16.dp),
           ],
         ),
