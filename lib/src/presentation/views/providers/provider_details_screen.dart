@@ -2,6 +2,7 @@ import 'package:aafiya_salama/app/constants/app_sizes.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
+import 'package:aafiya_salama/src/presentation/core/utils/contact_launcher_helper.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/primary_button_widget.dart';
@@ -101,9 +102,9 @@ class ProviderDetailsScreen extends StatelessWidget {
               label: l10n.callProviderAction,
               leadingIconAsset: AppImages.icPhone,
               minHeight: 44.dp,
-              onTap: () => CustomToast.show(
+              onTap: () => ContactLauncherHelper.launchPhoneDialer(
                 context,
-                message: '${provider.name}: ${provider.phone}',
+                provider.phone,
               ),
             ),
           ),

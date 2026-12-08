@@ -5,24 +5,17 @@ import 'package:aafiya_salama/app/locator/locator.dart';
 import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
+import 'package:aafiya_salama/src/presentation/core/utils/contact_launcher_helper.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
-import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/views/auth/get_help/widgets/support_contact_card.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:gap/gap.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
 
 @RoutePage()
 class GetHelpScreen extends StatelessWidget {
   const GetHelpScreen({super.key});
-
-  Future<void> _copyAndNotify(BuildContext context, String value) async {
-    await Clipboard.setData(ClipboardData(text: value));
-    if (!context.mounted) return;
-    CustomToast.show(context, message: context.l10n.copiedToClipboard(value));
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -64,7 +57,7 @@ class GetHelpScreen extends StatelessWidget {
                     iconAsset: AppImages.icPhone,
                     title: l10n.callUsInsideUae,
                     subtitle: brandStrings.supportPhoneInsideUae,
-                    onTap: () => _copyAndNotify(
+                    onTap: () => ContactLauncherHelper.launchPhoneDialer(
                       context,
                       brandStrings.supportPhoneInsideUae,
                     ),
@@ -74,7 +67,7 @@ class GetHelpScreen extends StatelessWidget {
                     iconAsset: AppImages.icPhone,
                     title: l10n.callUsOutsideUae,
                     subtitle: brandStrings.supportPhoneOutsideUae,
-                    onTap: () => _copyAndNotify(
+                    onTap: () => ContactLauncherHelper.launchPhoneDialer(
                       context,
                       brandStrings.supportPhoneOutsideUae,
                     ),
@@ -84,8 +77,10 @@ class GetHelpScreen extends StatelessWidget {
                     iconAsset: AppImages.icEmailOutline,
                     title: l10n.emailLabel,
                     subtitle: brandStrings.supportEmail,
-                    onTap: () =>
-                        _copyAndNotify(context, brandStrings.supportEmail),
+                    onTap: () => ContactLauncherHelper.launchEmailApp(
+                      context,
+                      brandStrings.supportEmail,
+                    ),
                   ),
                 ],
               ),

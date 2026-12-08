@@ -4,14 +4,13 @@ import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/locator/locator.dart';
 import 'package:aafiya_salama/app/theme/app_typography.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
+import 'package:aafiya_salama/src/presentation/core/utils/contact_launcher_helper.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
-import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/views/talk_to_doctor/widgets/doctor_support_card.dart';
 import 'package:aafiya_salama/src/presentation/views/talk_to_doctor/widgets/talk_to_doctor_hero_card.dart';
 import 'package:aafiya_salama/src/presentation/views/talk_to_doctor/widgets/talk_to_doctor_highlights_card.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:gap/gap.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
 
@@ -28,12 +27,6 @@ class TalkToDoctorScreen extends StatelessWidget {
     '05',
     '06',
   ];
-
-  Future<void> _copyAndNotify(BuildContext context, String phone) async {
-    await Clipboard.setData(ClipboardData(text: phone));
-    if (!context.mounted) return;
-    CustomToast.show(context, message: context.l10n.copiedToClipboard(phone));
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -88,7 +81,10 @@ class TalkToDoctorScreen extends StatelessWidget {
                     if (i > 0) Gap(12.dp),
                     DoctorSupportCard(
                       label: l10n.doctorSupportLine(_supportLineNumbers[i]),
-                      onTap: () => _copyAndNotify(context, supportPhone),
+                      onTap: () => ContactLauncherHelper.launchPhoneDialer(
+                        context,
+                        supportPhone,
+                      ),
                     ),
                   ],
                 ],
