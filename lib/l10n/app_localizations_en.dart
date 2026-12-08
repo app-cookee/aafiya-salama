@@ -1634,4 +1634,26 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get toastDownloadingTitle => 'Downloading';
+
+  @override
+  String get biometricAuthReason =>
+      'Authenticate to unlock with Face ID or fingerprint';
+
+  @override
+  String get biometricEnableReason =>
+      'Authenticate to enable Face ID or fingerprint login';
+
+  @override
+  String get biometricVerificationFailed =>
+      'Biometric verification was cancelled or failed.';
+
+  @override
+  String get setPinRequiredTitle => 'Set App PIN First';
+
+  @override
+  String get setPinRequiredMessage =>
+      'Please set a 4-digit App PIN first before enabling Face ID or fingerprint.';
+
+  @override
+  String get setPinAction => 'Set PIN';
 }

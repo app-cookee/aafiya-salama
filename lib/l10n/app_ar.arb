@@ -545,5 +545,11 @@
   "toastIncorrectPinTitle": "رمز PIN غير صحيح",
   "toastFileTooLargeTitle": "الملف كبير جداً",
   "toastCopiedTitle": "تم النسخ",
-  "toastDownloadingTitle": "جاري التنزيل"
+  "toastDownloadingTitle": "جاري التنزيل",
+  "biometricAuthReason": "قم بالمصادقة لفتح التطبيق باستخدام بصمة الوجه أو الإصبع",
+  "biometricEnableReason": "قم بالمصادقة لتفعيل تسجيل الدخول ببصمة الوجه أو الإصبع",
+  "biometricVerificationFailed": "تم إلغاء المصادقة البيومترية أو فشلت.",
+  "setPinRequiredTitle": "تعيين رمز التطبيق أولاً",
+  "setPinRequiredMessage": "يرجى تعيين رمز تطبيق مكون من 4 أرقام أولاً قبل تفعيل بصمة الوجه أو الإصبع.",
+  "setPinAction": "تعيين الرمز"
 }

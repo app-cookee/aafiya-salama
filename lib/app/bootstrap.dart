@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:developer';
 import 'dart:io';
 
@@ -5,6 +6,7 @@ import 'package:aafiya_salama/app/app.dart';
 import 'package:aafiya_salama/app/flavors/brand_config.dart';
 import 'package:aafiya_salama/app/locator/locator.dart';
 import 'package:aafiya_salama/app/services/api_services/environment/env_config.dart';
+import 'package:aafiya_salama/app/services/biometric_service.dart';
 import 'package:aafiya_salama/app/services/local_storage_service.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -66,6 +68,7 @@ Future<void> bootstrap(BrandConfig brandConfig) async {
   EnvConfiguration().init(env, overrides: brandConfig.envOverrides);
 
   await LocalStorage.init();
+  unawaited(BiometricService.isSupported());
   getIt.registerSingleton<BrandConfig>(brandConfig);
   configureDependencies();
 

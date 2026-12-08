@@ -3187,6 +3187,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Downloading'**
   String get toastDownloadingTitle;
+
+  /// No description provided for @biometricAuthReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Authenticate to unlock with Face ID or fingerprint'**
+  String get biometricAuthReason;
+
+  /// No description provided for @biometricEnableReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Authenticate to enable Face ID or fingerprint login'**
+  String get biometricEnableReason;
+
+  /// No description provided for @biometricVerificationFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Biometric verification was cancelled or failed.'**
+  String get biometricVerificationFailed;
+
+  /// No description provided for @setPinRequiredTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Set App PIN First'**
+  String get setPinRequiredTitle;
+
+  /// No description provided for @setPinRequiredMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Please set a 4-digit App PIN first before enabling Face ID or fingerprint.'**
+  String get setPinRequiredMessage;
+
+  /// No description provided for @setPinAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Set PIN'**
+  String get setPinAction;
 }
 
 class _AppLocalizationsDelegate

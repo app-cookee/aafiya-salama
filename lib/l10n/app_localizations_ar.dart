@@ -1627,4 +1627,26 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get toastDownloadingTitle => 'جاري التنزيل';
+
+  @override
+  String get biometricAuthReason =>
+      'قم بالمصادقة لفتح التطبيق باستخدام بصمة الوجه أو الإصبع';
+
+  @override
+  String get biometricEnableReason =>
+      'قم بالمصادقة لتفعيل تسجيل الدخول ببصمة الوجه أو الإصبع';
+
+  @override
+  String get biometricVerificationFailed =>
+      'تم إلغاء المصادقة البيومترية أو فشلت.';
+
+  @override
+  String get setPinRequiredTitle => 'تعيين رمز التطبيق أولاً';
+
+  @override
+  String get setPinRequiredMessage =>
+      'يرجى تعيين رمز تطبيق مكون من 4 أرقام أولاً قبل تفعيل بصمة الوجه أو الإصبع.';
+
+  @override
+  String get setPinAction => 'تعيين الرمز';
 }

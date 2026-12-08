@@ -5,4 +5,5 @@ class StorageKey {
   static const String localeCode = 'localeCode';
   static const String appPin = 'appPin';
   static const String isLoggedIn = 'isLoggedIn';
+  static const String useBiometrics = 'useBiometrics';
 }

@@ -3,6 +3,7 @@ import 'package:aafiya_salama/app/flavors/brand_config.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/flavors/brands/salama_brand.dart';
 import 'package:aafiya_salama/app/locator/locator.dart';
+import 'package:aafiya_salama/app/services/biometric_service.dart';
 import 'package:aafiya_salama/app/services/local_storage_service.dart';
 import 'package:aafiya_salama/app/services/locale_service.dart';
 import 'package:aafiya_salama/l10n/app_localizations.dart';
@@ -27,6 +28,13 @@ void main() {
     if (!getIt.isRegistered<LocaleService>()) {
       getIt.registerSingleton<LocaleService>(LocaleService());
     }
+    BiometricService.debugIsSupportedOverride = true;
+    BiometricService.debugAuthenticateOverride = (_) async => true;
+  });
+
+  tearDownAll(() {
+    BiometricService.debugIsSupportedOverride = null;
+    BiometricService.debugAuthenticateOverride = null;
   });
 
   Widget wrapWithApp(Widget child, {Locale locale = const Locale('en')}) {
@@ -184,6 +192,7 @@ void main() {
     tester,
   ) async {
     await LocalStorage.setString(StorageKey.appPin, '2468');
+    await BiometricService.setEnabled(true);
     await tester.pumpWidget(wrapWithApp(const PinLockScreen()));
     await tester.pumpAndSettle();
 
@@ -202,4 +211,49 @@ void main() {
     expect(find.text('Incorrect PIN. Please try again.'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
+
+  testWidgets('Biometrics option hides when device does not support it', (
+    tester,
+  ) async {
+    BiometricService.debugIsSupportedOverride = false;
+    await LocalStorage.setString(StorageKey.appPin, '2468');
+    await BiometricService.setEnabled(false);
+
+    await tester.pumpWidget(wrapWithApp(const AppSettingsScreen()));
+    await tester.pumpAndSettle();
+    expect(find.text('Use Face ID or fingerprint'), findsNothing);
+
+    await tester.pumpWidget(wrapWithApp(const PinLockScreen()));
+    await tester.pumpAndSettle();
+    expect(find.text('Use Face ID or fingerprint'), findsNothing);
+
+    BiometricService.debugIsSupportedOverride = true;
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets(
+    'Enabling biometrics without a PIN shows Set PIN dialog and keeps toggle OFF',
+    (tester) async {
+      BiometricService.debugIsSupportedOverride = true;
+      await LocalStorage.remove(StorageKey.appPin);
+      await BiometricService.setEnabled(false);
+
+      await tester.pumpWidget(wrapWithApp(const AppSettingsScreen()));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Use Face ID or fingerprint'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('Set App PIN First'), findsOneWidget);
+      expect(find.text('Cancel'), findsOneWidget);
+      expect(find.text('Set PIN'), findsOneWidget);
+
+      await tester.tap(find.text('Cancel'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('Set App PIN First'), findsNothing);
+      expect(BiometricService.isEnabled, isFalse);
+      expect(tester.takeException(), isNull);
+    },
+  );
 }

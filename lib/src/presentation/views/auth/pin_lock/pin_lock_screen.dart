@@ -4,6 +4,7 @@ import 'package:aafiya_salama/app/flavors/brand_config.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/locator/locator.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
+import 'package:aafiya_salama/app/services/biometric_service.dart';
 import 'package:aafiya_salama/app/services/local_storage_service.dart';
 import 'package:aafiya_salama/app/services/locale_service.dart';
 import 'package:aafiya_salama/app/theme/app_typography.dart';
@@ -25,8 +26,52 @@ import 'package:the_responsive_builder/the_responsive_builder.dart';
 /// App PIN unlock screen shown on app launch when the user is logged in and
 /// has created a 4-digit PIN in App Settings.
 @RoutePage()
-class PinLockScreen extends StatelessWidget {
+class PinLockScreen extends StatefulWidget {
   const PinLockScreen({super.key});
+
+  @override
+  State<PinLockScreen> createState() => _PinLockScreenState();
+}
+
+class _PinLockScreenState extends State<PinLockScreen> {
+  final ValueNotifier<bool> _showBiometrics = ValueNotifier<bool>(
+    BiometricService.isSupportedCached && BiometricService.isEnabled,
+  );
+
+  @override
+  void initState() {
+    super.initState();
+    _checkBiometrics();
+  }
+
+  @override
+  void dispose() {
+    _showBiometrics.dispose();
+    super.dispose();
+  }
+
+  Future<void> _checkBiometrics() async {
+    final supported = await BiometricService.isSupported(forceRefresh: true);
+    final shouldShow = supported && BiometricService.isEnabled;
+    if (!mounted || shouldShow == _showBiometrics.value) return;
+    _showBiometrics.value = shouldShow;
+  }
+
+  Future<void> _onBiometricUnlock() async {
+    final authenticated = await BiometricService.authenticate(
+      context.l10n.biometricAuthReason,
+    );
+    if (!mounted) return;
+    if (authenticated) {
+      context.router.replaceAll([BottomNavigationRoute()]);
+    } else {
+      CustomToast.show(
+        context,
+        message: context.l10n.biometricVerificationFailed,
+        type: ToastType.error,
+      );
+    }
+  }
 
   void _verifyPin(BuildContext context, String enteredPin) {
     if (enteredPin.length < 4) return;
@@ -47,6 +92,7 @@ class PinLockScreen extends StatelessWidget {
   Future<void> _onSignInAgain(BuildContext context) async {
     await LocalStorage.setBool(StorageKey.isLoggedIn, false);
     await LocalStorage.remove(StorageKey.appPin);
+    await LocalStorage.remove(StorageKey.useBiometrics);
     if (context.mounted) {
       context.router.replaceAll([const SignInRoute()]);
     }
@@ -182,81 +228,101 @@ class PinLockScreen extends StatelessWidget {
                                         OtpCodeInput(
                                           length: 4,
                                           obscureText: true,
+                                          autofocus: true,
                                           onChanged: (_) {},
                                           onCompleted: (pin) =>
                                               _verifyPin(context, pin),
                                         ),
-                                        Gap(16.dp),
-                                        TapScale(
-                                          onTap: () => CustomToast.show(
-                                            context,
-                                            message: l10n.comingSoonMessage(
-                                              l10n.useBiometricsLabel,
-                                            ),
-                                          ),
-                                          child: Container(
-                                            padding:
-                                                EdgeInsetsDirectional.symmetric(
-                                                  horizontal: 16.dp,
-                                                  vertical: 8.dp,
-                                                ),
-                                            decoration: BoxDecoration(
-                                              color: colors.cardBg,
-                                              borderRadius:
-                                                  BorderRadius.circular(12.dp),
-                                              border: Border.all(
-                                                color: colors.subtleSurface,
-                                                width: 1.dp,
-                                              ),
-                                              boxShadow: [
-                                                BoxShadow(
-                                                  color: colors.shadowColor
-                                                      .withValues(alpha: 0.08),
-                                                  offset: Offset(0, 2.dp),
-                                                  blurRadius: 8.dp,
-                                                ),
-                                              ],
-                                            ),
-                                            child: Row(
-                                              mainAxisAlignment:
-                                                  MainAxisAlignment.center,
-                                              children: [
-                                                Container(
-                                                  width: 36.dp,
-                                                  height: 36.dp,
-                                                  decoration: BoxDecoration(
-                                                    color: colors.subtleSurface,
-                                                    shape: BoxShape.circle,
+                                        ValueListenableBuilder<bool>(
+                                          valueListenable: _showBiometrics,
+                                          builder: (context, showBiometrics, _) {
+                                            if (!showBiometrics) {
+                                              return const SizedBox.shrink();
+                                            }
+                                            return Padding(
+                                              padding:
+                                                  EdgeInsetsDirectional.only(
+                                                    top: 16.dp,
                                                   ),
-                                                  alignment: Alignment.center,
-                                                  child: SvgPicture.asset(
-                                                    AppImages.icFaceId,
-                                                    width: 16.dp,
-                                                    height: 16.dp,
-                                                    colorFilter:
-                                                        ColorFilter.mode(
-                                                          colors.primary,
-                                                          BlendMode.srcIn,
-                                                        ),
-                                                  ),
-                                                ),
-                                                Gap(8.dp),
-                                                Text(
-                                                  l10n.useBiometricsLabel,
-                                                  style:
-                                                      AppTypography.medium(
-                                                        context,
-                                                      ).copyWith(
-                                                        fontSize: 14.sp,
-                                                        letterSpacing:
-                                                            (-0.042).sp,
-                                                        color:
-                                                            colors.textPrimary,
+                                              child: TapScale(
+                                                onTap: _onBiometricUnlock,
+                                                child: Container(
+                                                  padding:
+                                                      EdgeInsetsDirectional.symmetric(
+                                                        horizontal: 16.dp,
+                                                        vertical: 8.dp,
                                                       ),
+                                                  decoration: BoxDecoration(
+                                                    color: colors.cardBg,
+                                                    borderRadius:
+                                                        BorderRadius.circular(
+                                                          12.dp,
+                                                        ),
+                                                    border: Border.all(
+                                                      color:
+                                                          colors.subtleSurface,
+                                                      width: 1.dp,
+                                                    ),
+                                                    boxShadow: [
+                                                      BoxShadow(
+                                                        color: colors
+                                                            .shadowColor
+                                                            .withValues(
+                                                              alpha: 0.08,
+                                                            ),
+                                                        offset: Offset(0, 2.dp),
+                                                        blurRadius: 8.dp,
+                                                      ),
+                                                    ],
+                                                  ),
+                                                  child: Row(
+                                                    mainAxisAlignment:
+                                                        MainAxisAlignment
+                                                            .center,
+                                                    children: [
+                                                      Container(
+                                                        width: 36.dp,
+                                                        height: 36.dp,
+                                                        decoration:
+                                                            BoxDecoration(
+                                                              color: colors
+                                                                  .subtleSurface,
+                                                              shape: BoxShape
+                                                                  .circle,
+                                                            ),
+                                                        alignment:
+                                                            Alignment.center,
+                                                        child: SvgPicture.asset(
+                                                          AppImages.icFaceId,
+                                                          width: 16.dp,
+                                                          height: 16.dp,
+                                                          colorFilter:
+                                                              ColorFilter.mode(
+                                                                colors.primary,
+                                                                BlendMode.srcIn,
+                                                              ),
+                                                        ),
+                                                      ),
+                                                      Gap(8.dp),
+                                                      Text(
+                                                        l10n.useBiometricsLabel,
+                                                        style:
+                                                            AppTypography.medium(
+                                                              context,
+                                                            ).copyWith(
+                                                              fontSize: 14.sp,
+                                                              letterSpacing:
+                                                                  (-0.042).sp,
+                                                              color: colors
+                                                                  .textPrimary,
+                                                            ),
+                                                      ),
+                                                    ],
+                                                  ),
                                                 ),
-                                              ],
-                                            ),
-                                          ),
+                                              ),
+                                            );
+                                          },
                                         ),
                                       ],
                                     ),

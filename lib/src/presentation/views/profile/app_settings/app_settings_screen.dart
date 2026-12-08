@@ -1,10 +1,14 @@
 import 'package:aafiya_salama/app/constants/app_sizes.dart';
+import 'package:aafiya_salama/app/constants/storage_constants.dart';
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/locator/locator.dart';
 import 'package:aafiya_salama/app/router/app_router.gr.dart';
+import 'package:aafiya_salama/app/services/biometric_service.dart';
+import 'package:aafiya_salama/app/services/local_storage_service.dart';
 import 'package:aafiya_salama/app/services/locale_service.dart';
 import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
 import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
+import 'package:aafiya_salama/src/presentation/core/widgets/app_confirmation_dialog.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_page_header.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_toast.dart';
 import 'package:aafiya_salama/src/presentation/core/widgets/custom_toggle_switch.dart';
@@ -26,11 +30,68 @@ class AppSettingsScreen extends StatefulWidget {
 }
 
 class _AppSettingsScreenState extends State<AppSettingsScreen> {
-  final ValueNotifier<bool> _useBiometrics = ValueNotifier<bool>(true);
+  final ValueNotifier<bool> _useBiometrics = ValueNotifier<bool>(
+    BiometricService.isEnabled,
+  );
+  final ValueNotifier<bool> _biometricsSupported = ValueNotifier<bool>(
+    BiometricService.isSupportedCached,
+  );
   final ValueNotifier<bool> _isEditingAddress = ValueNotifier<bool>(false);
   late final TextEditingController _addressController;
   final FocusNode _addressFocusNode = FocusNode();
   bool _addressInitialized = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadBiometricSupport();
+  }
+
+  Future<void> _loadBiometricSupport() async {
+    final supported = await BiometricService.isSupported(forceRefresh: true);
+    if (!mounted || supported == _biometricsSupported.value) return;
+    _biometricsSupported.value = supported;
+  }
+
+  Future<void> _onBiometricsChanged(bool next) async {
+    if (!next) {
+      await BiometricService.setEnabled(false);
+      if (mounted) _useBiometrics.value = false;
+      return;
+    }
+
+    final savedPin = LocalStorage.getString(StorageKey.appPin);
+    final hasPin = savedPin != null && savedPin.length == 4;
+    if (!hasPin) {
+      final l10n = context.l10n;
+      final shouldSetPin = await AppConfirmationDialog.show(
+        context,
+        title: l10n.setPinRequiredTitle,
+        message: l10n.setPinRequiredMessage,
+        cancelLabel: l10n.cancelAction,
+        confirmLabel: l10n.setPinAction,
+      );
+      if (shouldSetPin == true && mounted) {
+        context.router.push(const ChangePinRoute());
+      }
+      return;
+    }
+
+    final authenticated = await BiometricService.authenticate(
+      context.l10n.biometricEnableReason,
+    );
+    if (!mounted) return;
+    if (authenticated) {
+      await BiometricService.setEnabled(true);
+      if (mounted) _useBiometrics.value = true;
+    } else {
+      CustomToast.show(
+        context,
+        message: context.l10n.biometricVerificationFailed,
+        type: ToastType.error,
+      );
+    }
+  }
 
   @override
   void didChangeDependencies() {
@@ -46,6 +107,7 @@ class _AppSettingsScreenState extends State<AppSettingsScreen> {
   @override
   void dispose() {
     _useBiometrics.dispose();
+    _biometricsSupported.dispose();
     _isEditingAddress.dispose();
     _addressController.dispose();
     _addressFocusNode.dispose();
@@ -128,35 +190,41 @@ class _AppSettingsScreenState extends State<AppSettingsScreen> {
                   ),
                   Gap(24.dp),
                   ValueListenableBuilder<bool>(
-                    valueListenable: _useBiometrics,
-                    builder: (context, useBiometrics, _) {
-                      return SettingsSectionCard(
-                        title: l10n.securitySettingsSectionTitle,
-                        items: [
-                          SettingsRowItem(
-                            label: l10n.changePasswordItem,
-                            iconAsset: AppImages.icLock,
-                            onTap: () => context.router.push(
-                              const ChangePasswordRoute(),
-                            ),
-                          ),
-                          SettingsRowItem(
-                            label: l10n.setChangeAppPinItem,
-                            iconAsset: AppImages.icPasscode,
-                            onTap: () =>
-                                context.router.push(const ChangePinRoute()),
-                          ),
-                          SettingsRowItem(
-                            label: l10n.useBiometricsLabel,
-                            iconAsset: AppImages.icFaceId,
-                            trailingWidget: CustomToggleSwitch(
-                              value: useBiometrics,
-                              onChanged: (next) => _useBiometrics.value = next,
-                            ),
-                            onTap: () =>
-                                _useBiometrics.value = !_useBiometrics.value,
-                          ),
-                        ],
+                    valueListenable: _biometricsSupported,
+                    builder: (context, isSupported, _) {
+                      return ValueListenableBuilder<bool>(
+                        valueListenable: _useBiometrics,
+                        builder: (context, useBiometrics, _) {
+                          return SettingsSectionCard(
+                            title: l10n.securitySettingsSectionTitle,
+                            items: [
+                              SettingsRowItem(
+                                label: l10n.changePasswordItem,
+                                iconAsset: AppImages.icLock,
+                                onTap: () => context.router.push(
+                                  const ChangePasswordRoute(),
+                                ),
+                              ),
+                              SettingsRowItem(
+                                label: l10n.setChangeAppPinItem,
+                                iconAsset: AppImages.icPasscode,
+                                onTap: () =>
+                                    context.router.push(const ChangePinRoute()),
+                              ),
+                              if (isSupported)
+                                SettingsRowItem(
+                                  label: l10n.useBiometricsLabel,
+                                  iconAsset: AppImages.icFaceId,
+                                  trailingWidget: CustomToggleSwitch(
+                                    value: useBiometrics,
+                                    onChanged: _onBiometricsChanged,
+                                  ),
+                                  onTap: () =>
+                                      _onBiometricsChanged(!useBiometrics),
+                                ),
+                            ],
+                          );
+                        },
                       );
                     },
                   ),

@@ -639,5 +639,11 @@
   "toastIncorrectPinTitle": "Incorrect PIN",
   "toastFileTooLargeTitle": "File Too Large",
   "toastCopiedTitle": "Copied",
-  "toastDownloadingTitle": "Downloading"
+  "toastDownloadingTitle": "Downloading",
+  "biometricAuthReason": "Authenticate to unlock with Face ID or fingerprint",
+  "biometricEnableReason": "Authenticate to enable Face ID or fingerprint login",
+  "biometricVerificationFailed": "Biometric verification was cancelled or failed.",
+  "setPinRequiredTitle": "Set App PIN First",
+  "setPinRequiredMessage": "Please set a 4-digit App PIN first before enabling Face ID or fingerprint.",
+  "setPinAction": "Set PIN"
 }

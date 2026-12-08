@@ -23,6 +23,7 @@ class OtpCodeInput extends StatefulWidget {
     this.backgroundColor,
     this.initialValue,
     this.obscureText = false,
+    this.autofocus = false,
   });
 
   final int length;
@@ -35,6 +36,7 @@ class OtpCodeInput extends StatefulWidget {
   final Color? backgroundColor;
   final String? initialValue;
   final bool obscureText;
+  final bool autofocus;
 
   @override
   State<OtpCodeInput> createState() => _OtpCodeInputState();
@@ -160,6 +162,7 @@ class _OtpCodeInputState extends State<OtpCodeInput> {
               child: TextField(
                 controller: _controller,
                 focusNode: _focusNode,
+                autofocus: widget.autofocus,
                 keyboardType: TextInputType.number,
                 maxLength: widget.length,
                 showCursor: false,

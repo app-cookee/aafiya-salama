@@ -107,6 +107,7 @@ class BottomNavigationScreenState extends State<BottomNavigationScreen> {
                     onSignOut: () async {
                       await LocalStorage.setBool(StorageKey.isLoggedIn, false);
                       await LocalStorage.remove(StorageKey.appPin);
+                      await LocalStorage.remove(StorageKey.useBiometrics);
                       if (context.mounted) {
                         context.router.replaceAll([const SignInRoute()]);
                       }
