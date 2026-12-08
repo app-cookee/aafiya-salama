@@ -49,10 +49,8 @@ void main() {
 
   Future<void> enterOtpDigits(WidgetTester tester, String code) async {
     final fields = find.byType(TextField);
-    expect(fields, findsNWidgets(code.length));
-    for (var i = 0; i < code.length; i++) {
-      await tester.enterText(fields.at(i), code[i]);
-    }
+    expect(fields, findsOneWidget);
+    await tester.enterText(fields, code);
     await tester.pump();
   }
 

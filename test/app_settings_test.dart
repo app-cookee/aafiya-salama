@@ -194,12 +194,9 @@ void main() {
     expect(find.text('Not Fatima? Sign in again'), findsOneWidget);
 
     // Enter wrong 4-digit PIN -> error toast.
-    final boxes = find.byType(TextField);
-    expect(boxes, findsNWidgets(4));
-    await tester.enterText(boxes.at(0), '1');
-    await tester.enterText(boxes.at(1), '1');
-    await tester.enterText(boxes.at(2), '1');
-    await tester.enterText(boxes.at(3), '1');
+    final pinField = find.byType(TextField);
+    expect(pinField, findsOneWidget);
+    await tester.enterText(pinField, '1111');
     await tester.pump();
 
     expect(find.text('Incorrect PIN. Please try again.'), findsOneWidget);

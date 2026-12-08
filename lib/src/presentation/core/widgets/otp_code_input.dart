@@ -4,11 +4,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
 
-/// Reusable 6-digit OTP input matching Figma (`48.dp` boxes, `12.dp` radius,
-/// active brand border, elevation shadow, paste & backspace support).
+/// Reusable OTP/PIN input matching Figma (`48.dp` boxes, `12.dp` radius,
+/// active brand border, elevation shadow, instant typing, paste & backspace).
 ///
-/// Always renders LTR regardless of locale so verification digits enter left
-/// to right. Uses controllers & focus nodes with zero `setState`.
+/// Uses a single hidden [TextField] backed by one [TextEditingController] and
+/// one [FocusNode] over the visual boxes so fast typing never drops digits due
+/// to IME focus-switching delays. Always renders LTR so digits enter left-to-right.
 class OtpCodeInput extends StatefulWidget {
   const OtpCodeInput({
     super.key,
@@ -40,90 +41,47 @@ class OtpCodeInput extends StatefulWidget {
 }
 
 class _OtpCodeInputState extends State<OtpCodeInput> {
-  late final List<TextEditingController> _controllers;
-  late final List<FocusNode> _focusNodes;
+  late final TextEditingController _controller;
+  late final FocusNode _focusNode;
   late final Listenable _mergedListenable;
 
   @override
   void initState() {
     super.initState();
-    final initial = widget.initialValue ?? '';
-    _controllers = List.generate(widget.length, (i) {
-      final char = i < initial.length ? initial[i] : '';
-      return TextEditingController(text: char);
-    });
-    _focusNodes = List.generate(widget.length, (_) => FocusNode());
-    _mergedListenable = Listenable.merge([..._controllers, ..._focusNodes]);
+    final initial = (widget.initialValue ?? '').replaceAll(RegExp(r'\D'), '');
+    final clamped = initial.length > widget.length
+        ? initial.substring(0, widget.length)
+        : initial;
+    _controller = TextEditingController(text: clamped);
+    _focusNode = FocusNode();
+    _mergedListenable = Listenable.merge([_controller, _focusNode]);
   }
 
   @override
   void dispose() {
-    for (final controller in _controllers) {
-      controller.dispose();
-    }
-    for (final node in _focusNodes) {
-      node.dispose();
-    }
+    _controller.dispose();
+    _focusNode.dispose();
     super.dispose();
   }
 
-  String get _currentCode => _controllers.map((c) => c.text).join();
+  void _handleChanged(String value) {
+    final digits = value.replaceAll(RegExp(r'\D'), '');
+    final code = digits.length > widget.length
+        ? digits.substring(0, widget.length)
+        : digits;
 
-  void _emitCode() {
-    final code = _currentCode;
+    if (code != _controller.text) {
+      _controller.value = TextEditingValue(
+        text: code,
+        selection: TextSelection.collapsed(offset: code.length),
+      );
+    }
+
     widget.onChanged?.call(code);
     if (code.length == widget.length) {
+      _focusNode.unfocus();
       widget.onCompleted?.call(code);
     }
-  }
-
-  void _handleChanged(int index, String value) {
-    final digitsOnly = value.replaceAll(RegExp(r'\D'), '');
-    if (digitsOnly.length > 1) {
-      // Handle paste across boxes.
-      for (var i = 0; i < widget.length; i++) {
-        final targetIndex = index + i;
-        if (targetIndex >= widget.length) break;
-        _controllers[targetIndex].text = i < digitsOnly.length
-            ? digitsOnly[i]
-            : '';
-      }
-      final nextIndex = (index + digitsOnly.length).clamp(0, widget.length - 1);
-      _focusNodes[nextIndex].requestFocus();
-      _emitCode();
-      return;
-    }
-
-    if (digitsOnly.isEmpty) {
-      _controllers[index].clear();
-      if (index > 0) {
-        _focusNodes[index - 1].requestFocus();
-      }
-      _emitCode();
-      return;
-    }
-
-    _controllers[index].text = digitsOnly;
-    _controllers[index].selection = const TextSelection.collapsed(offset: 1);
-    if (index + 1 < widget.length) {
-      _focusNodes[index + 1].requestFocus();
-    } else {
-      _focusNodes[index].unfocus();
-    }
-    _emitCode();
-  }
-
-  KeyEventResult _handleKeyEvent(int index, KeyEvent event) {
-    if (event is KeyDownEvent &&
-        event.logicalKey == LogicalKeyboardKey.backspace &&
-        _controllers[index].text.isEmpty &&
-        index > 0) {
-      _controllers[index - 1].clear();
-      _focusNodes[index - 1].requestFocus();
-      _emitCode();
-      return KeyEventResult.handled;
-    }
-    return KeyEventResult.ignored;
   }
 
   @override
@@ -137,66 +95,86 @@ class _OtpCodeInputState extends State<OtpCodeInput> {
 
     return Directionality(
       textDirection: TextDirection.ltr,
-      child: ListenableBuilder(
-        listenable: _mergedListenable,
-        builder: (context, _) {
-          return Row(
-            spacing: 8.dp,
-            children: List.generate(widget.length, (index) {
-              final hasValue = _controllers[index].text.isNotEmpty;
-              final isFocused = _focusNodes[index].hasFocus;
-              final borderColor = (hasValue || isFocused)
-                  ? effectiveActiveBorder
-                  : effectiveInactiveBorder;
+      child: Stack(
+        alignment: Alignment.center,
+        children: [
+          IgnorePointer(
+            child: ListenableBuilder(
+              listenable: _mergedListenable,
+              builder: (context, _) {
+                final text = _controller.text;
+                final hasFocus = _focusNode.hasFocus;
 
-              return Expanded(
-                child: Focus(
-                  onKeyEvent: (_, event) => _handleKeyEvent(index, event),
-                  child: AnimatedContainer(
-                    duration: const Duration(milliseconds: 140),
-                    constraints: BoxConstraints(minHeight: effectiveHeight),
-                    alignment: Alignment.center,
-                    decoration: BoxDecoration(
-                      color: effectiveBg,
-                      borderRadius: BorderRadius.circular(effectiveRadius),
-                      border: Border.all(color: borderColor, width: 1.dp),
-                      boxShadow: [
-                        BoxShadow(
-                          color: colors.shadowColor.withValues(alpha: 0.08),
-                          offset: Offset(0, 2.dp),
-                          blurRadius: 8.dp,
+                return Row(
+                  spacing: 8.dp,
+                  children: List.generate(widget.length, (index) {
+                    final hasValue = index < text.length;
+                    final isActiveSlot =
+                        hasFocus &&
+                        (index == text.length ||
+                            (text.length == widget.length &&
+                                index == widget.length - 1));
+                    final borderColor = (hasValue || isActiveSlot)
+                        ? effectiveActiveBorder
+                        : effectiveInactiveBorder;
+                    final displayChar = hasValue
+                        ? (widget.obscureText ? '●' : text[index])
+                        : '';
+
+                    return Expanded(
+                      child: AnimatedContainer(
+                        duration: const Duration(milliseconds: 120),
+                        constraints: BoxConstraints(minHeight: effectiveHeight),
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: effectiveBg,
+                          borderRadius: BorderRadius.circular(effectiveRadius),
+                          border: Border.all(color: borderColor, width: 1.dp),
+                          boxShadow: [
+                            BoxShadow(
+                              color: colors.shadowColor.withValues(alpha: 0.08),
+                              offset: Offset(0, 2.dp),
+                              blurRadius: 8.dp,
+                            ),
+                          ],
                         ),
-                      ],
-                    ),
-                    child: TextField(
-                      controller: _controllers[index],
-                      focusNode: _focusNodes[index],
-                      keyboardType: TextInputType.number,
-                      textAlign: TextAlign.center,
-                      obscureText: widget.obscureText,
-                      obscuringCharacter: '●',
-                      maxLength: widget.length,
-                      inputFormatters: [FilteringTextInputFormatter.digitsOnly],
-                      onChanged: (val) => _handleChanged(index, val),
-                      style: AppTypography.semiBold(context).copyWith(
-                        fontSize: 18.sp,
-                        height: 24 / 18,
-                        letterSpacing: (-0.054).sp,
-                        color: colors.textPrimary,
+                        child: Text(
+                          displayChar,
+                          style: AppTypography.semiBold(context).copyWith(
+                            fontSize: 18.sp,
+                            height: 24 / 18,
+                            letterSpacing: (-0.054).sp,
+                            color: colors.textPrimary,
+                          ),
+                        ),
                       ),
-                      decoration: const InputDecoration(
-                        counterText: '',
-                        isDense: true,
-                        border: InputBorder.none,
-                        contentPadding: EdgeInsets.zero,
-                      ),
-                    ),
-                  ),
+                    );
+                  }),
+                );
+              },
+            ),
+          ),
+          Positioned.fill(
+            child: Opacity(
+              opacity: 0.0,
+              child: TextField(
+                controller: _controller,
+                focusNode: _focusNode,
+                keyboardType: TextInputType.number,
+                maxLength: widget.length,
+                showCursor: false,
+                enableInteractiveSelection: false,
+                inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+                onChanged: _handleChanged,
+                decoration: const InputDecoration(
+                  counterText: '',
+                  border: InputBorder.none,
+                  contentPadding: EdgeInsets.zero,
                 ),
-              );
-            }),
-          );
-        },
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }
