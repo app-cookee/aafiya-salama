@@ -103,8 +103,9 @@ class DocumentPickerHelper {
       if (!context.mounted) return null;
       CustomToast.show(
         context,
+        title: context.l10n.toastFileTooLargeTitle,
         message: context.l10n.validationFileTooLarge,
-        isError: true,
+        type: ToastType.error,
       );
       return null;
     }

@@ -1607,4 +1607,31 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get validationIncorrectPin => 'Incorrect PIN. Please try again.';
+
+  @override
+  String get toastErrorTitle => 'Action Failed';
+
+  @override
+  String get toastSuccessTitle => 'Action Successful';
+
+  @override
+  String get toastInfoTitle => 'Information';
+
+  @override
+  String get toastValidationTitle => 'Required Information';
+
+  @override
+  String get toastNoInternetTitle => 'No Connection';
+
+  @override
+  String get toastIncorrectPinTitle => 'Incorrect PIN';
+
+  @override
+  String get toastFileTooLargeTitle => 'File Too Large';
+
+  @override
+  String get toastCopiedTitle => 'Copied';
+
+  @override
+  String get toastDownloadingTitle => 'Downloading';
 }

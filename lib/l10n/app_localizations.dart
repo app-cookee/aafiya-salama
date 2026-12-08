@@ -3133,6 +3133,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Incorrect PIN. Please try again.'**
   String get validationIncorrectPin;
+
+  /// No description provided for @toastErrorTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Action Failed'**
+  String get toastErrorTitle;
+
+  /// No description provided for @toastSuccessTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Action Successful'**
+  String get toastSuccessTitle;
+
+  /// No description provided for @toastInfoTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Information'**
+  String get toastInfoTitle;
+
+  /// No description provided for @toastValidationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Required Information'**
+  String get toastValidationTitle;
+
+  /// No description provided for @toastNoInternetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No Connection'**
+  String get toastNoInternetTitle;
+
+  /// No description provided for @toastIncorrectPinTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Incorrect PIN'**
+  String get toastIncorrectPinTitle;
+
+  /// No description provided for @toastFileTooLargeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'File Too Large'**
+  String get toastFileTooLargeTitle;
+
+  /// No description provided for @toastCopiedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Copied'**
+  String get toastCopiedTitle;
+
+  /// No description provided for @toastDownloadingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading'**
+  String get toastDownloadingTitle;
 }
 
 class _AppLocalizationsDelegate

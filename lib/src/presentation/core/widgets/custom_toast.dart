@@ -2,14 +2,19 @@ import 'dart:async';
 
 import 'package:aafiya_salama/app/flavors/brand_theme.dart';
 import 'package:aafiya_salama/app/theme/app_typography.dart';
+import 'package:aafiya_salama/src/presentation/core/constants/app_images.dart';
+import 'package:aafiya_salama/src/presentation/core/extensions/l10n_ext.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:gap/gap.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
 
-/// Reusable top-overlay toast that slides down from above the viewport.
-///
-/// Error toasts always use `context.brandColors.error` (`#8E2432`), while
-/// informational/success toasts default to `context.brandColors.primary`.
+/// Semantic variant for [CustomToast].
+enum ToastType { success, error, info }
+
+/// Reusable top-overlay toast matching Figma (`1118:1867`) that slides down
+/// from above the viewport with a tinted gradient, 4.dp bottom accent border,
+/// 36.dp circular icon, bold title, and description.
 class CustomToast {
   const CustomToast._();
 
@@ -26,7 +31,9 @@ class CustomToast {
   static void show(
     BuildContext context, {
     required String message,
+    String? title,
     bool isError = false,
+    ToastType? type,
     Color? backgroundColor,
     Duration duration = const Duration(seconds: 3),
   }) {
@@ -35,11 +42,14 @@ class CustomToast {
 
     dismiss();
 
+    final resolvedType = type ?? (isError ? ToastType.error : ToastType.info);
+
     late final OverlayEntry entry;
     entry = OverlayEntry(
       builder: (_) => _TopToastBanner(
+        title: title,
         message: message,
-        isError: isError,
+        type: resolvedType,
         backgroundColor: backgroundColor,
         duration: duration,
         onDismiss: () {
@@ -61,14 +71,16 @@ class CustomToast {
 class _TopToastBanner extends StatefulWidget {
   const _TopToastBanner({
     required this.message,
-    required this.isError,
+    required this.type,
     required this.duration,
     required this.onDismiss,
+    this.title,
     this.backgroundColor,
   });
 
+  final String? title;
   final String message;
-  final bool isError;
+  final ToastType type;
   final Color? backgroundColor;
   final Duration duration;
   final VoidCallback onDismiss;
@@ -139,9 +151,37 @@ class _TopToastBannerState extends State<_TopToastBanner>
   @override
   Widget build(BuildContext context) {
     final colors = context.brandColors;
-    final bgColor =
-        widget.backgroundColor ??
-        (widget.isError ? colors.error : colors.primary);
+    final l10n = context.l10n;
+
+    final (
+      Color accentColor,
+      Color startTint,
+      String iconAsset,
+      String defaultTitle,
+    ) = switch (widget.type) {
+      ToastType.success => (
+        colors.tealAccent,
+        Color.lerp(colors.tealAccent, colors.cardBg, 0.88) ?? colors.cardBg,
+        AppImages.icCheckCircle,
+        l10n.toastSuccessTitle,
+      ),
+      ToastType.error => (
+        colors.error,
+        Color.lerp(colors.error, colors.cardBg, 0.90) ?? colors.cardBg,
+        AppImages.icXCircle,
+        l10n.toastErrorTitle,
+      ),
+      ToastType.info => (
+        colors.primary,
+        colors.cardBg,
+        AppImages.icAlertCircle,
+        l10n.toastInfoTitle,
+      ),
+    };
+
+    final effectiveTitle = (widget.title != null && widget.title!.isNotEmpty)
+        ? widget.title!
+        : defaultTitle;
 
     return Align(
       alignment: Alignment.topCenter,
@@ -165,41 +205,71 @@ class _TopToastBannerState extends State<_TopToastBanner>
                   },
                   child: Container(
                     width: double.infinity,
-                    padding: EdgeInsetsDirectional.symmetric(
-                      horizontal: 16.dp,
-                      vertical: 14.dp,
-                    ),
+                    clipBehavior: Clip.antiAlias,
                     decoration: BoxDecoration(
-                      color: bgColor,
-                      borderRadius: BorderRadius.circular(14.dp),
+                      color: widget.backgroundColor ?? colors.cardBg,
+                      gradient: widget.backgroundColor == null
+                          ? LinearGradient(
+                              begin: AlignmentDirectional.centerStart,
+                              end: AlignmentDirectional.centerEnd,
+                              colors: [startTint, colors.cardBg],
+                            )
+                          : null,
+                      borderRadius: BorderRadius.circular(16.dp),
                       boxShadow: [
                         BoxShadow(
-                          color: colors.shadowColor.withValues(alpha: 0.22),
-                          offset: Offset(0, 6.dp),
-                          blurRadius: 16.dp,
+                          color: colors.shadowColor.withValues(alpha: 0.14),
+                          offset: Offset(0, 8.dp),
+                          blurRadius: 20.dp,
                         ),
                       ],
                     ),
+                    foregroundDecoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(16.dp),
+                      border: Border(
+                        bottom: BorderSide(color: accentColor, width: 4.dp),
+                      ),
+                    ),
+                    padding: EdgeInsetsDirectional.all(12.dp),
                     child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.center,
                       children: [
-                        Icon(
-                          widget.isError
-                              ? Icons.error_outline_rounded
-                              : Icons.check_circle_outline_rounded,
-                          size: 20.dp,
-                          color: colors.onPrimary,
+                        SvgPicture.asset(
+                          iconAsset,
+                          width: 36.dp,
+                          height: 36.dp,
+                          colorFilter: ColorFilter.mode(
+                            accentColor,
+                            BlendMode.srcIn,
+                          ),
                         ),
-                        Gap(10.dp),
+                        Gap(8.dp),
                         Expanded(
-                          child: Text(
-                            widget.message,
-                            maxLines: 3,
-                            overflow: TextOverflow.ellipsis,
-                            style: AppTypography.medium(context).copyWith(
-                              fontSize: 13.sp,
-                              height: 18 / 13,
-                              color: colors.onPrimary,
-                            ),
+                          child: Column(
+                            mainAxisSize: MainAxisSize.min,
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                effectiveTitle,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: AppTypography.semiBold(context).copyWith(
+                                  fontSize: 16.sp,
+                                  letterSpacing: (-0.048).sp,
+                                  color: colors.textPrimary,
+                                ),
+                              ),
+                              Text(
+                                widget.message,
+                                maxLines: 3,
+                                overflow: TextOverflow.ellipsis,
+                                style: AppTypography.regular(context).copyWith(
+                                  fontSize: 12.sp,
+                                  letterSpacing: (-0.036).sp,
+                                  color: colors.textSecondary,
+                                ),
+                              ),
+                            ],
                           ),
                         ),
                       ],

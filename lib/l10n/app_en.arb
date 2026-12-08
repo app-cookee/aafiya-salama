@@ -630,5 +630,14 @@
       }
     }
   },
-  "validationIncorrectPin": "Incorrect PIN. Please try again."
+  "validationIncorrectPin": "Incorrect PIN. Please try again.",
+  "toastErrorTitle": "Action Failed",
+  "toastSuccessTitle": "Action Successful",
+  "toastInfoTitle": "Information",
+  "toastValidationTitle": "Required Information",
+  "toastNoInternetTitle": "No Connection",
+  "toastIncorrectPinTitle": "Incorrect PIN",
+  "toastFileTooLargeTitle": "File Too Large",
+  "toastCopiedTitle": "Copied",
+  "toastDownloadingTitle": "Downloading"
 }

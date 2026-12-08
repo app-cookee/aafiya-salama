@@ -1600,4 +1600,31 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get validationIncorrectPin =>
       'رمز PIN غير صحيح. يرجى المحاولة مرة أخرى.';
+
+  @override
+  String get toastErrorTitle => 'فشل الإجراء';
+
+  @override
+  String get toastSuccessTitle => 'تم الإجراء بنجاح';
+
+  @override
+  String get toastInfoTitle => 'معلومة';
+
+  @override
+  String get toastValidationTitle => 'معلومات مطلوبة';
+
+  @override
+  String get toastNoInternetTitle => 'لا يوجد اتصال';
+
+  @override
+  String get toastIncorrectPinTitle => 'رمز PIN غير صحيح';
+
+  @override
+  String get toastFileTooLargeTitle => 'الملف كبير جداً';
+
+  @override
+  String get toastCopiedTitle => 'تم النسخ';
+
+  @override
+  String get toastDownloadingTitle => 'جاري التنزيل';
 }

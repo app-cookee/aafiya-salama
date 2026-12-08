@@ -38,8 +38,9 @@ class PinLockScreen extends StatelessWidget {
 
     CustomToast.show(
       context,
+      title: context.l10n.toastIncorrectPinTitle,
       message: context.l10n.validationIncorrectPin,
-      isError: true,
+      type: ToastType.error,
     );
   }
 

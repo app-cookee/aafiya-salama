@@ -44,7 +44,9 @@ class ContactLauncherHelper {
       if (!context.mounted) return;
       CustomToast.show(
         context,
+        title: context.l10n.toastCopiedTitle,
         message: context.l10n.copiedToClipboard(fallbackValue),
+        type: ToastType.success,
       );
     }
   }

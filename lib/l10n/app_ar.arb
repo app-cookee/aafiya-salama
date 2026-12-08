@@ -536,5 +536,14 @@
       }
     }
   },
-  "validationIncorrectPin": "رمز PIN غير صحيح. يرجى المحاولة مرة أخرى."
+  "validationIncorrectPin": "رمز PIN غير صحيح. يرجى المحاولة مرة أخرى.",
+  "toastErrorTitle": "فشل الإجراء",
+  "toastSuccessTitle": "تم الإجراء بنجاح",
+  "toastInfoTitle": "معلومة",
+  "toastValidationTitle": "معلومات مطلوبة",
+  "toastNoInternetTitle": "لا يوجد اتصال",
+  "toastIncorrectPinTitle": "رمز PIN غير صحيح",
+  "toastFileTooLargeTitle": "الملف كبير جداً",
+  "toastCopiedTitle": "تم النسخ",
+  "toastDownloadingTitle": "جاري التنزيل"
 }

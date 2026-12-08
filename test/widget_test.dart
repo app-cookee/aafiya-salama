@@ -305,8 +305,11 @@ void main() {
     final decoratedContainers = find.ancestor(
       of: toastFinder,
       matching: find.byWidgetPredicate((widget) {
-        if (widget is Container && widget.decoration is BoxDecoration) {
-          return (widget.decoration as BoxDecoration).color == AppColors.red;
+        if (widget is Container &&
+            widget.foregroundDecoration is BoxDecoration) {
+          final border =
+              (widget.foregroundDecoration as BoxDecoration).border as Border?;
+          return border?.bottom.color == AppColors.red;
         }
         return false;
       }),

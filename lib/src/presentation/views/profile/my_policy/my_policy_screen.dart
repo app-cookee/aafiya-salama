@@ -46,7 +46,9 @@ class _MyPolicyScreenState extends State<MyPolicyScreen> {
   void _onDownloadTap(BuildContext context, String documentLabel) {
     CustomToast.show(
       context,
+      title: context.l10n.toastDownloadingTitle,
       message: context.l10n.downloadingDocumentMessage(documentLabel),
+      type: ToastType.info,
     );
   }
 

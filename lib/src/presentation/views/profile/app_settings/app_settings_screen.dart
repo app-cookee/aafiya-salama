@@ -59,7 +59,11 @@ class _AppSettingsScreenState extends State<AppSettingsScreen> {
       _addressFocusNode.requestFocus();
     } else {
       FocusManager.instance.primaryFocus?.unfocus();
-      CustomToast.show(context, message: context.l10n.addressSavedMessage);
+      CustomToast.show(
+        context,
+        message: context.l10n.addressSavedMessage,
+        type: ToastType.success,
+      );
     }
   }
 

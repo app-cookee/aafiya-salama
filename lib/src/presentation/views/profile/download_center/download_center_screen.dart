@@ -48,7 +48,9 @@ class DownloadCenterScreen extends StatelessWidget {
                   document: doc,
                   onDownload: () => CustomToast.show(
                     context,
+                    title: l10n.toastDownloadingTitle,
                     message: l10n.downloadingFileMessage(doc.title),
+                    type: ToastType.info,
                   ),
                 );
               },

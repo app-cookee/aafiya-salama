@@ -102,8 +102,9 @@ class NoNetworkWidget extends StatelessWidget {
                         );
                         CustomToast.show(
                           context,
+                          title: l10n.toastNoInternetTitle,
                           message: l10n.noConnectionSubtitle,
-                          isError: true,
+                          type: ToastType.error,
                         );
                       },
                 ),
