@@ -260,7 +260,7 @@ class _ClaimsScreenState extends State<ClaimsScreen> {
                     );
                   },
                 ),
-                Gap(110.dp + context.bottomSafeArea),
+                Gap(context.bottomNavClearance),
               ],
             ),
           );

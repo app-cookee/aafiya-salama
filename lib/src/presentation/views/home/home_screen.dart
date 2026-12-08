@@ -122,7 +122,7 @@ class HomeScreen extends StatelessWidget {
               onCallNowTap: () =>
                   context.router.push(const TalkToDoctorRoute()),
             ),
-            Gap(110.dp + context.bottomSafeArea),
+            Gap(context.bottomNavClearance),
           ],
         ),
       ),
